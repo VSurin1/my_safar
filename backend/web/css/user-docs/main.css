@@ -1,0 +1,305 @@
+.kanban {
+    height: 1px;
+}
+
+.kanban .content {
+    height: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.kanban .content .container,
+.kanban .content .container-fluid,
+.kanban .content .container-sm,
+.kanban .content .container-md,
+.kanban .content .container-lg,
+.kanban .content .container-xl {
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-align-items: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+}
+
+.kanban .content-header + .content {
+    height: calc(100% - ((2 * 15px) + (1.8rem * 1.2)));
+}
+
+.kanban .card .card-body {
+    padding: .5rem;
+}
+
+.kanban .card.card-row {
+    width: 340px;
+    display: inline-block;
+    margin: 0 .5rem;
+}
+
+.kanban .card.card-row:first-child {
+    margin-left: 0;
+}
+
+.kanban .card-row > .card-body {
+    height: calc(75vh);
+    overflow-y: auto;
+}
+
+.kanban .card.card-row .card:last-child {
+    margin-bottom: 0;
+    border-bottom-width: 1px;
+}
+
+.kanban .card.card-row .card .card-header {
+    padding: .5rem .75rem;
+}
+
+.kanban .card.card-row .card .card-body {
+    padding: .75rem;
+}
+
+.kanban .btn-tool.btn-link {
+    text-decoration: underline;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.card-primary:not(.card-outline)>.card-header, .card-primary:not(.card-outline)>.card-header a {
+    color: #fff;
+}
+.card-secondary:not(.card-outline)>.card-header, .card-secondary:not(.card-outline)>.card-header a {
+    color: #fff;
+}
+.card-secondary:not(.card-outline)>.card-header {
+    background-color: #6c757d;
+}
+.card-primary:not(.card-outline)>.card-header {
+    background-color: #007bff;
+}
+.bg-info, .bg-info>a {
+    color: #fff!important;
+}
+.bg-info {
+    background-color: #17a2b8!important;
+}
+.card-success:not(.card-outline)>.card-header, .card-success:not(.card-outline)>.card-header a {
+    color: #fff;
+}
+.card-success:not(.card-outline)>.card-header {
+    background-color: #28a745;
+}
+.card-body {
+    -webkit-flex: 1 1 auto;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    min-height: 1px;
+    padding: 1.25rem;
+}
+.card {
+    box-shadow: 0 0 1px rgb(0 0 0 / 13%), 0 1px 3px rgb(0 0 0 / 20%);
+    margin-bottom: 1rem;
+}
+.h-100 {
+    height: 100%!important;
+}
+.w-100 {
+    width: 100% !important;
+}
+
+.content.kanban {
+    height: calc(100% - (12px + (1.8rem * 1.2) + 0.5rem));
+    overflow-y: auto;
+}
+.content.kanban .container-fluid {
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    /* display: flex; */
+    -webkit-align-items: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+    margin-left: 10px;
+}
+.custom-file-input {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: calc(2.25rem + 2px);
+    margin: 0;
+    overflow: hidden;
+    opacity: 0;
+}
+.custom-file {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    height: calc(2.25rem + 2px);
+    margin-bottom: 0;
+}
+.input-group>.custom-file, .input-group>.custom-select, .input-group>.form-control, .input-group>.form-control-plaintext {
+    position: relative;
+    -webkit-flex: 1 1 auto;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    width: 1%;
+    min-width: 0;
+    margin-bottom: 0;
+}
+.input-group>.custom-file {
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+.input-group>.custom-file {
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+.input-group {
+    position: relative;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex !important;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-align-items: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+    width: 100%;
+}
+.custom-file-label {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1;
+    height: calc(2.25rem + 2px);
+    padding: 0.375rem 0.75rem;
+    overflow: hidden;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #495057;
+    background-color: #fff;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    box-shadow: none;
+}
+.custom-file-label::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 3;
+    display: block;
+    height: 2.25rem;
+    padding: 0.375rem 0.75rem;
+    line-height: 1.5;
+    color: #495057;
+    content: "Browse";
+    background-color: #e9ecef;
+    border-left: inherit;
+    border-radius: 0 0.25rem 0.25rem 0;
+}
+.custom-file-input:lang(en)~.custom-file-label::after {
+    content: "Browse";
+}
+.custom-file-input:lang(en)~.custom-file-label::after {
+    content: "Загрузить документ";
+}
+.input-group:not(.has-validation)>.custom-file:not(:last-child) .custom-file-label::after, .input-group:not(.has-validation)>.custom-select:not(:last-child), .input-group:not(.has-validation)>.form-control:not(:last-child) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+label {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+.input-group>.custom-file:not(:first-child) .custom-file-label, .input-group>.custom-file:not(:last-child) .custom-file-label {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.custom-control-label::before, .custom-file-label, .custom-select {
+    transition: background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+}
+.modal-header {
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-align-items: flex-start;
+    -ms-flex-align: start;
+    align-items: flex-start;
+    -webkit-justify-content: space-between;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 1rem;
+    border-bottom: 1px solid #e9ecef;
+    border-top-left-radius: calc(0.3rem - 1px);
+    border-top-right-radius: calc(0.3rem - 1px);
+}
+.modal-title {
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+.modal-header .close, .modal-header .mailbox-attachment-close {
+    padding: 1rem;
+    margin: -1rem -1rem -1rem auto !important;
+}
+.close, .mailbox-attachment-close {
+    float: right;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #000;
+    text-shadow: 0 1px 0 #fff;
+    opacity: .5;
+}
+.card-title {
+    float: left;
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin: 0;
+}
+.card-header>.card-tools {
+    float: right;
+    margin-right: -0.625rem;
+}
+.btn-tool {
+    background-color: transparent;
+    color: #adb5bd;
+    font-size: .875rem;
+    margin: -0.75rem 0;
+    padding: 0.25rem 0.5rem;
+}
+.content-header h1 {
+    margin-left: 10px !important;
+}
+
+.card-visa:not(.card-outline)>.card-header {
+    background-color: #2d5f95;
+}
+
+.card-visa .btn-visa {
+    color: #fff;
+    background-color: #2d5f95;
+    border-color: #2d5f95;
+    box-shadow: none;
+}
+
+.card-visa .btn-visa:hover {
+    color: #fff;
+    background-color: #205389;
+    border-color: #205389;
+}

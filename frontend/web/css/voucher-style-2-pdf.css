@@ -1,0 +1,280 @@
+@font-face {
+    font-family: 'Montserrat';
+    font-weight: normal;
+    src: url('../fonts/Montserrat/Montserrat-Regular.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Montserrat';
+    font-weight: bold;
+    src: url('../fonts/Montserrat/Montserrat-Bold.ttf') format('truetype');
+}
+
+/* Общие стили */
+/*body {*/
+/*    font-family: "Montserrat", sans-serif;*/
+/*    background-color: #fff;*/
+/*}*/
+/*.voucher {*/
+/*    max-width: 800px;*/
+/*    background-color: #ffffff;*/
+/*    border: 1px solid #7E7E7E;*/
+/*    border-radius: 25px;*/
+/*    margin: 0 auto;*/
+/*}*/
+/*.voucher-header {*/
+/*    display: flex;*/
+/*    justify-content: space-between;*/
+/*    align-items: center;*/
+/*    padding: 20px;*/
+/*    box-shadow: 0 -5px 0 0px #DC2B1D;*/
+/*    border-radius: 25px;*/
+/*}*/
+/*.voucher-body {*/
+/*    border: 1px solid #7E7E7E;*/
+/*    border-radius: 25px;*/
+/*    margin: 20px;*/
+/*}*/
+/*.voucher-header img {*/
+/*    height: 50px;*/
+/*}*/
+/*.voucher-header h1 {*/
+/*    font-size: 24px;*/
+/*    margin: 0;*/
+/*}*/
+/*.voucher h2 {*/
+/*    text-align: center;*/
+/*    margin-bottom: 15px;*/
+/*    font-size: 18px;*/
+/*}*/
+/*table {*/
+/*    width: 100%;*/
+/*    table-layout: fixed;*/
+/*    border-collapse: collapse;*/
+/*}*/
+/*table, th, td {*/
+/*    border: 1px solid #e4e4e4;*/
+/*}*/
+/*th, td {*/
+/*    padding: 10px;*/
+/*    text-align: center;*/
+/*    border-color: #7E7E7E;*/
+/*    word-break: break-word;*/
+/*}*/
+/*th {*/
+/*    background-color: #F7F5F5;*/
+/*}*/
+/*.no-border {*/
+/*    border: none !important;*/
+/*}*/
+/*.contacts {*/
+/*    text-align: left;*/
+/*    font-size: 14px;*/
+/*    background-color: #F7F5F5;*/
+/*}*/
+/*.row-label {*/
+/*    background-color: #F7F5F5;*/
+/*    font-weight: bold;*/
+/*}*/
+/*.first-table td,*/
+/*.second-table td,*/
+/*.third-table td {*/
+/*    width: 133px;*/
+/*    word-break: break-word;*/
+/*}*/
+/*.four-table td,*/
+/*.four-table th,*/
+/*.four-table_second td,*/
+/*.four-table_second th {*/
+/*    width: 133px;*/
+/*    word-break: break-word;*/
+/*}*/
+/*.five-table td {*/
+/*    width: 250px;*/
+/*}*/
+/*.six-table td {*/
+/*    width: 150px;*/
+/*}*/
+/*.seven-table td {*/
+/*    width: 50%;*/
+/*}*/
+
+/*table.flight_block {*/
+/*    border-collapse: collapse;*/
+/*    margin: 0;*/
+/*    padding: 0;*/
+/*    width: 100%;*/
+/*    table-layout: fixed;*/
+/*    margin-bottom: 20px;*/
+/*}*/
+
+/*table.flight_block tr {*/
+/*    background-color: #f8f8f8;*/
+/*}*/
+
+/*table.flight_block thead tr {*/
+/*    background-color: #EFEFEF;*/
+/*}*/
+
+/*table.flight_block thead th {*/
+/*    width: 120px;*/
+/*    padding: 10px 20px;*/
+/*}*/
+
+/*table.flight_block th,*/
+/*table.flight_block td {*/
+/*    text-align: center;*/
+/*    border: none;*/
+/*}*/
+
+/*table.flight_block td {*/
+/*    font-size: 14px;*/
+/*    font-weight: 500;*/
+/*    padding-top: 18px;*/
+/*    padding-bottom: 18px;*/
+/*}*/
+
+/*table.flight_block th {*/
+/*    font-size: 15px;*/
+/*    font-weight: 600;*/
+/*    padding: 12px 0;*/
+/*}*/
+
+/*table.flight_block .flight__table-column {*/
+/*    background: #e6e6e6;*/
+/*    border-bottom: 1px solid #EFEFEF;*/
+/*}*/
+
+/*table.flight_block .flight__table-column.right-border {*/
+/*    border-right: 1px solid #EFEFEF;*/
+/*}*/
+
+/*table.flight_block thead .flight_second-tr th {*/
+/*    background: #e6e6e6;*/
+/*    font-size: 14px;*/
+/*    font-weight: 400;*/
+/*    border: 1px solid #EFEFEF;*/
+/*}*/
+
+/*table.flight_block thead .flight_second-tr th.right-border {*/
+/*    border-right: 1px solid #EFEFEF;*/
+/*}*/
+
+/*table.flight_block tbody tr:last-child {*/
+/*    border-top: 1px solid #D9D9D9;*/
+/*}*/
+
+/*table.flight_block tbody tr span {*/
+/*    position: relative;*/
+/*}*/
+
+/*table.flight_block tbody .span-trip svg {*/
+/*    position: absolute;*/
+/*    right: 5px;*/
+/*    top: 3px;*/
+/*}*/
+
+/*table.flight_block tbody .span-luggage svg {*/
+/*    position: absolute;*/
+/*    right: 7px;*/
+/*    top: -2px;*/
+/*}*/
+
+
+/* Rebrand Voucher Styles */
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #fff;
+}
+.rebrand-voucher-body {
+    padding-top: 60pt;
+    padding-left: 60pt;
+    padding-right: 60pt;
+    padding-bottom: 60pt;
+    /*background-image: url("https://jazeera.travel/img/voucher/airplane.png");*/
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 50% auto;
+}
+.rebrand-voucher-body .bold {
+    font-weight: bold;
+}
+.rebrand-voucher-body .stroke {
+    text-shadow:
+            -2px -2px 0 #fff,
+            0   -2px 0 #fff,
+            2px -2px 0 #fff,
+            -2px  0   0 #fff,
+            2px  0   0 #fff,
+            -2px  2px 0 #fff,
+            0    2px 0 #fff,
+            2px  2px 0 #fff;
+}
+.rebrand-voucher__header {
+    margin-bottom: 50px;
+}
+.rebrand-voucher__header-info-table,
+.rebrand-voucher__header-info-table td {
+    border: none;
+}
+.rebrand-voucher__header-info-table {
+    width: 100%;
+}
+.rebrand-voucher__header-logo {
+    width: 30%;
+}
+.rebrand-voucher__header-info {
+    width: 70%;
+    text-align: right;
+    vertical-align: bottom;
+}
+.rebrand-voucher-body .rebrand-table-order__info,
+.rebrand-voucher-body .rebrand-table-tourist-info,
+.rebrand-voucher-body .rebrand-table-detail-flight,
+.rebrand-voucher-body .rebrand-table-transfer-info {
+    width: 100%;
+    margin-bottom: 20pt;
+}
+.rebrand-voucher-body .rebrand-table-order__info td,
+.rebrand-voucher-body .rebrand-table-tourist-info td,
+.rebrand-voucher-body .rebrand-table-detail-flight td,
+.rebrand-voucher-body .rebrand-table-transfer-info td {
+    width: 16.6%;
+}
+.rebrand-table-order__info,
+.rebrand-table-tourist-info,
+.rebrand-table-detail-flight,
+.rebrand-table-transfer-info {
+    border-collapse: collapse;
+}
+.rebrand-table-order__info td,
+.rebrand-table-order__info th,
+.rebrand-table-tourist-info td,
+.rebrand-table-tourist-info th,
+.rebrand-table-detail-flight td,
+.rebrand-table-detail-flight th,
+.rebrand-table-transfer-info td,
+.rebrand-table-transfer-info th {
+    text-align: left;
+    font-size: 12pt;
+    padding: 5pt;
+}
+.rebrand-table-order__info th,
+.rebrand-table-tourist-info th,
+.rebrand-table-detail-flight th,
+.rebrand-table-transfer-info th {
+    background: transparent;
+    font-size: 18pt;
+    padding-top: 10pt;
+    padding-bottom: 10pt;
+    border: 3px dotted rgba(166, 166, 166, 1);
+    border-bottom: none;
+}
+.rebrand-table-order__info td,
+.rebrand-table-tourist-info td,
+.rebrand-table-detail-flight td,
+.rebrand-table-transfer-info td {
+    border: 3px dotted rgba(166, 166, 166, 1);
+}
+.no-border {
+    border: none;
+}

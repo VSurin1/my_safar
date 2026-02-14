@@ -1,0 +1,4 @@
+.sidebar-menu li:nth-child(11),
+.sidebar-menu li:nth-child(12) {
+    display: none;
+}

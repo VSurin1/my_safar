@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"><g fill="#387DFF" fill-rule="evenodd"
+    transform="translate(2 2)">
+    <circle cx="10.143" cy="2.143" r="2.143" fill-opacity=".84"></circle>
+    <circle cx="10.143" cy="17.143" r="2.143" fill-opacity=".35"></circle>
+    <circle cx="16.927" cy="5.927" r="2.143" transform="rotate(60 16.927 5.927)"></circle>
+    <circle cx="2.927" cy="13.927" r="2.143" fill-opacity=".51" transform="rotate(60 2.927 13.927)"></circle>
+    <circle cx="16.927" cy="13.927" r="2.143" fill-opacity=".18" transform="rotate(120 16.927 13.927)"></circle>
+    <circle cx="3.053" cy="6.071" r="2.143" fill-opacity=".67" transform="rotate(120 3.053 6.071)"></circle>
+  </g></svg>

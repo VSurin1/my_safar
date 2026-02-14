@@ -1,0 +1,398 @@
+[
+  {
+    "id": "51",
+    "name": "Ambotis Holidays"
+  },
+  {
+    "id": "171",
+    "name": "Amigo S"
+  },
+  {
+    "id": "205",
+    "name": "Amigo Tours"
+  },
+  {
+    "id": "19",
+    "name": "Anex"
+  },
+  {
+    "id": "384",
+    "name": "Anex (UA)"
+  },
+  {
+    "id": "7",
+    "name": "Biblio Globus"
+  },
+  {
+    "id": "313",
+    "name": "CALYPSO TOUR (KZ)"
+  },
+  {
+    "id": "162",
+    "name": "China Travel"
+  },
+  {
+    "id": "415",
+    "name": "ClickVoyage"
+  },
+  {
+    "id": "6",
+    "name": "Coral Travel"
+  },
+  {
+    "id": "165",
+    "name": "De Visu"
+  },
+  {
+    "id": "237",
+    "name": "DVM-TOUR"
+  },
+  {
+    "id": "447",
+    "name": "EduClub"
+  },
+  {
+    "id": "431",
+    "name": "Elite Travel"
+  },
+  {
+    "id": "199",
+    "name": "Evroport"
+  },
+  {
+    "id": "112",
+    "name": "Express Tours"
+  },
+  {
+    "id": "246",
+    "name": "Globus-Tour"
+  },
+  {
+    "id": "304",
+    "name": "Good Time Travel"
+  },
+  {
+    "id": "113",
+    "name": "Grand"
+  },
+  {
+    "id": "20",
+    "name": "ICS Travel Group"
+  },
+  {
+    "id": "394",
+    "name": "Intensive SPA Tour"
+  },
+  {
+    "id": "123",
+    "name": "ITM Group"
+  },
+  {
+    "id": "257",
+    "name": "Join UP! (UA)"
+  },
+  {
+    "id": "260",
+    "name": "KANDAGAR"
+  },
+  {
+    "id": "218",
+    "name": "KazTour (KZ)"
+  },
+  {
+    "id": "322",
+    "name": "KAZUNION (KZ)"
+  },
+  {
+    "id": "194",
+    "name": "Kompas (KZ)"
+  },
+  {
+    "id": "448",
+    "name": "Krasnaya Polyana Resort"
+  },
+  {
+    "id": "142",
+    "name": "More Travel"
+  },
+  {
+    "id": "213",
+    "name": "Mouzenidis Travel"
+  },
+  {
+    "id": "449",
+    "name": "OneTouchTravel"
+  },
+  {
+    "id": "14",
+    "name": "PAC GROUP"
+  },
+  {
+    "id": "450",
+    "name": "PEGAS"
+  },
+  {
+    "id": "3",
+    "name": "Pegas Touristik"
+  },
+  {
+    "id": "323",
+    "name": "PROTOUR (KZ)"
+  },
+  {
+    "id": "301",
+    "name": "Robinson Tours"
+  },
+  {
+    "id": "418",
+    "name": "RTS TOUR"
+  },
+  {
+    "id": "191",
+    "name": "SANAT TOUR (KZ)"
+  },
+  {
+    "id": "382",
+    "name": "Selfie Travel (KZ)"
+  },
+  {
+    "id": "158",
+    "name": "SOLVEX"
+  },
+  {
+    "id": "430",
+    "name": "Summer Tour"
+  },
+  {
+    "id": "54",
+    "name": "Sunmar"
+  },
+  {
+    "id": "433",
+    "name": "Tartus Tour"
+  },
+  {
+    "id": "4",
+    "name": "TEZ TOUR"
+  },
+  {
+    "id": "395",
+    "name": "Time Voyage (BY)"
+  },
+  {
+    "id": "340",
+    "name": "TOUR A VENT"
+  },
+  {
+    "id": "206",
+    "name": "TPG (Travel Professional Group)"
+  },
+  {
+    "id": "380",
+    "name": "TUI"
+  },
+  {
+    "id": "445",
+    "name": "TUI (BY)"
+  },
+  {
+    "id": "350",
+    "name": "TUI (UA)"
+  },
+  {
+    "id": "78",
+    "name": "UNEX"
+  },
+  {
+    "id": "432",
+    "name": "UNICORN"
+  },
+  {
+    "id": "49",
+    "name": "Vilar Tours"
+  },
+  {
+    "id": "443",
+    "name": "Vinpearl Travel"
+  },
+  {
+    "id": "369",
+    "name": "Voyager Group"
+  },
+  {
+    "id": "65",
+    "name": "Zeus Travel (UA)"
+  },
+  {
+    "id": "252",
+    "name": "Алеан"
+  },
+  {
+    "id": "131",
+    "name": "Арт-Тревел"
+  },
+  {
+    "id": "83",
+    "name": "АРТ-ТУР"
+  },
+  {
+    "id": "293",
+    "name": "АэроБелСервис (BY)"
+  },
+  {
+    "id": "392",
+    "name": "АэроТур"
+  },
+  {
+    "id": "436",
+    "name": "Болеро тур"
+  },
+  {
+    "id": "41",
+    "name": "Бон Тур"
+  },
+  {
+    "id": "345",
+    "name": "Ванд"
+  },
+  {
+    "id": "87",
+    "name": "ВЕДИ ГРУПП"
+  },
+  {
+    "id": "130",
+    "name": "Вест Тревел"
+  },
+  {
+    "id": "296",
+    "name": "ВОЯЖТУР (BY)"
+  },
+  {
+    "id": "277",
+    "name": "Время-тур"
+  },
+  {
+    "id": "108",
+    "name": "Дельта"
+  },
+  {
+    "id": "153",
+    "name": "Дельфин"
+  },
+  {
+    "id": "42",
+    "name": "Злата Прага"
+  },
+  {
+    "id": "274",
+    "name": "ИННА ТУР"
+  },
+  {
+    "id": "122",
+    "name": "ИНТЕРСИТИ (BY)"
+  },
+  {
+    "id": "184",
+    "name": "Интерюнион"
+  },
+  {
+    "id": "9",
+    "name": "Интурист"
+  },
+  {
+    "id": "355",
+    "name": "КРИПТОН"
+  },
+  {
+    "id": "444",
+    "name": "Курорт Miracleon"
+  },
+  {
+    "id": "156",
+    "name": "Мальдивиана"
+  },
+  {
+    "id": "152",
+    "name": "Меридиан-экспресс"
+  },
+  {
+    "id": "214",
+    "name": "Меркурий"
+  },
+  {
+    "id": "231",
+    "name": "МУЛЬТИТУР"
+  },
+  {
+    "id": "439",
+    "name": "ПАКС"
+  },
+  {
+    "id": "344",
+    "name": "Пантеон Тревел"
+  },
+  {
+    "id": "282",
+    "name": "Петрополитана тур"
+  },
+  {
+    "id": "182",
+    "name": "Питертур"
+  },
+  {
+    "id": "343",
+    "name": "Планета Travel"
+  },
+  {
+    "id": "219",
+    "name": "ПЛАНЕТА СОЧИ"
+  },
+  {
+    "id": "302",
+    "name": "Премьера"
+  },
+  {
+    "id": "306",
+    "name": "Ривьера Сочи"
+  },
+  {
+    "id": "145",
+    "name": "Роза Ветров"
+  },
+  {
+    "id": "292",
+    "name": "Ростинг (BY)"
+  },
+  {
+    "id": "38",
+    "name": "Русский Экспресс"
+  },
+  {
+    "id": "238",
+    "name": "Русь-Тур"
+  },
+  {
+    "id": "429",
+    "name": "РЭ-Online express"
+  },
+  {
+    "id": "417",
+    "name": "СЛЕТАТЬ.ТУР"
+  },
+  {
+    "id": "361",
+    "name": "Спейс Тревел"
+  },
+  {
+    "id": "81",
+    "name": "Спектрум"
+  },
+  {
+    "id": "244",
+    "name": "Тари Тур"
+  },
+  {
+    "id": "46",
+    "name": "Тройка Холдинг"
+  }
+]

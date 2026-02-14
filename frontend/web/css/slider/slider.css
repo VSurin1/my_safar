@@ -1,0 +1,404 @@
+.slider-container {
+    width: 75%;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+/* Slider Arrows */
+
+.slider-container .slick-prev {
+    width: 36px;
+    height: 33px;
+    left: 25px;
+    z-index: 1;
+}
+.slider-container .slick-next {
+    width: 36px;
+    height: 33px;
+    right: 25px;
+}
+
+.slider-container .slick-prev:before, 
+.slider-container .slick-next:before {
+    font-size: 36px;
+}
+
+/* Slider Title */
+
+.slider-title {
+    color: #4a4a4a;
+    font-weight: 700;
+    font-style: normal;
+    text-align: center;
+}
+
+/* Slider Responsive */
+
+@media (min-width: 1440px) and (max-width:1600px) {
+    .slider-container {
+        width: 80%;
+    }
+}
+@media (min-width: 1600px) {
+    .slider-container {
+        width: 70%;
+    }
+}
+@media (min-width: 1920px) {
+    .slider-container{
+        width: 60%;
+    }
+}
+
+@media (min-width: 568px) and (min-aspect-ratio: 17/10) {
+    .slider-title {
+        line-height: 1;
+        font-size: 5.5vh;
+        padding: 10.125vh 0 0;
+    }
+}
+
+@media (min-width: 768px) and (max-aspect-ratio: 17/10) {
+    .slider-title {
+        line-height: 1;
+        font-size: 3.19vw;
+        padding: 5.5325vw 0 0.3625vw;
+    }
+}
+
+@media (max-width: 767px) and (min-width: 568px) {
+    .slider-title {
+        line-height: 1;
+        font-size: 3.19vw;
+        padding: 10.5325vw 0 0.3625vw;
+    }
+}
+
+@media (max-width: 567px) {
+    .slider-title {
+        text-align: center;
+        font-size: 7.4666666667vw;
+        line-height: 9.3333333333vw;
+        padding: 15.6666666667vw 3vw 0;
+    }
+}
+
+.main__page-slider {
+    width: 100%;
+}
+.main__page-slider .main__page-slider-item {
+    display: block;
+    width: 100% !important;
+    height: 700px !important;
+    overflow: hidden;
+    position: relative;
+}
+
+.main__page-slider .main__page-slider-item {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.main__page-slider .owl-prev,
+.main__page-slider .owl-next {
+    background: #fff !important;
+    border: none;
+    padding: 15px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%;
+    line-height: 0 !important;
+}
+
+.main__page-slider .owl-prev {
+    left: 30px;
+}
+
+.main__page-slider .owl-next {
+    right: 30px;
+}
+
+.main__page-slider .owl-prev:hover,
+.main__page-slider .owl-next:hover {
+    background: rgba(255, 255, 255, 0.8) !important;
+}
+
+.main__page-slider .owl-prev svg,
+.main__page-slider .owl-next svg {
+    width: 35px;
+    height: 35px;
+}
+
+.main__page-slider .owl-dots {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 10px;
+    margin-top: 20px;
+}
+
+.main__page-slider .owl-dots .owl-dot {
+    background: #00000036;
+    border-radius: 50%;
+}
+
+.main__page-slider .owl-dots .owl-dot.active {
+    background: #000;
+    border-radius: 50%;
+}
+
+.main__page-slider .owl-dots .owl-dot:hover {
+    background: #000;
+}
+
+.main__page-slider .owl-dots .owl-dot span {
+    display: block;
+    width: 7px;
+    height: 7px;
+}
+
+/* Rebrand */
+.rebrand .main__page-slider .owl-prev,
+.rebrand .main__page-slider .owl-next {
+    top: initial;
+    bottom: 8%;
+}
+.rebrand .main__page-slider .owl-prev {
+    left: initial;
+    right: 100px;
+}
+
+.rebrand .main__page-slider .owl-next {
+    right: 50px;
+}
+.rebrand .main__page-slider .owl-dots .owl-dot.active {
+    background: var(--second-red-color);
+}
+
+.rebrand .main__page-slider .owl-dots .owl-dot:hover {
+    background: var(--second-red-color);
+}
+/*.rebrand .reccomended-hotels__slider .reccomended-hotels__slider-item {*/
+/*    display: flex;*/
+/*    align-items: end;*/
+/*    height: 465px;*/
+/*}*/
+/*.rebrand .reccomended-hotels__slider .owl-item.active.first .reccomended-hotels__slider-item {*/
+/*    align-items: start;*/
+/*}*/
+.rebrand .recommended-hotels .recommended-hotels__slider-columns {
+    display: flex;
+    gap: 35px;
+}
+.rebrand .recommended-hotels .recommended-hotels__slider-columns .recommended-hotels__slider-first-column {
+    width: 30%;
+}
+.rebrand .recommended-hotels .recommended-hotels__slider-columns .recommended-hotels__slider-second-column {
+    display: flex;
+    width: 65%;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.rebrand .reccomended-hotels__slider-second {
+    flex: 1;
+    align-content: end;
+}
+.rebrand .reccomended-hotels__slider-first .owl-item .reccomended-hotels__slider-first-item-link .reccomended-hotels__slider-first-item-main-img {
+    height: 415px;
+    border-radius: 7px;
+    object-fit: cover;
+}
+.rebrand .reccomended-hotels__slider-second .owl-item .reccomended-hotels__slider-second-item-link .reccomended-hotels__slider-second-item-main-img {
+    height: 232px;
+    border-radius: 7px;
+    object-fit: cover;
+}
+/*.rebrand .reccomended-hotels__slider .owl-item.active.first .reccomended-hotels__slider-item-link .reccomended-hotels__slider-item-main-img {*/
+/*    height: 415px;*/
+/*}*/
+/*.rebrand .reccomended-hotels__slider .reccomended-hotels__slider-item-link {*/
+/*    width: 100%;*/
+/*}*/
+.rebrand .reccomended-hotels__slider-first .reccomended-hotels__slider-first-item-link .reccomended-hotels__slider-first-item-title,
+.rebrand .reccomended-hotels__slider-second .reccomended-hotels__slider-second-item-link .reccomended-hotels__slider-second-item-title {
+    margin-top: 15px;
+    height: 35px;
+}
+.rebrand .reccomended-hotels__slider-first .reccomended-hotels__slider-first-item-info,
+.rebrand .reccomended-hotels__slider-second .reccomended-hotels__slider-second-item-info {
+    display: flex;
+    align-items: baseline;
+    gap: 13px;
+}
+.rebrand .reccomended-hotels__slider-first .reccomended-hotels__slider-first-item-info-rate-block,
+.rebrand .reccomended-hotels__slider-second .reccomended-hotels__slider-second-item-info-rate-block {
+    display: flex;
+    gap: 1px;
+}
+.rebrand .reccomended-hotels__slider-first .reccomended-hotels__slider-first-item-info-rate-block .reccomended-hotels__slider-first-item-info-rate-number,
+.rebrand .reccomended-hotels__slider-second .reccomended-hotels__slider-second-item-info-rate-block .reccomended-hotels__slider-second-item-info-rate-number {
+    font-size: 16px;
+    color: #000;
+    font-weight: 400;
+}
+.rebrand .reccomended-hotels__slider-first .reccomended-hotels__slider-first-item-info-rate-block .reccomended-hotels__slider-first-item-info-rate-star,
+.rebrand .reccomended-hotels__slider-second .reccomended-hotels__slider-second-item-info-rate-block .reccomended-hotels__slider-second-item-info-rate-star {
+    width: 14px;
+    height: 14px;
+}
+.rebrand .reccomended-hotels__slider-first.owl-carousel .owl-nav {
+    display: none;
+}
+.rebrand .reccomended-hotels__slider-second.owl-carousel .owl-nav button.owl-next,
+.rebrand .reccomended-hotels__slider-second.owl-carousel .owl-nav button.owl-prev {
+    position: absolute;
+    padding: 8px 15px !important;
+    border: 1px solid #DBDBDB;
+    border-radius: 50%;
+    display: flex;
+}
+.rebrand .reccomended-hotels__slider-second.owl-carousel .owl-nav button.owl-next:hover,
+.rebrand .reccomended-hotels__slider-second.owl-carousel .owl-nav button.owl-prev:hover {
+    border: 1px solid #B5B5B5;
+}
+.rebrand .reccomended-hotels__slider-second.owl-carousel .owl-nav button.owl-next:hover svg path,
+.rebrand .reccomended-hotels__slider-second.owl-carousel .owl-nav button.owl-prev:hover svg path {
+    stroke: #B5B5B5;
+}
+.rebrand .reccomended-hotels__slider-second .owl-next {
+    top: 0;
+    right: 0;
+}
+.rebrand .reccomended-hotels__slider-second .owl-prev {
+    top: 0;
+    right: 50px;
+}
+.rebrand .recommended-tours {
+    margin-bottom: 145px;
+}
+.rebrand .recommended-tours__slider .recommended-tours__slider-item,
+.rebrand .recommended-transfers__slider .recommended-transfers__slider-item,
+.rebrand .recommended-visa__slider .recommended-visa__slider-item {
+    color: #000;
+    position: relative;
+    display: block;
+    height: 275px;
+    border-radius: 7px;
+    overflow: hidden;
+}
+.rebrand .recommended-tours__slider .recommended-tours__slider-item:before,
+.rebrand .recommended-transfers__slider .recommended-transfers__slider-item:before,
+.rebrand .recommended-visa__slider .recommended-visa__slider-item:before {
+    content: '';
+    background: #0000004d;
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+}
+.rebrand .recommended-tours__slider .recommended-tours__slider-item .recommended-tours__slider-item-date,
+.rebrand .recommended-transfers__slider .recommended-transfers__slider-item .recommended-transfers__slider-item-price,
+.rebrand .recommended-visa__slider .recommended-visa__slider-item .recommended-visa__slider-item-price {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 3;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+}
+.rebrand .recommended-tours__slider .recommended-tours__slider-item .recommended-tours__slider-item-tour-img,
+.rebrand .recommended-transfers__slider .recommended-transfers__slider-item .recommended-transfers__slider-item-transfer-img,
+.rebrand .recommended-visa__slider .recommended-visa__slider-item .recommended-visa__slider-item-visa-img {
+    height: 100%;
+    object-fit: cover;
+}
+.rebrand .recommended-tours__slider .recommended-tours__slider-item .recommended-tours__slider-item-info,
+.rebrand .recommended-transfers__slider .recommended-transfers__slider-item .recommended-transfers__slider-item-info,
+.rebrand .recommended-visa__slider .recommended-visa__slider-item .recommended-visa__slider-item-info {
+    position: absolute;
+    bottom: 0;
+    padding: 20px;
+    z-index: 3;
+    color: #fff;
+}
+.rebrand .recommended-tours__slider .recommended-tours__slider-item .recommended-tours__slider-item-info .recommended-tours__slider-item-title,
+.rebrand .recommended-transfers__slider .recommended-transfers__slider-item .recommended-transfers__slider-item-info .recommended-transfers__slider-item-title,
+.rebrand .recommended-visa__slider .recommended-visa__slider-item .recommended-visa__slider-item-info .recommended-visa__slider-item-title {
+    color: #fff !important;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+.rebrand .recommended-tours__slider .recommended-tours__slider-item .recommended-tours__slider-item-info .recommended-tours__slider-item-nights {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.rebrand .recommended-tours__slider .recommended-tours__slider-item .recommended-tours__slider-item-info .recommended-tours__slider-item-desc,
+.rebrand .recommended-visa__slider .recommended-visa__slider-item .recommended-visa__slider-item-info .recommended-visa__slider-item-desc {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 15px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    white-space: normal;
+}
+.rebrand .recommended-tours__slider.owl-carousel .owl-nav button.owl-next,
+.rebrand .recommended-tours__slider.owl-carousel .owl-nav button.owl-prev,
+.rebrand .recommended-transfers__slider.owl-carousel .owl-nav button.owl-next,
+.rebrand .recommended-transfers__slider.owl-carousel .owl-nav button.owl-prev,
+.rebrand .recommended-visa__slider.owl-carousel .owl-nav button.owl-next,
+.rebrand .recommended-visa__slider.owl-carousel .owl-nav button.owl-prev {
+    position: absolute;
+    padding: 8px 14px !important;
+    border: 1px solid #DBDBDB;
+    border-radius: 50%;
+    background: #fff;
+}
+.rebrand .recommended-tours__slider.owl-carousel .owl-nav button.owl-next:hover,
+.rebrand .recommended-tours__slider.owl-carousel .owl-nav button.owl-prev:hover,
+.rebrand .recommended-transfers__slider.owl-carousel .owl-nav button.owl-next:hover,
+.rebrand .recommended-transfers__slider.owl-carousel .owl-nav button.owl-prev:hover,
+.rebrand .recommended-visa__slider.owl-carousel .owl-nav button.owl-next:hover,
+.rebrand .recommended-visa__slider.owl-carousel .owl-nav button.owl-prev:hover {
+    border: 1px solid #B5B5B5;
+}
+.rebrand .recommended-tours__slider.owl-carousel .owl-nav button.owl-next:hover svg path,
+.rebrand .recommended-tours__slider.owl-carousel .owl-nav button.owl-prev:hover svg path,
+.rebrand .recommended-transfers__slider.owl-carousel .owl-nav button.owl-next:hover svg path,
+.rebrand .recommended-transfers__slider.owl-carousel .owl-nav button.owl-prev:hover svg path,
+.rebrand .recommended-visa__slider.owl-carousel .owl-nav button.owl-next:hover svg path,
+.rebrand .recommended-visa__slider.owl-carousel .owl-nav button.owl-prev:hover svg path {
+    stroke: #B5B5B5;
+}
+.rebrand .recommended-tours__slider .owl-next,
+.rebrand .recommended-transfers__slider .owl-next,
+.rebrand .recommended-visa__slider .owl-next {
+    top: 45%;
+    right: -20px;
+}
+.rebrand .recommended-tours__slider .owl-prev,
+.rebrand .recommended-transfers__slider .owl-prev,
+.rebrand .recommended-visa__slider .owl-prev {
+    top: 45%;
+    left: -20px;
+}
+.rebrand .main__page-slider .main__page-slider-item {
+    height: 465px !important;
+}
+@media screen and (min-width: 1920px) {
+    .rebrand .main__page-slider .main__page-slider-item {
+        height: 650px !important;
+    }
+}

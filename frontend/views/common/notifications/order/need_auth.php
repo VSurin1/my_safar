@@ -1,0 +1,1 @@
+<div class="ino-ourclient-auth mb-5" style="width: 100%; margin-top: 40px; background: #e581817a;padding: 10px 15px;color: #000;border-left: 4px solid #ee1d23;"><?= Yii::t('app', 'Здравствуйте, Авторизуйтесь чтобы продолжить заказ') ?></div>

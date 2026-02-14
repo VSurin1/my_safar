@@ -1,0 +1,463 @@
+.en-language,
+.uz-language,
+.tr-language,
+.ky-language,
+.kk-language {
+    top: 0 !important;
+}
+
+.en-language .header .menu__list .menu__item .menu__link-title,
+.uz-language .header .menu__list .menu__item .menu__link-title,
+.tr-language .header .menu__list .menu__item .menu__link-title,
+.ky-language .header .menu__list .menu__item .menu__link-title,
+.kk-language .header .menu__list .menu__item .menu__link-title {
+    width: 65px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.en-language .header .menu__list .menu__item .menu__link-title span::-webkit-scrollbar,
+.uz-language .header .menu__list .menu__item .menu__link-title span::-webkit-scrollbar,
+.tr-language .header .menu__list .menu__item .menu__link-title span::-webkit-scrollbar,
+.ky-language .header .menu__list .menu__item .menu__link-title span::-webkit-scrollbar,
+.kk-language .header .menu__list .menu__item .menu__link-title span::-webkit-scrollbar {
+    display: none;
+}
+
+.en-language .header .menu__list .menu__item .menu__link-title span,
+.uz-language .header .menu__list .menu__item .menu__link-title span,
+.tr-language .header .menu__list .menu__item .menu__link-title span,
+.ky-language .header .menu__list .menu__item .menu__link-title span,
+.kk-language .header .menu__list .menu__item .menu__link-title span {
+    width: auto;
+    overflow-y: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.en-language .tabs-main__navigation button,
+.uz-language .tabs-main__navigation button,
+.tr-language .tabs-main__navigation button,
+.ky-language .tabs-main__navigation button,
+.kk-language .tabs-main__navigation button {
+    white-space: nowrap;
+}
+
+/* .uz-language #home-blocks .button.contained,
+.tr-language #home-blocks .button.contained,
+.ky-language #home-blocks .button.contained,
+.kk-language #home-blocks .button.contained {
+    line-height: 4.5vh;
+} */
+
+.uz-language #home-blocks .button.btn-open-popup-registry,
+.tr-language #home-blocks .button.btn-open-popup-registry,
+.ky-language #home-blocks .button.btn-open-popup-registry,
+.kk-language #home-blocks .button.btn-open-popup-registry {
+    line-height: 7.5vh;
+}
+
+.uz-language .main-footer__title,
+.tr-language .main-footer__title,
+.ky-language .main-footer__title,
+.kk-language .main-footer__title {
+    text-align: left;
+}
+
+.uz-language #home-blocks .ruled__text,
+.tr-language #home-blocks .ruled__text,
+.ky-language #home-blocks .ruled__text,
+.kk-language #home-blocks .ruled__text {
+    width: 30.5vw;
+}
+
+.kk-language .card-date-second__date {
+    width: 50px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.kk-language .card-date-second__date font:first-child {
+    overflow-y: scroll;
+}
+
+.uz-language .main-footer__title,
+.tr-language .main-footer__title,
+.ky-language .main-footer__title,
+.kk-language .main-footer__title {
+    word-break: break-word;
+}
+
+.en-language .search-btn font:first-child,
+.tr-language .search-btn font:first-child,
+.uz-language .search-btn font:first-child,
+.kk-language .search-btn font:first-child,
+.ky-language .search-btn font:first-child {
+    overflow-y: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+
+}
+
+.en-language .search-btn font:first-child::-webkit-scrollbar,
+.tr-language .search-btn font:first-child::-webkit-scrollbar,
+.uz-language .search-btn font:first-child::-webkit-scrollbar,
+.kk-language .search-btn font:first-child::-webkit-scrollbar,
+.ky-language .search-btn font:first-child::-webkit-scrollbar {
+    display: none;
+
+}
+
+.en-language .card-date__content_experience,
+.tr-language .card-date__content_experience,
+.uz-language .card-date__content_experience,
+.kk-language .card-date__content_experience,
+.ky-language .card-date__content_experience {
+    width: 75px;
+    word-break: break-word;
+}
+
+.en-language .popupBack .popup .popup__form .popup__form_chose .chose__navigate .form_toggle-item label,
+.tr-language .popupBack .popup .popup__form .popup__form_chose .chose__navigate .form_toggle-item label,
+.uz-language .popupBack .popup .popup__form .popup__form_chose .chose__navigate .form_toggle-item label,
+.kk-language .popupBack .popup .popup__form .popup__form_chose .chose__navigate .form_toggle-item label,
+.ky-language .popupBack .popup .popup__form .popup__form_chose .chose__navigate .form_toggle-item label {
+    padding: 2px 10px;
+}
+
+.en-language .popupBack .popup .popup__form .popup__link,
+.tr-language .popupBack .popup .popup__form .popup__link,
+.uz-language .popupBack .popup .popup__form .popup__link,
+.kk-language .popupBack .popup .popup__form .popup__link,
+.ky-language .popupBack .popup .popup__form .popup__link {
+    height: 40px;
+}
+
+.en-language .page-wrapper.compact-wrapper .page-body-wrapper header.main-nav .main-navbar .nav-menu > li a,
+.tr-language .page-wrapper.compact-wrapper .page-body-wrapper header.main-nav .main-navbar .nav-menu > li a,
+.uz-language .page-wrapper.compact-wrapper .page-body-wrapper header.main-nav .main-navbar .nav-menu > li a,
+.kk-language .page-wrapper.compact-wrapper .page-body-wrapper header.main-nav .main-navbar .nav-menu > li a,
+.ky-language .page-wrapper.compact-wrapper .page-body-wrapper header.main-nav .main-navbar .nav-menu > li a {
+    display: flex;
+    align-items: center;
+}
+
+.en-language .page-wrapper .page-body-wrapper .main-nav .main-navbar .nav-menu .dropdown .nav-link span:not(.badge),
+.tr-language .page-wrapper .page-body-wrapper .main-nav .main-navbar .nav-menu .dropdown .nav-link span:not(.badge),
+.uz-language .page-wrapper .page-body-wrapper .main-nav .main-navbar .nav-menu .dropdown .nav-link span:not(.badge),
+.kk-language .page-wrapper .page-body-wrapper .main-nav .main-navbar .nav-menu .dropdown .nav-link span:not(.badge),
+.ky-language .page-wrapper .page-body-wrapper .main-nav .main-navbar .nav-menu .dropdown .nav-link span:not(.badge) {
+    width: 100%;
+    word-break: break-word;
+}
+
+.en-language .functionBox .search .search__union .search__block .search__items .search__item .search__box .search__setting .search__price-sale,
+.tr-language .functionBox .search .search__union .search__block .search__items .search__item .search__box .search__setting .search__price-sale,
+.uz-language .functionBox .search .search__union .search__block .search__items .search__item .search__box .search__setting .search__price-sale,
+.kk-language .functionBox .search .search__union .search__block .search__items .search__item .search__box .search__setting .search__price-sale,
+.ky-language .functionBox .search .search__union .search__block .search__items .search__item .search__box .search__setting .search__price-sale {
+    white-space: pre-wrap;
+    margin-bottom: 24px;
+    line-height: 1;
+}
+
+.en-language .installment-plan-name,
+.tr-language .installment-plan-name,
+.uz-language .installment-plan-name,
+.kk-language .installment-plan-name,
+.ky-language .installment-plan-name {
+    width: auto !important;
+    max-width: 75px;
+    margin-right: 5px;
+    white-space: nowrap;
+    overflow-y: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.en-language .installment-plan-name::-webkit-scrollbar,
+.tr-language .installment-plan-name::-webkit-scrollbar,
+.uz-language .installment-plan-name::-webkit-scrollbar,
+.kk-language .installment-plan-name::-webkit-scrollbar,
+.ky-language .installment-plan-name::-webkit-scrollbar {
+    display: none;
+}
+
+.en-language .search__block_item span font,
+.tr-language .search__block_item span font,
+.uz-language .search__block_item span font,
+.kk-language .search__block_item span font,
+.ky-language .search__block_item span font {
+    width: auto;
+    max-width: 75px;
+    white-space: nowrap;
+    overflow-y: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.en-language .search__block_item span font::-webkit-scrollbar,
+.tr-language .search__block_item span font::-webkit-scrollbar,
+.uz-language .search__block_item span font::-webkit-scrollbar,
+.kk-language .search__block_item span font::-webkit-scrollbar,
+.ky-language .search__block_item span font::-webkit-scrollbar {
+    display: none;
+}
+ 
+@media screen and (min-width: 1600px) {
+    .en-language .card-date-second__price,
+    .tr-language .card-date-second__price,
+    .uz-language .card-date-second__price,
+    .kk-language .card-date-second__price,
+    .ky-language .card-date-second__price {
+        text-align: end;
+    }
+    .en-language .header .menu__list .menu__item .menu__link-title,
+    .uz-language .header .menu__list .menu__item .menu__link-title,
+    .tr-language .header .menu__list .menu__item .menu__link-title,
+    .ky-language .header .menu__list .menu__item .menu__link-title,
+    .kk-language .header .menu__list .menu__item .menu__link-title {
+        width: 90px;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .en-language .header .menu__list .menu__item .menu__link-title,
+    .uz-language .header .menu__list .menu__item .menu__link-title,
+    .tr-language .header .menu__list .menu__item .menu__link-title,
+    .ky-language .header .menu__list .menu__item .menu__link-title,
+    .kk-language .header .menu__list .menu__item .menu__link-title {
+        width: 80px;
+    }
+}
+
+@media screen and (max-width: 1440px) {
+    .en-language #home-blocks .computation__subtitle font:first-child,
+    .uz-language #home-blocks .computation__subtitle font:first-child,
+    .tr-language #home-blocks .computation__subtitle font:first-child,
+    .ky-language #home-blocks .computation__subtitle font:first-child,
+    .kk-language #home-blocks .computation__subtitle font:first-child {
+        display: inline-block;
+        width: 14vw;
+        max-width: 14vw;
+        white-space: nowrap;
+        overflow-y: scroll;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .en-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar,
+    .uz-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar,
+    .tr-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar,
+    .ky-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar,
+    .kk-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    .en-language .header .menu__list .menu__item .menu__link-title,
+    .uz-language .header .menu__list .menu__item .menu__link-title,
+    .tr-language .header .menu__list .menu__item .menu__link-title,
+    .ky-language .header .menu__list .menu__item .menu__link-title,
+    .kk-language .header .menu__list .menu__item .menu__link-title {
+        width: auto;
+        max-width: 100px;
+        white-space: nowrap;
+        overflow: inherit;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .en-language .functionBox .card-date-second__price,
+    .tr-language .functionBox .card-date-second__price,
+    .uz-language .functionBox .card-date-second__price,
+    .kk-language .functionBox .card-date-second__price,
+    .ky-language .functionBox .card-date-second__price {
+        text-align: end;
+    }
+}
+
+@media screen and (max-width: 1280px) and (min-width: 1200px) {
+    .en-language .card-date__total-price,
+    .tr-language .card-date__total-price,
+    .uz-language .card-date__total-price,
+    .kk-language .card-date__total-price,
+    .ky-language .card-date__total-price {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .en-language .card-date__content_experience,
+    .tr-language .card-date__content_experience,
+    .uz-language .card-date__content_experience,
+    .kk-language .card-date__content_experience,
+    .ky-language .card-date__content_experience {
+        width: 100px;
+        word-break: break-word;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .en-language .header .menu__list .menu__item .menu__link-title,
+    .uz-language .header .menu__list .menu__item .menu__link-title,
+    .tr-language .header .menu__list .menu__item .menu__link-title,
+    .ky-language .header .menu__list .menu__item .menu__link-title,
+    .kk-language .header .menu__list .menu__item .menu__link-title {
+        width: auto;
+        max-width: 100px;
+        white-space: nowrap;
+        overflow: inherit;
+    }
+    .en-language .search__block_item span font,
+    .tr-language .search__block_item span font,
+    .uz-language .search__block_item span font,
+    .kk-language .search__block_item span font,
+    .ky-language .search__block_item span font {
+        width: auto;
+        max-width: 150px;
+        white-space: nowrap;
+        overflow-y: scroll;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
+
+@media screen and (max-width: 567px) {
+    .en-language #home-blocks .computation__subtitle font:first-child,
+    .uz-language #home-blocks .computation__subtitle font:first-child,
+    .tr-language #home-blocks .computation__subtitle font:first-child,
+    .ky-language #home-blocks .computation__subtitle font:first-child,
+    .kk-language #home-blocks .computation__subtitle font:first-child {
+        display: inline-block;
+        width: 40vw;
+        max-width: 40vw;
+        white-space: nowrap;
+        overflow-y: scroll;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .en-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar,
+    .uz-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar,
+    .tr-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar,
+    .ky-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar,
+    .kk-language #home-blocks .computation__subtitle font:first-child::-webkit-scrollbar {
+        display: none;
+    }
+
+    .uz-language #home-blocks .ruled__text, 
+    .tr-language #home-blocks .ruled__text, 
+    .ky-language #home-blocks .ruled__text, 
+    .kk-language #home-blocks .ruled__text {
+        width: auto;
+    }
+
+    .uz-language #home-blocks .button.contained, 
+    .tr-language #home-blocks .button.contained, 
+    .ky-language #home-blocks .button.contained, 
+    .kk-language #home-blocks .button.contained {
+        line-height: 7.5vh;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .en-language .header .menu__list .menu__item .menu__link-title,
+    .uz-language .header .menu__list .menu__item .menu__link-title,
+    .tr-language .header .menu__list .menu__item .menu__link-title,
+    .ky-language .header .menu__list .menu__item .menu__link-title,
+    .kk-language .header .menu__list .menu__item .menu__link-title {
+        width: auto;
+        max-width: 200px;
+        white-space: nowrap;
+        overflow: inherit;
+    }
+    
+    .en-language .card-date__content_experience,
+    .tr-language .card-date__content_experience,
+    .uz-language .card-date__content_experience,
+    .kk-language .card-date__content_experience,
+    .ky-language .card-date__content_experience {
+        width: 75px;
+        word-break: break-word;
+    }
+}
+
+/* Material Icon */
+
+.icon-headset-mic:after {
+    content: 'headset_mic';
+  }
+  
+  .icon-thumb-up:after {
+    content: 'thumb_up';
+  }
+  
+  .icon-add-business:after {
+    content: 'add_business';
+  }
+  
+  .icon-auto-meeting-room::after {
+    content: 'auto_meeting_room';
+  }
+  
+  .icon-emoji-transportation:after {
+    content: 'emoji_transportation';
+  }
+  
+  .icon-play-arrow:after {
+    content: 'play_arrow';
+  }
+  
+  .icon-library-add-check:after {
+    content: 'library_add_check';
+  }
+  
+  .icon-switch-account:after {
+    content: 'switch_account';
+  }
+  
+  .icon-social-leaderboard:after {
+    content: 'social_leaderboard';
+  }
+  
+  .icon-star-rate:after {
+    content: 'star_rate';
+  }
+  
+  .icon-add-chart:after {
+    content: 'addchart';
+  }
+  
+  .icon-attach-money:after {
+    content: 'attach_money';
+  }
+  
+  .icon-add-ic-call:after {
+    content: 'add_ic_call';
+  }
+
+  .icon-check:after {
+    content: 'check';
+  }
+
+  .icon-distance:after {
+    content: 'distance';
+  }
+
+  .icon-sell:after {
+    content: 'sell';
+  }
+
+  .icon-info:after {
+    content: 'info';
+  }
+
+  .icon-how-to-reg:after {
+    content: 'how_to_reg';
+  }
+
+  .icon-hotel-class:after {
+    content: 'hotel_class';
+  }

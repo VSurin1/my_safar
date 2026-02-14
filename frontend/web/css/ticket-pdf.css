@@ -1,0 +1,94 @@
+.ticket {
+    background: #FFFFFF;
+    border: 1px solid #B0B0B0;
+    border-radius: 12px;
+    padding: 12px;
+    width: 754px;
+}
+
+.header-logo {
+
+}
+
+.logo {
+    border-radius: 50%;
+    margin: -45px 0 30px 5px;
+    max-height: 45px;
+    max-width: 45px;
+}
+
+.content {
+    display: block;
+    border-radius: 5px;
+    width: 472px;
+    min-height: 209px;
+    margin: 0 auto;
+    padding: 10px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 16px;
+    color: #353A3F;
+}
+
+.title {
+    text-align: center;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 13px;
+    color: #000000;
+    font-family: Roboto Mono,monospace!important;
+    margin-bottom: 15px;
+}
+
+.va-top {
+    vertical-align: top;
+}
+
+.ticket_sidebar {
+    width: 206px;
+    padding-left: 14px;
+}
+
+.ticket_sidebar_title {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 13px;
+    color: #000000;
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
+
+.info_item {
+    background: #E0DFDF;
+    border: 1px solid #CFCFCF;
+    border-radius: 3px;
+    margin-bottom: 5px;
+    padding: 0 5px;
+}
+
+.info_item table {
+    width: 100%;
+}
+
+.ticket_item_img {
+    width: 15px;
+}
+.ticket_item_title {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 15px;
+    color: #353A3F;
+}
+
+.ticket_item_value{
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 13px;
+    color: #7F7F7F;
+    text-align: right;
+}

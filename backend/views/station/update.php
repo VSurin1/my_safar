@@ -1,0 +1,23 @@
+<?php
+
+use yii\helpers\Html;
+
+/* @var $this yii\web\View */
+/* @var $model common\models\Station */
+/* @var $cities array */
+
+$this->title = 'Редактирование вокзала: ' . $model->title;
+$this->params['breadcrumbs'][] = ['label' => 'Вокзалы', 'url' => ['index']];
+$this->params['breadcrumbs'][] = ['label' => $model->title, 'url' => ['view', 'id' => $model->id]];
+$this->params['breadcrumbs'][] = 'Редактирование';
+?>
+<div class="station-update">
+
+    <h1><?= Html::encode($this->title) ?></h1>
+
+    <?= $this->render('_form', [
+        'model' => $model,
+        'cities' => $cities
+    ]) ?>
+
+</div>

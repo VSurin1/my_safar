@@ -1,0 +1,142 @@
+.recommendation-for-passport {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    font-family: "Inter", sans-serif;
+    background: rgba(193, 193, 193, 0.35);
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    pointer-events: none;
+    display: none;
+}
+.recommendation-for-passport .recommendation__box {
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    width: 1100px;
+    height: 850px;
+    background: #eff1f4;
+    margin: 0 auto;
+}
+@media (max-height: 680px) {
+    .recommendation-for-passport .recommendation__box {
+        height: 680px;
+    }
+}
+.recommendation-for-passport .recommendation__box .recommendation__header {
+    position: absolute;
+    right: 0;
+    top: 0;
+    background: #ffffff;
+    height: 50px;
+    width: 100%;
+}
+.recommendation-for-passport .recommendation__box .recommendation__header .recommendation__close {
+    position: absolute;
+    right: 20px;
+    top: 13.5px;
+    display: flex;
+    align-items: center;
+    color: #be372d;
+    transition: 0.6s all;
+    cursor: pointer;
+}
+.recommendation-for-passport .recommendation__box .recommendation__header .recommendation__close:hover {
+    transform: scale(1.09);
+}
+.recommendation-for-passport .recommendation__box .recommendation__content {
+    padding: 30px;
+    padding-top: 80px;
+    overflow-y: scroll;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content::-webkit-scrollbar {
+    width: 3px;
+    background: transparent;
+    height: 0px;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content::-webkit-scrollbar-thumb {
+    background-color: #EEEFF5;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__info {
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    background: rgba(160, 0, 0, 0.36);
+    padding: 12px;
+    border-radius: 21px;
+    font-size: 15px;
+    border: 1px solid #f9fafb;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__info svg {
+    margin-right: 10px;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__mark {
+    display: flex;
+    align-items: center;
+    background: rgba(198, 198, 198, 0.36);
+    padding: 12px;
+    border-radius: 21px;
+    font-size: 14px;
+    border: 1px solid #f9fafb;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__mark svg {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__title {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 38px;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__items {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__items .recommendation__item {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 33%;
+    padding: 0 10px;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__items .recommendation__item .recommendation__img {
+    width: 300px;
+    height: 200px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__items .recommendation__item .recommendation__title {
+    padding: 7px;
+    padding-top: 15px;
+    font-size: 24px;
+}
+.recommendation-for-passport .recommendation__box .recommendation__content .recommendation__items .recommendation__item .recommendation__description {
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.recommendation-for-passport.hide {
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+}
+
+.recommendation-for-passport.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+    z-index: 5555;
+}
+
+/*# sourceMappingURL=main.css.map */

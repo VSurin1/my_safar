@@ -1,0 +1,42 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body {
+	background-color: #104050;
+}
+.container {
+	max-width: 1265px;
+	margin: 0 auto;
+	position: relative;
+}
+.main {
+	background: rgba(255, 255, 255, 0.4);
+	border-radius: 12px;
+	padding: 95px;
+	position: relative;
+	width: 95%;
+	margin: 0 auto;
+}
+.main-calendar {
+	position: absolute;
+	min-width: 319px;
+	width: 57%;
+	left: 23.23%;
+	transition: left 0.5s ease;
+	// right: 10%;
+	top: 152px;
+	@media (max-width: 465px) {
+		left: auto;
+		right: 20px;
+	}
+	@media (max-width: 377px) {
+		max-width: 319px;
+		width: 100%;
+		min-width: 250px;
+	}
+	@media (max-width: 357px) {
+		left: 0;
+	}
+}

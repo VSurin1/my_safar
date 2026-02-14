@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #104050;
+}
+
+/*.main {*/
+/*  background: rgba(255, 255, 255, 0.4);*/
+/*  border-radius: 12px;*/
+/*  padding: 95px;*/
+/*  position: relative;*/
+/*  width: 95%;*/
+/*  margin: 0 auto;*/
+/*}*/
+
+.main {
+  position: relative;
+}
+
+.main-calendar {
+  position: absolute;
+  min-width: 319px;
+  width: 57%;
+  left: 23.23%;
+  transition: left 0.5s ease;
+  top: 152px;
+  z-index: 9999;
+}
+@media (max-width: 465px) {
+  .main-calendar {
+    left: auto;
+    right: 20px;
+  }
+}
+@media (max-width: 377px) {
+  .main-calendar {
+    max-width: 319px;
+    width: 100%;
+    min-width: 250px;
+  }
+}
+@media (max-width: 357px) {
+  .main-calendar {
+    left: 0;
+  }
+}/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,26 @@
+.widget-container-wrapper--5ef9b197c865f .h-100 {
+    height: 100% !important;
+}
+
+.widget-container-wrapper--5ef9b197c865f .w-100 {
+    width: 100% !important;
+}
+
+@media (min-width:1200px) {
+    .widget-container-wrapper--5ef9b197c865f .row > .col-xl-8 {
+        flex: 0 0 auto;
+        width: 66.66666667%
+    }
+    .widget-container-wrapper--5ef9b197c865f .row > .col-xl-4 {
+        flex: 0 0 auto;
+        width: 33.33333333%;
+    }
+    .widget-container-wrapper--5ef9b197c865f .object-fit-cover {
+        -o-object-fit: cover !important;
+        object-fit: cover !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .rounded-3 {
+        border-radius: var(--bs-border-radius-lg) !important;
+    }
+}

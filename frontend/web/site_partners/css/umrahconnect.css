@@ -1,0 +1,124 @@
+.rebrand .header {
+    background-color: #ffffff !important;
+    border: none;
+}
+
+.rebrand .header .menu__link-title {
+    color: #000000 !important;
+}
+
+.rebrand .header .currency, .rebrand .header .language {
+    background-color: #f5f5f5;
+    box-shadow: none;
+}
+
+.rebrand .no-user-authorized__name a {
+    color: #000000 !important;
+}
+
+.header .btn-open-popup-login {
+    color: #000000;
+}
+
+.filter_hotel_tab {
+    display: none;
+}
+
+.rebrand .header {
+    box-shadow: 2px 2px 2px 1px rgb(126 105 68 / 12%);
+}
+.header .user-balance__block .user-balance__block-total {
+    color: #000000;
+}
+
+.header .user-balance__block .user-balance__block-title {
+    color: #000000;
+}
+
+.rebrand .user-authorized__name, .rebrand .user-authorized::after, .rebrand .user-authorized__name::before, .rebrand .user-authorized__description {
+    color: #000000;
+}
+
+.avia_tab{
+    display: none !important;
+}
+
+.filter_hotel_tab{
+    display: none !important;
+}
+
+.rebrand #order-form .full-search__container {
+    padding: 0;
+    margin-top: -15px;
+}
+
+.full-search__container .tabs-main__navigation .tabs-main__title {
+    font-weight: bold;
+}
+
+.rebrand .main__page-slider .main__page-slider-item {
+    height: 560px !important;
+}
+.rebrand .main__page-slider .main__page-slider-item {
+    height: 600px !important;
+}
+.search__items .rebrand-search__price .search__button {
+    background: #459c49;
+    border: 1px #449c4a solid !important;
+}
+.search__items .rebrand-search__price .search__button:hover {
+    border: 1px #449c4a solid !important;
+    color: #449c4a !important;
+}
+.currency__selected_usd, .rebrand .header .language__selected_usd{
+    background-color: transparent;
+    color: #ffffff !important;
+}
+.rebrand .header .currency, .rebrand .header .language{
+    background-color: #4e5462;
+    box-shadow: none;
+}
+.rebrand-search__price .price{
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 21px;
+    color: #c72020;
+    margin-bottom: 10px;
+}
+
+.rebrand .header .currency__selected_usd, .rebrand .header .language__selected_usd {
+    color: #fff !important;
+}
+
+.header .menu__list li a:not(.sub-menu__list a) {
+    display: none;
+}
+
+.rebrand .recommended__container .social-buttons-block {
+    display: none;
+}
+
+.main-footer__column_socials {
+    display: none;
+}
+
+footer .footer__contacts.contacts-footer {
+    display: none;
+}
+
+.rebrand .about-us-block {
+    display: none;
+}
+
+.main-footer__column .main-footer__title{
+    display: none;
+}
+
+.main-footer__column .main-footer__title {
+    display: none;
+}
+
+.main-footer {
+    background: #4e5462;
+    color: #fff;
+}

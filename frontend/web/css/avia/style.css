@@ -1,0 +1,306 @@
+.flight-card__body h1,
+.flight-card__body h2,
+.flight-card__body h3,
+.flight-card__body h4,
+.flight-card__body h5,
+.flight-card__body h6 {
+    margin: 0 0 0.5rem;
+    font-family: var(--ff-1);
+    font-weight: 600;
+    line-height: 1.2;
+    color: hsl(var(--neutral-700));
+}
+
+.flight-card__body h1 {
+    font-size: var(--h1);
+}
+
+.flight-card__body h2 {
+    font-size: var(--h2);
+}
+
+.flight-card__body h3 {
+    font-size: var(--h3);
+}
+
+.flight-card__body h4 {
+    font-size: var(--h4);
+}
+
+.flight-card__body h5 {
+    font-size: var(--h5);
+}
+
+.flight-card__body h6 {
+    font-size: var(--h6);
+}
+
+.section-space--sm {
+    padding-top: 100px;
+}
+
+.bg-primary-5p {
+    background-color: #f5f5f5;
+}
+
+.bg-primary-50 {
+    background-color: #f5f5f5;
+}
+
+.btn-outline-primary {
+    border-color: var(--red-color) !important;
+}
+
+.btn-outline-primary:hover {
+    border-color: var(--red-color) !important;
+}
+
+.btn-outline-primary:not(:disabled):not(.disabled):active:focus, .btn-outline-primary:not(:disabled):not(.disabled).active:focus, .show > .btn-outline-primary.dropdown-toggle:focus {
+    box-shadow: none !important;
+}
+
+.page .search-hotels__containers {
+    margin-top: 0 !important;
+}
+
+.page .search-form {
+    padding-top: 1.825rem;
+    padding-bottom: 1.825rem;
+    -ms-grid-columns: 15% 15% 11.6875rem 11.6875rem 21rem 11rem 10rem;;
+    grid-template-columns: 15% 15% 11.6875rem 11.6875rem 21rem 11rem 10rem;;
+}
+
+.search-form__input._active .search-form__items {
+    width: 120%;
+}
+
+.page [class*=__container] {
+    max-width: 100rem;
+}
+
+.functionBox.page-search-avia .search {
+    margin-top: 30px;
+    padding-bottom: 50px;
+}
+
+#search-avia-list {
+    gap: 25px;
+    font-family: Roboto;
+}
+
+.avia__price-block {
+    position: relative;
+}
+
+.avia__price-block div {
+    margin-bottom: 10px !important;
+}
+
+.avia__price-block .avia__price-origin {
+    font-weight: 600;
+    line-height: 20px;
+    color: var(--red-color);
+    opacity: 0.8;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.avia__price-block .avia__price-sale {
+    white-space: nowrap;
+    position: relative;
+    font-size: 27px;
+    color: #000;
+    font-weight: 600;
+}
+
+.avia__price-block .btn {
+    font-size: 16px;
+    line-height: 1;
+}
+
+.avia__price-block .search__discaunt {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-weight: 500;
+    font-size: 11px;
+    line-height: 1;
+    color: #FFFFFF;
+    width: 175px;
+    height: 27px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--red-color);
+    opacity: 0.8;
+    border-radius: 0 0 0 5px;
+    text-align: center;
+}
+
+.classes .items-dropdown__label:hover {
+    background: var(--red-color);
+    opacity: 0.8;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.search-form .search-form__button.peoples {
+    justify-content: center !important;
+}
+
+@media (min-width: 250px) {
+    .flight-card__info {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem 1.5rem;
+        background-color: #f5f5f5;
+        border-radius: 0.5rem;
+    }
+    .flight-card__info p+p {
+        margin-left: 1rem;
+        padding-left: 1rem;
+        position: relative;
+        isolation: isolate;
+    }
+    .flight-card__info p+p::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 0.25rem;
+        height: 0.25rem;
+        transform: translateY(-50%);
+        border-radius: 50%;
+        background-color: hsl(var(--primary-300));
+    }
+}
+
+.main-calendar {
+    top: 68px !important;
+    left: 0 !important;
+    min-width: auto !important;
+    width: 450% !important;
+}
+
+.search-form__button span._icon-flight::before {
+    font-size: 1.2rem;
+}
+
+.sitebar__block-filter.container {
+    display: flex;
+}
+
+#search-avia-list .flight-card__info p {
+    gap: 3px;
+}
+
+.flight-block__company-image div {
+    width: 5rem;
+    height: 40px;
+    border-radius: 0 !important;
+}
+
+.flight-block__company-image img {
+    max-width: 65px;
+    width: 65px;
+    margin: 0 auto;
+    height: 35px;
+    object-fit: contain;
+}
+
+@media (max-width: 1280px) {
+    .page #avia.search-form {
+        grid-template-columns: 33% 33% 33%;
+    }
+    .page #avia .search-form__search {
+        grid-column: span 3;
+        margin-bottom: 0;
+    }
+    #avia.search-form .search-form__button.peoples {
+        justify-content: flex-start !important;
+    }
+    #search-avia-list .flight-card__info {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 1024.9px) {
+    #search-avia-list .flight-card {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 990px) {
+    .sitebar__block-filter.container {
+        max-width: 95vw;
+        width: 95vw;
+    }
+}
+
+@media (max-width: 768px) {
+    .page #avia .search-form__search {
+        grid-column: 1;
+    }
+    .page #avia.search-form {
+        grid-template-columns: 100%;
+        padding-top: 100px;
+    }
+    #search-avia-list .flight-card__schedule {
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    #search-avia-list .flight-block__transplant {
+        order: 1;
+        height: 100%;
+        justify-content: center;
+        width: 100%;
+    }
+    #search-avia-list .flight-block__company-image {
+        margin-right: 0 !important;
+    }
+    #search-avia-list .flight-block__company-image,
+    #search-avia-list .flight-block__from,
+    #search-avia-list .flight-block__to {
+        width: 24vw;
+    }
+    #search-avia-list .flight-card__footer {
+        padding-block: 2.5rem !important;
+    }
+}
+
+@media (max-width: 575px) {
+    #search-avia-list .flight-block__company-image,
+    #search-avia-list .flight-block__from,
+    #search-avia-list .flight-block__to {
+        width: 15vw;
+    }
+}
+
+@media (max-width: 480px) {
+    #search-avia-list .flight-block__from,
+    #search-avia-list .flight-block__to {
+        width: auto;
+        text-align: center;
+    }
+    #search-avia-list .flight-block__company-image {
+        width: 100%;
+    }
+    #search-avia-list .flight-card__info p {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 1024.9px) {
+    .functionBox.page-search-avia .search .search__union .search__sitebar .sitebar__block-slide.show {
+        top: 74px;
+    }
+}
+
+@media screen and (min-width: 1281px) {
+    header .menu__item {
+        width: 100px;
+    }
+}

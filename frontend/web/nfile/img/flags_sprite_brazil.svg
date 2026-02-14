@@ -1,0 +1,1391 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323" height="22" viewBox="0 0 323 22">
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_2" data-name="Ellipse 2" cx="5.2" cy="5.2" r="5.2" transform="translate(74.1 4.8)"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Path_6" data-name="Path 6" d="M500.9-1460.7l.2-.5.4.2-.2.5Zm.3-.2h0l.2.2v-.1Z"/>
+    </clipPath>
+    <clipPath id="clip-Artboard_1">
+      <rect width="323" height="22"/>
+    </clipPath>
+  </defs>
+  <g id="Artboard_1" data-name="Artboard – 1" clip-path="url(#clip-Artboard_1)">
+    <g id="flags_with_brazil-01" transform="translate(1.5 0.679)">
+      <g id="_162-germany" transform="translate(9552.166 4210.252)">
+        <path id="Path_6865" d="M-9425.7-4203.6h-30v-6.2a.473.473,0,0,1,.5-.5h29a.473.473,0,0,1,.5.5h0v6.2Z" fill="#464655"/>
+        <path id="Path_6866" d="M-9426.2-4190.3h-29a.473.473,0,0,1-.5-.5h0v-6.1h30v6.1a.473.473,0,0,1-.5.5Z" fill="#ffe15a"/>
+        <rect id="Rectangle_6628" width="30" height="6.7" transform="translate(-9455.7 -4203.6)" fill="#ff4b55"/>
+      </g>
+      <g id="_195-france" transform="translate(9584.319 4210.252)">
+        <path id="Path_6867" d="M-9445.7-4190.3h-9.5a.473.473,0,0,1-.5-.5h0v-18.9a.473.473,0,0,1,.5-.5h9.5Z" fill="#41479b"/>
+        <rect id="Rectangle_6629" width="10" height="20" transform="translate(-9445.7 -4210.3)" fill="#f5f5f5"/>
+        <path id="Path_6868" d="M-9426.2-4190.3h-9.5v-20h9.5a.473.473,0,0,1,.5.5v18.9c0,.4-.2.6-.5.6Z" fill="#ff4b55"/>
+      </g>
+      <g id="_151-united-arab-emirates" transform="translate(9616.473 4210.252)">
+        <path id="Path_6869" d="M-9425.7-4203.6h-20.7v-6.7h20.2a.473.473,0,0,1,.5.5h0v6.2Z" fill="#73af00"/>
+        <path id="Path_6870" d="M-9426.2-4190.3h-20.2v-6.7h20.7v6.1c0,.4-.2.6-.5.6Z" fill="#464655"/>
+        <rect id="Rectangle_6630" width="20.7" height="6.7" transform="translate(-9446.4 -4203.6)" fill="#f5f5f5"/>
+        <path id="Path_6871" d="M-9446.4-4190.3h-8.8a.473.473,0,0,1-.5-.5v-19a.473.473,0,0,1,.5-.5h8.8Z" fill="#ff4b55"/>
+      </g>
+      <g id="_260-united-kingdom" transform="translate(9455.707 4210.252)">
+        <path id="Path_6872" d="M-9426.2-4190.3h-29a.473.473,0,0,1-.5-.5v-19a.473.473,0,0,1,.5-.5h29a.473.473,0,0,1,.5.5v19A.473.473,0,0,1-9426.2-4190.3Z" fill="#41479b"/>
+        <path id="Path_6873" d="M-9425.7-4209.7a.474.474,0,0,0-.5-.5h-2.3l-9.6,6.432v-6.432h-5.2v6.432l-9.6-6.432h-2.3a.474.474,0,0,0-.5.5v1.407l8.2,5.527h-8.2v5.326h8.2l-8.2,5.527v1.407a.474.474,0,0,0,.5.5h2.3l9.6-6.432V-4190h5.2v-6.432l9.6,6.432h2.3a.474.474,0,0,0,.5-.5h0v-1.407l-8.2-5.527h8.2v-5.326h-8.2l8.2-5.527Z" transform="translate(0.001 -0.099)" fill="#f5f5f5"/>
+        <g id="Group_4320" transform="translate(0 -0.1)">
+          <path id="Path_6874" d="M-9425.7-4201.758h-13.4v-8.442h-3.1v8.442h-13.5v3.216h13.4v8.442h3.1v-8.442h13.5Z" transform="translate(0 0)" fill="#ff4b55"/>
+          <path id="Path_6875" d="M-9445.2-4197.6l-10.5,6.9c0,.3.2.4.5.5h.7l11.2-7.4Z" transform="translate(0 0.1)" fill="#ff4b55"/>
+          <path id="Path_6876" d="M-9435.4-4197.6h-1.9l11.1,7.4a.536.536,0,0,0,.5-.5v-.4Z" transform="translate(0 0.1)" fill="#ff4b55"/>
+          <path id="Path_6877" d="M-9455.7-4209.1l9.5,6.3h1.9l-11.1-7.3a.549.549,0,0,0-.3.5v.5Z" fill="#ff4b55"/>
+          <path id="Path_6878" d="M-9436.2-4202.9l10.5-6.9a.457.457,0,0,0-.5-.4h-.7l-11.2,7.4h1.9Z" fill="#ff4b55"/>
+        </g>
+      </g>
+      <g id="_218-turkey" transform="translate(9648.626 4210.252)">
+        <path id="Path_6879" d="M-9426.2-4190.3h-29a.473.473,0,0,1-.5-.5v-19a.473.473,0,0,1,.5-.5h29a.473.473,0,0,1,.5.5v19A.473.473,0,0,1-9426.2-4190.3Z" fill="#ff4b55"/>
+        <g id="Group_4321" transform="translate(3.905 4.73)">
+          <path id="Path_6880" d="M-9444.8-4206.8l.8,1.1,1.3-.4a.1.1,0,0,1,.1.1v.1l-.8,1.1.8,1.1v.1h-.1l-1.3-.4-.8,1.1h-.1v-1.5l-1.3-.4s-.1-.1,0-.1h0l1.3-.5v-1.4Z" fill="#f5f5f5"/>
+          <path id="Path_6881" d="M-9449.2-4200.8a4.313,4.313,0,0,1-4.2-4.3,4.293,4.293,0,0,1,4.2-4.2,4.752,4.752,0,0,1,2.3.7h.1v-.1a4.8,4.8,0,0,0-3.9-1.6,5.348,5.348,0,0,0-5,5.6,5.331,5.331,0,0,0,5.2,5,5.062,5.062,0,0,0,3.7-1.6v-.1h-.1A4.644,4.644,0,0,1-9449.2-4200.8Z" fill="#f5f5f5"/>
+        </g>
+      </g>
+      <g id="_248-russia" transform="translate(9680.778 4210.252)">
+        <path id="Path_6882" d="M-9425.7-4203.6h-30v-6.2a.473.473,0,0,1,.5-.5h29a.473.473,0,0,1,.5.5h0v6.2Z" fill="#f5f5f5"/>
+        <path id="Path_6883" d="M-9426.2-4190.3h-29a.473.473,0,0,1-.5-.5h0v-6.1h30v6.1a.473.473,0,0,1-.5.5Z" fill="#ff4b55"/>
+        <rect id="Rectangle_6631" width="30" height="6.7" transform="translate(-9455.7 -4203.6)" fill="#41479b"/>
+      </g>
+      <g id="_063-japan" transform="translate(9712.932 4210.252)">
+        <path id="Path_6884" d="M-9426.2-4190.3h-29a.473.473,0,0,1-.5-.5v-19a.473.473,0,0,1,.5-.5h29a.473.473,0,0,1,.5.5v19A.473.473,0,0,1-9426.2-4190.3Z" fill="#f5f5f5"/>
+        <ellipse id="Ellipse_839" cx="5.7" cy="5.8" rx="5.7" ry="5.8" transform="translate(-9446.4 -4206.1)" fill="#ff4b55"/>
+      </g>
+      <g id="_108-armenia" transform="translate(9745.085 4210.252)">
+        <path id="Path_6885" d="M-9455.7-4196.9h30v6.1a.473.473,0,0,1-.5.5h-29a.473.473,0,0,1-.5-.5h0Z" fill="#ffb400"/>
+        <path id="Path_6886" d="M-9455.2-4210.3h29a.473.473,0,0,1,.5.5v6.1h-30v-6.1C-9455.7-4210-9455.5-4210.2-9455.2-4210.3Z" fill="#ff4b55"/>
+        <rect id="Rectangle_6632" width="30" height="6.7" transform="translate(-9455.7 -4203.6)" fill="#41479b"/>
+      </g>
+      <g id="_128-spain" transform="translate(9487.86 4210.252)">
+        <path id="Path_6896" d="M-9455.2-4190.3h29a.473.473,0,0,0,.5-.5v-19a.473.473,0,0,0-.5-.5h-29a.473.473,0,0,0-.5.5v19A.473.473,0,0,0-9455.2-4190.3Z" fill="#c8414b"/>
+        <rect id="Rectangle_6633" width="30" height="11.6" transform="translate(-9455.7 -4206)" fill="#ffd250"/>
+        <path id="Path_6897" d="M-9443-4200.2l.4-2a.518.518,0,0,0-.2-.4h-.4a.265.265,0,0,0-.3.3v.1Z" fill="#c8414b"/>
+        <rect id="Rectangle_6634" width="1" height="4.5" transform="translate(-9443.6 -4201.3)" fill="#f5f5f5"/>
+        <rect id="Rectangle_6635" width="1.6" height="0.5" transform="translate(-9443.8 -4201.8)" fill="#fab446"/>
+        <g id="Group_4324" transform="translate(4.468 7.629)">
+          <rect id="Rectangle_6636" width="2.6" height="0.5" transform="translate(-9449.3 -4207.9)" fill="#c8414b"/>
+          <path id="Path_6898" d="M-9446.7-4205.8l-1.6-.5v-.5l1.6.5Z" fill="#c8414b"/>
+          <path id="Path_6899" d="M-9455.3-4207.9l.4-2a.518.518,0,0,0-.2-.4h-.4a.265.265,0,0,0-.3.3v.1Z" fill="#c8414b"/>
+        </g>
+        <path id="Path_6900" d="M-9449-4201.8a.473.473,0,0,0-.5.5h0v3.4c0,.6.6,1.8,2.6,1.8s2.6-1.2,2.6-1.8v-3.4a.473.473,0,0,0-.5-.5h-4.2Z" fill="#f5f5f5"/>
+        <g id="Group_4325" transform="translate(6.207 8.417)">
+          <path id="Path_6901" d="M-9453.1-4207.6h-2.6v-2.1a.473.473,0,0,1,.5-.5h2.1Z" fill="#c8414b"/>
+          <path id="Path_6902" d="M-9453.1-4207.6h2.6v1.3a1.323,1.323,0,0,1-1.3,1.3h0a1.323,1.323,0,0,1-1.3-1.3h0Z" fill="#c8414b"/>
+        </g>
+        <path id="Path_6903" d="M-9449.5-4199.2h2.6v1.3a1.323,1.323,0,0,1-1.3,1.3h0a1.323,1.323,0,0,1-1.3-1.3h0Z" fill="#fab446"/>
+        <g id="Group_4326" transform="translate(6.724 11.05)">
+          <path id="Path_6904" d="M-9454.2-4207.9v-2.4h-.5v2.6A.765.765,0,0,0-9454.2-4207.9Z" fill="#c8414b"/>
+          <path id="Path_6905" d="M-9455.2-4207.6v-2.6h-.5v2.4A1.7,1.7,0,0,1-9455.2-4207.6Z" fill="#c8414b"/>
+        </g>
+        <rect id="Rectangle_6637" width="1.6" height="0.5" transform="translate(-9449 -4200.3)" fill="#ffb441"/>
+        <g id="Group_4327" transform="translate(6.724 8.946)">
+          <rect id="Rectangle_6638" width="1.6" height="0.5" transform="translate(-9455.7 -4210.3)" fill="#fab446"/>
+          <rect id="Rectangle_6639" width="1" height="1" transform="translate(-9455.4 -4209.9)" fill="#fab446"/>
+        </g>
+        <rect id="Rectangle_6640" width="1" height="4.5" transform="translate(-9451.3 -4201.3)" fill="#f5f5f5"/>
+        <g id="Group_4328" transform="translate(4.138 8.417)">
+          <rect id="Rectangle_6641" width="1.6" height="0.5" transform="translate(-9455.7 -4205.5)" fill="#fab446"/>
+          <rect id="Rectangle_6642" width="1.6" height="0.5" transform="translate(-9455.7 -4210.3)" fill="#fab446"/>
+        </g>
+        <rect id="Rectangle_6643" width="2.1" height="0.5" transform="translate(-9451.8 -4196.6)" fill="#5064aa"/>
+        <rect id="Rectangle_6644" width="1.6" height="0.5" transform="translate(-9443.6 -4197.1)" fill="#fab446"/>
+        <rect id="Rectangle_6645" width="2.1" height="0.5" transform="translate(-9444.1 -4196.6)" fill="#5064aa"/>
+        <rect id="Rectangle_6646" width="3.1" height="0.5" transform="translate(-9448.5 -4202.4)" fill="#fab446"/>
+        <rect id="Rectangle_6647" width="0.5" height="1.6" transform="translate(-9447.2 -4203.9)" fill="#ffb441"/>
+        <g id="Group_4329" transform="translate(6.466 5.526)">
+          <path id="Path_6906" d="M-9453.9-4208.7a.788.788,0,0,1-.8-.8.788.788,0,0,1,.8-.8.788.788,0,0,1,.8.8h0A.788.788,0,0,1-9453.9-4208.7Zm0-1a.319.319,0,0,0-.3.3.319.319,0,0,0,.3.3.319.319,0,0,0,.3-.3h0a.318.318,0,0,0-.3-.3Z" fill="#f5f5f5"/>
+          <path id="Path_6907" d="M-9452.9-4208.7a.788.788,0,0,1-.8-.8.788.788,0,0,1,.8-.8.788.788,0,0,1,.8.8h0A.735.735,0,0,1-9452.9-4208.7Zm0-1a.319.319,0,0,0-.3.3.319.319,0,0,0,.3.3.319.319,0,0,0,.3-.3h0a.265.265,0,0,0-.3-.3Z" fill="#f5f5f5"/>
+          <path id="Path_6908" d="M-9451.8-4208.1a.788.788,0,0,1-.8-.8.788.788,0,0,1,.8-.8.788.788,0,0,1,.8.8h0A.86.86,0,0,1-9451.8-4208.1Zm0-1.1a.319.319,0,0,0-.3.3.265.265,0,0,0,.3.3.319.319,0,0,0,.3-.3h0c-.1-.2-.2-.3-.3-.3Z" fill="#f5f5f5"/>
+          <path id="Path_6909" d="M-9454.9-4208.1a.788.788,0,0,1-.8-.8.788.788,0,0,1,.8-.8.736.736,0,0,1,.8.8h0C-9454.2-4208.5-9454.5-4208.1-9454.9-4208.1Zm0-1.1a.319.319,0,0,0-.3.3.265.265,0,0,0,.3.3.319.319,0,0,0,.3-.3h0q-.149-.3-.3-.3Z" fill="#f5f5f5"/>
+        </g>
+        <path id="Path_6910" d="M-9445.4-4198.1v.3c0,.1-.1.3-.2.3s-.3-.1-.3-.2h0v-.3h.5m.6-.7h-1.5v.8a.788.788,0,0,0,.8.8.736.736,0,0,0,.8-.8h0l-.1-.8Z" fill="#fab446"/>
+        <path id="Path_6911" d="M-9445.6-4199.7h0a.473.473,0,0,1-.5-.5h0v-.5a.473.473,0,0,1,.5-.5h0a.473.473,0,0,1,.5.5h0v.5a.536.536,0,0,1-.5.5Z" fill="#ffa0d2"/>
+        <circle id="Ellipse_848" cx="0.8" cy="0.8" r="0.8" transform="translate(-9447.7 -4200)" fill="#5064aa"/>
+        <rect id="Rectangle_6648" width="0.5" height="1.6" transform="translate(-9447.2 -4205)" fill="#fab446"/>
+        <path id="Path_6912" d="M-9448.5-4202.4l-.5-.5.3-.3a2.409,2.409,0,0,1,1.8-.7h0a2.872,2.872,0,0,1,1.8.7l.3.3-.5.5Z" fill="#c8414b"/>
+        <g id="Group_4330" transform="translate(7.5 7.105)">
+          <circle id="Ellipse_849" cx="0.3" cy="0.3" r="0.3" transform="translate(-9454.7 -4210.3)" fill="#ffd250"/>
+          <circle id="Ellipse_850" cx="0.3" cy="0.3" r="0.3" transform="translate(-9455.7 -4210.3)" fill="#ffd250"/>
+          <circle id="Ellipse_851" cx="0.3" cy="0.3" r="0.3" transform="translate(-9453.7 -4210.3)" fill="#ffd250"/>
+        </g>
+        <g id="Group_4331" transform="translate(4.138 9.998)">
+          <rect id="Rectangle_6649" width="2.6" height="0.5" transform="translate(-9455.7 -4210.3)" fill="#c8414b"/>
+          <path id="Path_6913" d="M-9455.7-4208.1l1.6-.5v-.5l-1.6.5Z" fill="#c8414b"/>
+        </g>
+      </g>
+      <g id="Group_269" data-name="Group 269">
+        <path id="Path_1" data-name="Path 1" d="M93.8,20H64.9a.576.576,0,0,1-.6-.6V.6a.576.576,0,0,1,.6-.6H93.8a.576.576,0,0,1,.6.6V19.5A.634.634,0,0,1,93.8,20Z" fill="#009b3a"/>
+        <g id="Group_268" data-name="Group 268">
+          <g id="αCMi">
+            <g id="star1">
+              <g id="star">
+                <g id="c">
+                  <path id="t" d="M2365.65,280.35l-3.15,6.3h3.15" fill="#fff"/>
+                  <g id="Group_1" data-name="Group 1" transform="rotate(180)">
+                    <path id="t_1_" d="M2365.65-280.35l3.15-6.3h-3.15" fill="#fff"/>
+                  </g>
+                </g>
+                <g id="Group_3" data-name="Group 3" transform="rotate(72)">
+                  <g id="c_1_">
+                    <path id="t_2_" d="M2371.96,283.5h-6.3v3.15" fill="#fff"/>
+                    <g id="Group_2" data-name="Group 2" transform="rotate(180)">
+                      <path id="t_3_" d="M2371.96-283.5l-6.3-3.15-3.15,3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Group_5" data-name="Group 5" transform="rotate(-72)">
+                  <g id="c_2_">
+                    <path id="t_4_" d="M2359.36,283.5l6.3,3.15,3.15-3.15" fill="#fff"/>
+                    <g id="Group_4" data-name="Group 4" transform="rotate(180)">
+                      <path id="t_5_" d="M2359.36-283.5h6.3v-3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Group_7" data-name="Group 7" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                  <g id="c_3_">
+                    <path id="t_6_" d="M2368.812,292.952l-3.15-6.3h-3.15" fill="#fff"/>
+                    <g id="Group_6" data-name="Group 6" transform="rotate(180)">
+                      <path id="t_7_" d="M2368.812-292.952l-6.3,3.15,3.15,3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Group_9" data-name="Group 9" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                  <g id="c_4_">
+                    <path id="t_8_" d="M2362.512,292.952l6.3-3.15-3.15-3.15" fill="#fff"/>
+                    <g id="Group_8" data-name="Group 8" transform="rotate(180)">
+                      <path id="t_9_" d="M2362.512-292.952v6.3h3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g id="αCMa">
+            <g id="star1_1_">
+              <g id="star_1_">
+                <g id="c_5_">
+                  <path id="t_10_" d="M2378.25,349.65l-3.15,6.3h3.15" fill="#fff"/>
+                  <g id="Group_10" data-name="Group 10" transform="rotate(180)">
+                    <path id="t_11_" d="M2378.25-349.65l3.15-6.3h-3.15" fill="#fff"/>
+                  </g>
+                </g>
+                <g id="Group_12" data-name="Group 12" transform="rotate(72)">
+                  <g id="c_6_">
+                    <path id="t_12_" d="M2387.71,352.8h-6.3v3.15" fill="#fff"/>
+                    <g id="Group_11" data-name="Group 11" transform="rotate(180)">
+                      <path id="t_13_" d="M2387.71-352.8l-6.3-3.15-3.15,3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Group_14" data-name="Group 14" transform="rotate(-72)">
+                  <g id="c_7_">
+                    <path id="t_14_" d="M2371.96,352.8l6.3,3.15,3.15-3.15" fill="#fff"/>
+                    <g id="Group_13" data-name="Group 13" transform="rotate(180)">
+                      <path id="t_15_" d="M2371.96-352.8h6.3v-3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Group_16" data-name="Group 16" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                  <g id="c_8_">
+                    <path id="t_16_" d="M2384.562,362.252l-3.15-6.3h-3.15" fill="#fff"/>
+                    <g id="Group_15" data-name="Group 15" transform="rotate(180)">
+                      <path id="t_17_" d="M2384.562-362.252l-6.3,3.15,3.15,3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Group_18" data-name="Group 18" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                  <g id="c_9_">
+                    <path id="t_18_" d="M2375.112,362.252l6.3-3.15-3.15-3.15" fill="#fff"/>
+                    <g id="Group_17" data-name="Group 17" transform="rotate(180)">
+                      <path id="t_19_" d="M2375.112-362.252l3.15,6.3h3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g id="βCMa">
+            <g id="star2">
+              <g id="star_2_">
+                <g id="c_10_">
+                  <path id="t_20_" d="M1966.125,304.5l-2.625,5.25h2.625" fill="#fff"/>
+                  <g id="Group_19" data-name="Group 19" transform="rotate(180)">
+                    <path id="t_21_" d="M1966.125-304.5l2.625-5.25h-2.625" fill="#fff"/>
+                  </g>
+                </g>
+                <g id="Group_21" data-name="Group 21" transform="rotate(72)">
+                  <g id="c_11_">
+                    <path id="t_22_" d="M1971.383,307.126h-5.25v2.625" fill="#fff"/>
+                    <g id="Group_20" data-name="Group 20" transform="rotate(180)">
+                      <path id="t_23_" d="M1971.383-307.126l-2.625-2.625-2.625,2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Group_23" data-name="Group 23" transform="rotate(-72)">
+                  <g id="c_12_">
+                    <path id="t_24_" d="M1960.883,307.126l2.625,2.625,2.625-2.625" fill="#fff"/>
+                    <g id="Group_22" data-name="Group 22" transform="rotate(180)">
+                      <path id="t_25_" d="M1960.883-307.126h5.25v-2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Group_25" data-name="Group 25" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                  <g id="c_13_">
+                    <path id="t_26_" d="M1968.76,312.377v-5.25h-2.625" fill="#fff"/>
+                    <g id="Group_24" data-name="Group 24" transform="rotate(180)">
+                      <path id="t_27_" d="M1968.76-312.377l-2.625,2.625,2.625,2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+                <g id="Group_27" data-name="Group 27" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                  <g id="c_14_">
+                    <path id="t_28_" d="M1963.51,312.377l2.625-2.625-2.625-2.625" fill="#fff"/>
+                    <g id="Group_26" data-name="Group 26" transform="rotate(180)">
+                      <path id="t_29_" d="M1963.51-312.377l2.625,5.25h2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g id="Group_267" data-name="Group 267">
+            <path id="Path_2" data-name="Path 2" d="M67,10l12.3,7.8L91.6,10,79.3,2.2Z" fill="#fedf00"/>
+            <circle id="Ellipse_1" data-name="Ellipse 1" cx="5.2" cy="5.2" r="5.2" transform="translate(74.1 4.8)" fill="#002776"/>
+            <g id="Group_29" data-name="Group 29">
+              <g id="Group_28" data-name="Group 28" clip-path="url(#clip-path)">
+                <path id="Path_3" data-name="Path 3" d="M63.8,20.4a12.6,12.6,0,1,1,25.2,0h-.7a11.8,11.8,0,0,0-23.6,0Z" fill="#fff"/>
+              </g>
+            </g>
+            <g id="Group_50" data-name="Group 50" transform="translate(-420 1470)">
+              <g id="Group_30" data-name="Group 30" transform="rotate(-7)">
+                <path id="O" d="M494.9-1461.5c.1,0,.2-.1.2-.3a.215.215,0,0,0-.2-.2c-.1,0-.2.1-.2.3s.1.2.2.2m0-.1c.1,0,.1-.1.1-.2a.1.1,0,0,0-.1-.1c-.1,0-.1.1-.1.2s0,.1.1.1" fill="#009b3a" fill-rule="evenodd"/>
+              </g>
+              <g id="Group_32" data-name="Group 32" transform="rotate(-4)">
+                <g id="R">
+                  <g id="Group_31" data-name="Group 31">
+                    <path id="P" d="M495.3-1461.5h0l.1-.2h.2c.1,0,.1-.1.1-.2s-.1-.1-.2-.1h-.3Zm.1-.3h.2a.1.1,0,0,0,.1-.1.1.1,0,0,0-.1-.1h-.2Z" fill="#009b3a" fill-rule="evenodd"/>
+                  </g>
+                  <path id="Path_4" data-name="Path 4" d="M495.7-1461.5c0-.1,0-.2-.1-.2h-.1c.1-.1.1.1.2.2" fill="#009b3a"/>
+                </g>
+              </g>
+              <g id="Group_34" data-name="Group 34" transform="rotate(2)">
+                <path id="E" d="M496.5-1461.6h.4v-.1l-.4.1.1-.2h.3v-.1h-.3v-.1h.3v-.1h-.4Z" fill="#009b3a"/>
+              </g>
+              <g id="Group_35" data-name="Group 35" transform="rotate(5)">
+                <path id="M" d="M497.2-1461.5h0l.1-.3.1.3h.1l.1-.3v.3h.1v-.5h-.1l-.1.3-.1-.3h-.1Z" fill="#009b3a"/>
+              </g>
+              <g id="Group_36" data-name="Group 36" transform="rotate(9.75)">
+                <path id="e-2" data-name="e" d="M498.2-1461.4l.4.1v-.1h-.4l.1-.2h.2v-.1h-.2v-.1h.3v-.1l-.4-.1Z" fill="#009b3a"/>
+              </g>
+              <g id="Group_37" data-name="Group 37" transform="matrix(0.968, 0.25, -0.25, 0.968, 0, 0)">
+                <path id="P_1_" d="M499.1-1461.2h0l.1-.2h.2c.1,0,.2,0,.2-.1s0-.2-.1-.2l-.3-.1Zm.2-.3h.3v-.1h-.2Z" fill="#009b3a" fill-rule="evenodd"/>
+              </g>
+              <g id="Group_39" data-name="Group 39" transform="rotate(17.5)">
+                <g id="R_1_">
+                  <g id="Group_38" data-name="Group 38">
+                    <path id="P_2_" d="M499.7-1461.1h0l.1-.1.2.1c.1,0,.2,0,.2-.1s0-.2-.1-.2l-.3-.1Zm.2-.2.2.1h.1v-.1l-.2-.1Z" fill="#009b3a" fill-rule="evenodd"/>
+                  </g>
+                  <path id="Path_5" data-name="Path 5" d="M500.1-1460.9c0-.1.1-.2,0-.2H500c.1-.1.1.1.1.2" fill="#009b3a"/>
+                </g>
+              </g>
+              <g id="Group_40" data-name="Group 40" transform="rotate(20.5)">
+                <path id="O_1_" d="M500.5-1460.8c.1,0,.2,0,.3-.2,0-.1,0-.3-.1-.3s-.2,0-.3.2c0,.1,0,.3.1.3m.1-.1c.1,0,.1,0,.2-.1,0-.1,0-.2-.1-.2s-.1,0-.2.1c0,.1,0,.2.1.2" fill="#009b3a" fill-rule="evenodd"/>
+              </g>
+              <g id="Group_43" data-name="Group 43" transform="rotate(23.5)">
+                <g id="G">
+                  <g id="Group_42" data-name="Group 42">
+                    <g id="Group_41" data-name="Group 41" clip-path="url(#clip-path-2)">
+                      <path id="O_2_" d="M501.1-1460.6a.367.367,0,0,0,.3-.1.192.192,0,0,0-.1-.3.367.367,0,0,0-.3.1.192.192,0,0,0,.1.3m0-.1c.1,0,.1,0,.2-.1,0-.1,0-.2-.1-.2s-.1,0-.2.1a.309.309,0,0,1,.1.2" fill="#009b3a" fill-rule="evenodd"/>
+                    </g>
+                  </g>
+                  <rect id="Rectangle_1" data-name="Rectangle 1" width="0.1" height="0.2" transform="translate(501.145 -1460.683) rotate(-66.503)" fill="#009b3a"/>
+                  <rect id="Rectangle_2" data-name="Rectangle 2" width="0.2" height="0.1" transform="translate(501.205 -1460.432) rotate(-66.503)" fill="#009b3a"/>
+                </g>
+              </g>
+              <g id="Group_45" data-name="Group 45" transform="rotate(26.5)">
+                <g id="R_2_">
+                  <g id="Group_44" data-name="Group 44">
+                    <path id="P_3_" d="M501.5-1460.4h0l.2-.1.2.1c.1,0,.2,0,.2-.1s0-.2-.1-.2l-.3-.1Zm.2-.2.2.1h.1v-.1l-.2-.1Z" fill="#009b3a" fill-rule="evenodd"/>
+                  </g>
+                  <path id="Path_7" data-name="Path 7" d="M501.9-1460.2c0-.1.1-.2,0-.2l-.1-.1c.1,0,0,.2.1.3" fill="#009b3a"/>
+                </g>
+              </g>
+              <g id="Group_46" data-name="Group 46" transform="rotate(29.5)">
+                <path id="E_1_" d="M502-1460.1l.4.2v-.1l-.3-.2.1-.1.2.1v-.1l-.2-.1v-.1l.3.2v-.1l-.4-.2Z" fill="#009b3a"/>
+              </g>
+              <g id="Group_47" data-name="Group 47" transform="rotate(32.5)">
+                <path id="S" d="M502.8-1459.9a.1.1,0,0,0,.1.1h.1c.1-.1-.3-.2-.2-.4.1-.1.2,0,.3,0s.1.1.1.2l-.1-.1a.1.1,0,0,0-.1-.1h-.1c0,.1.3.2.2.3a.188.188,0,0,1-.3,0c-.1.2-.2.1,0,0Z" fill="#009b3a"/>
+              </g>
+              <g id="Group_48" data-name="Group 48" transform="matrix(0.814, 0.581, -0.581, 0.814, 0, 0)">
+                <path id="S_1_" d="M503.3-1459.5a.1.1,0,0,0,.1.1h.1c.1-.1-.2-.2-.1-.4.1-.1.2,0,.3,0s.1.1.1.2l-.1-.1v-.1h-.1c0,.1.2.2.1.4a.188.188,0,0,1-.3,0c-.2,0-.3-.1-.1-.1Z" fill="#009b3a"/>
+              </g>
+              <g id="Group_49" data-name="Group 49" transform="rotate(38.5)">
+                <path id="O_3_" d="M503.8-1459c.1.1.2.1.3-.1.1-.1.1-.3,0-.3s-.2-.1-.3.1c-.1.1-.1.3,0,.3m0,0h.2c.1,0,.1-.2,0-.2h-.2v.2" fill="#009b3a" fill-rule="evenodd"/>
+              </g>
+            </g>
+            <g id="γCMa">
+              <g id="star4">
+                <g id="star_3_">
+                  <g id="c_15_">
+                    <path id="t_30_" d="M1141.5,163.5V165h1.5" fill="#fff"/>
+                    <g id="Group_51" data-name="Group 51" transform="rotate(180)">
+                      <path id="t_31_" d="M1141.5-163.5V-165H1140" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_53" data-name="Group 53" transform="rotate(72)">
+                    <g id="c_16_">
+                      <path id="t_32_" d="M1143,163.5h-3V165" fill="#fff"/>
+                      <g id="Group_52" data-name="Group 52" transform="rotate(180)">
+                        <path id="t_33_" d="M1143-163.5h0l-3-1.5" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_55" data-name="Group 55" transform="rotate(-72)">
+                    <g id="c_17_">
+                      <path id="t_34_" d="M1140,163.5h1.5" fill="#fff"/>
+                      <g id="Group_54" data-name="Group 54" transform="rotate(180)">
+                        <path id="t_35_" d="M1140-163.5h1.5V-165" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_57" data-name="Group 57" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_18_">
+                      <path id="t_36_" d="M1141.506,166.5v0" fill="#fff"/>
+                      <g id="Group_56" data-name="Group 56" transform="rotate(180)">
+                        <path id="t_37_" d="M1141.506-166.5h0l-1.5,1.5" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_59" data-name="Group 59" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_19_">
+                      <path id="t_38_" d="M1140.006,166.5h0l1.5-1.5" fill="#fff"/>
+                      <g id="Group_58" data-name="Group 58" transform="rotate(180)">
+                        <path id="t_39_" d="M1140.006-166.5v0" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="δCMa">
+              <g id="star2_1_">
+                <g id="star_4_">
+                  <g id="c_20_">
+                    <path id="t_40_" d="M2010.75,304.5l-2.625,5.25h2.625" fill="#fff"/>
+                    <g id="Group_60" data-name="Group 60" transform="rotate(180)">
+                      <path id="t_41_" d="M2010.75-304.5l2.625-5.25h-2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_62" data-name="Group 62" transform="rotate(72)">
+                    <g id="c_21_">
+                      <path id="t_42_" d="M2016.009,307.126h-5.25v2.625" fill="#fff"/>
+                      <g id="Group_61" data-name="Group 61" transform="rotate(180)">
+                        <path id="t_43_" d="M2016.009-307.126l-2.625-2.625-2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_64" data-name="Group 64" transform="rotate(-72)">
+                    <g id="c_22_">
+                      <path id="t_44_" d="M2005.509,307.126l2.625,2.625,2.625-2.625" fill="#fff"/>
+                      <g id="Group_63" data-name="Group 63" transform="rotate(180)">
+                        <path id="t_45_" d="M2005.509-307.126h5.25v-2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_66" data-name="Group 66" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_23_">
+                      <path id="t_46_" d="M2013.385,312.377l-2.625-5.25h-2.625" fill="#fff"/>
+                      <g id="Group_65" data-name="Group 65" transform="rotate(180)">
+                        <path id="t_47_" d="M2013.385-312.377l-2.625,2.625,2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_68" data-name="Group 68" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_24_">
+                      <path id="t_48_" d="M2008.135,312.377l2.625-2.625-2.625-2.625" fill="#fff"/>
+                      <g id="Group_67" data-name="Group 67" transform="rotate(180)">
+                        <path id="t_49_" d="M2008.135-312.377l2.625,5.25h2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="εCMa">
+              <g id="star3">
+                <g id="star_5_">
+                  <g id="c_25_">
+                    <path id="t_50_" d="M1606.5,256.2v2.1h2.1" fill="#fff"/>
+                    <g id="Group_69" data-name="Group 69" transform="rotate(180)">
+                      <path id="t_51_" d="M1606.5-256.2v-2.1h-2.1" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_71" data-name="Group 71" transform="rotate(72)">
+                    <g id="c_26_">
+                      <path id="t_52_" d="M1608.607,258.3h-2.1v2.1" fill="#fff"/>
+                      <g id="Group_70" data-name="Group 70" transform="rotate(180)">
+                        <path id="t_53_" d="M1608.607-258.3l-2.1-2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_73" data-name="Group 73" transform="rotate(-72)">
+                    <g id="c_27_">
+                      <path id="t_54_" d="M1602.307,258.3l2.1,2.1v-2.1" fill="#fff"/>
+                      <g id="Group_72" data-name="Group 72" transform="rotate(180)">
+                        <path id="t_55_" d="M1602.307-258.3h2.1v-2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_75" data-name="Group 75" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_28_">
+                      <path id="t_56_" d="M1608.608,260.4v-2.1h-2.1" fill="#fff"/>
+                      <g id="Group_74" data-name="Group 74" transform="rotate(180)">
+                        <path id="t_57_" d="M1608.608-260.4l-2.1,2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_77" data-name="Group 77" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_29_">
+                      <path id="t_58_" d="M1604.408,260.4l2.1-2.1v-2.1" fill="#fff"/>
+                      <g id="Group_76" data-name="Group 76" transform="rotate(180)">
+                        <path id="t_59_" d="M1604.408-260.4v2.1h2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="αVir">
+              <g id="star1_2_">
+                <g id="star_6_">
+                  <g id="c_30_">
+                    <path id="t_60_" d="M2548.35,258.3l-3.15,6.3h3.15" fill="#fff"/>
+                    <g id="Group_78" data-name="Group 78" transform="rotate(180)">
+                      <path id="t_61_" d="M2548.35-258.3l3.15-6.3h-3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_80" data-name="Group 80" transform="rotate(72)">
+                    <g id="c_31_">
+                      <path id="t_62_" d="M2554.661,264.6h-6.3v3.15" fill="#fff"/>
+                      <g id="Group_79" data-name="Group 79" transform="rotate(180)">
+                        <path id="t_63_" d="M2554.661-264.6l-6.3-3.15-3.15,3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_82" data-name="Group 82" transform="rotate(-72)">
+                    <g id="c_32_">
+                      <path id="t_64_" d="M2542.061,264.6l6.3,3.15,3.15-3.15" fill="#fff"/>
+                      <g id="Group_81" data-name="Group 81" transform="rotate(180)">
+                        <path id="t_65_" d="M2542.061-264.6h6.3v-3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_84" data-name="Group 84" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_33_">
+                      <path id="t_66_" d="M2551.513,270.9v-6.3h-3.15" fill="#fff"/>
+                      <g id="Group_83" data-name="Group 83" transform="rotate(180)">
+                        <path id="t_67_" d="M2551.513-270.9l-6.3,3.15,3.15,3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_86" data-name="Group 86" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_34_">
+                      <path id="t_68_" d="M2545.213,270.9l6.3-3.15-3.15-3.15" fill="#fff"/>
+                      <g id="Group_85" data-name="Group 85" transform="rotate(180)">
+                        <path id="t_69_" d="M2545.213-270.9l3.15,6.3h3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="αSco">
+              <g id="star1_3_">
+                <g id="star_7_">
+                  <g id="c_35_">
+                    <path id="t_70_" d="M2611.35,365.4l-3.15,6.3h3.15" fill="#fff"/>
+                    <g id="Group_87" data-name="Group 87" transform="rotate(180)">
+                      <path id="t_71_" d="M2611.35-365.4l3.15-6.3h-3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_89" data-name="Group 89" transform="rotate(72)">
+                    <g id="c_36_">
+                      <path id="t_72_" d="M2617.661,371.7h-6.3v3.15" fill="#fff"/>
+                      <g id="Group_88" data-name="Group 88" transform="rotate(180)">
+                        <path id="t_73_" d="M2617.661-371.7l-3.15-3.15-3.15,3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_91" data-name="Group 91" transform="rotate(-72)">
+                    <g id="c_37_">
+                      <path id="t_74_" d="M2605.061,371.7l6.3,3.15,3.15-3.15" fill="#fff"/>
+                      <g id="Group_90" data-name="Group 90" transform="rotate(180)">
+                        <path id="t_75_" d="M2605.061-371.7h6.3v-3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_93" data-name="Group 93" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_38_">
+                      <path id="t_76_" d="M2617.664,378l-3.15-6.3h-3.15" fill="#fff"/>
+                      <g id="Group_92" data-name="Group 92" transform="rotate(180)">
+                        <path id="t_77_" d="M2617.664-378l-6.3,3.15,3.15,3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_95" data-name="Group 95" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_39_">
+                      <path id="t_78_" d="M2608.214,378l6.3-3.15-3.15-3.15" fill="#fff"/>
+                      <g id="Group_94" data-name="Group 94" transform="rotate(180)">
+                        <path id="t_79_" d="M2608.214-378l3.15,6.3h3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="βSco">
+              <g id="star3_1_">
+                <g id="star_8_">
+                  <g id="c_40_">
+                    <path id="t_80_" d="M1755.6,247.8v2.1h2.1" fill="#fff"/>
+                    <g id="Group_96" data-name="Group 96" transform="rotate(180)">
+                      <path id="t_81_" d="M1755.6-247.8v-2.1h-2.1" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_98" data-name="Group 98" transform="rotate(72)">
+                    <g id="c_41_">
+                      <path id="t_82_" d="M1759.808,249.9h-2.1V252" fill="#fff"/>
+                      <g id="Group_97" data-name="Group 97" transform="rotate(180)">
+                        <path id="t_83_" d="M1759.808-249.9l-2.1-2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_100" data-name="Group 100" transform="rotate(-72)">
+                    <g id="c_42_">
+                      <path id="t_84_" d="M1753.507,249.9l2.1,2.1v-2.1" fill="#fff"/>
+                      <g id="Group_99" data-name="Group 99" transform="rotate(180)">
+                        <path id="t_85_" d="M1753.507-249.9h2.1V-252" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_102" data-name="Group 102" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_43_">
+                      <path id="t_86_" d="M1757.709,252v-2.1h-2.1" fill="#fff"/>
+                      <g id="Group_101" data-name="Group 101" transform="rotate(180)">
+                        <path id="t_87_" d="M1757.709-252l-2.1,2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_104" data-name="Group 104" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_44_">
+                      <path id="t_88_" d="M1755.609,252l2.1-2.1v-2.1" fill="#fff"/>
+                      <g id="Group_103" data-name="Group 103" transform="rotate(180)">
+                        <path id="t_89_" d="M1755.609-252v2.1h2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="εSco">
+              <g id="star2_2_">
+                <g id="star_9_">
+                  <g id="c_45_">
+                    <path id="t_90_" d="M2181.375,317.625l-2.625,5.25h2.625" fill="#fff"/>
+                    <g id="Group_105" data-name="Group 105" transform="rotate(180)">
+                      <path id="t_91_" d="M2181.375-317.625l2.625-5.25h-2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_107" data-name="Group 107" transform="rotate(72)">
+                    <g id="c_46_">
+                      <path id="t_92_" d="M2186.634,322.876h-5.25V325.5" fill="#fff"/>
+                      <g id="Group_106" data-name="Group 106" transform="rotate(180)">
+                        <path id="t_93_" d="M2186.634-322.876l-2.625-2.625-2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_109" data-name="Group 109" transform="rotate(-72)">
+                    <g id="c_47_">
+                      <path id="t_94_" d="M2178.759,322.876l2.625,2.625,2.625-2.625" fill="#fff"/>
+                      <g id="Group_108" data-name="Group 108" transform="rotate(180)">
+                        <path id="t_95_" d="M2178.759-322.876h5.25V-325.5" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_111" data-name="Group 111" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_48_">
+                      <path id="t_96_" d="M2184.011,328.127l-2.625-5.25h-2.625" fill="#fff"/>
+                      <g id="Group_110" data-name="Group 110" transform="rotate(180)">
+                        <path id="t_97_" d="M2184.011-328.127l-2.625,2.625,2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_113" data-name="Group 113" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_49_">
+                      <path id="t_98_" d="M2178.761,328.127l2.625-2.625-2.625-2.625" fill="#fff"/>
+                      <g id="Group_112" data-name="Group 112" transform="rotate(180)">
+                        <path id="t_99_" d="M2178.761-328.127l2.625,5.25h2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="θSco">
+              <g id="star2_3_">
+                <g id="star_10_">
+                  <g id="c_50_">
+                    <path id="t_100_" d="M2149.875,346.5l-2.625,5.25h2.625" fill="#fff"/>
+                    <g id="Group_114" data-name="Group 114" transform="rotate(180)">
+                      <path id="t_101_" d="M2149.875-346.5l2.625-5.25h-2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_116" data-name="Group 116" transform="rotate(72)">
+                    <g id="c_51_">
+                      <path id="t_102_" d="M2155.134,349.126h-5.25v2.625" fill="#fff"/>
+                      <g id="Group_115" data-name="Group 115" transform="rotate(180)">
+                        <path id="t_103_" d="M2155.134-349.126l-2.625-2.625-2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_118" data-name="Group 118" transform="rotate(-72)">
+                    <g id="c_52_">
+                      <path id="t_104_" d="M2144.634,349.126l2.625,2.625,2.625-2.625" fill="#fff"/>
+                      <g id="Group_117" data-name="Group 117" transform="rotate(180)">
+                        <path id="t_105_" d="M2144.634-349.126h5.25v-2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_120" data-name="Group 120" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_53_">
+                      <path id="t_106_" d="M2152.511,354.377l-2.625-5.25h-2.625" fill="#fff"/>
+                      <g id="Group_119" data-name="Group 119" transform="rotate(180)">
+                        <path id="t_107_" d="M2152.511-354.377l-2.625,2.625,2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_122" data-name="Group 122" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_54_">
+                      <path id="t_108_" d="M2147.261,354.377l2.625-2.625-2.625-2.625" fill="#fff"/>
+                      <g id="Group_121" data-name="Group 121" transform="rotate(180)">
+                        <path id="t_109_" d="M2147.261-354.377l2.625,5.25h2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="ιSco">
+              <g id="star3_2_">
+                <g id="star_11_">
+                  <g id="c_55_">
+                    <path id="t_110_" d="M1719.9,289.8v2.1h2.1" fill="#fff"/>
+                    <g id="Group_123" data-name="Group 123" transform="rotate(180)">
+                      <path id="t_111_" d="M1719.9-289.8v-2.1h-2.1" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_125" data-name="Group 125" transform="rotate(72)">
+                    <g id="c_56_">
+                      <path id="t_112_" d="M1722.007,291.9h-2.1V294" fill="#fff"/>
+                      <g id="Group_124" data-name="Group 124" transform="rotate(180)">
+                        <path id="t_113_" d="M1722.007-291.9l-2.1-2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_127" data-name="Group 127" transform="rotate(-72)">
+                    <g id="c_57_">
+                      <path id="t_114_" d="M1715.707,291.9l2.1,2.1v-2.1" fill="#fff"/>
+                      <g id="Group_126" data-name="Group 126" transform="rotate(180)">
+                        <path id="t_115_" d="M1715.707-291.9h2.1V-294" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_129" data-name="Group 129" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_58_">
+                      <path id="t_116_" d="M1722.009,294v-2.1h-2.1" fill="#fff"/>
+                      <g id="Group_128" data-name="Group 128" transform="rotate(180)">
+                        <path id="t_117_" d="M1722.009-294l-2.1,2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_131" data-name="Group 131" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_59_">
+                      <path id="t_118_" d="M1717.809,294l2.1-2.1v-2.1" fill="#fff"/>
+                      <g id="Group_130" data-name="Group 130" transform="rotate(180)">
+                        <path id="t_119_" d="M1717.809-294v2.1h2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="κSco">
+              <g id="star3_3_">
+                <g id="star_12_">
+                  <g id="c_60_">
+                    <path id="t_120_" d="M1730.4,268.8v2.1h2.1" fill="#fff"/>
+                    <g id="Group_132" data-name="Group 132" transform="rotate(180)">
+                      <path id="t_121_" d="M1730.4-268.8v-2.1h-2.1" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_134" data-name="Group 134" transform="rotate(72)">
+                    <g id="c_61_">
+                      <path id="t_122_" d="M1732.507,270.9h-2.1V273" fill="#fff"/>
+                      <g id="Group_133" data-name="Group 133" transform="rotate(180)">
+                        <path id="t_123_" d="M1732.507-270.9l-2.1-2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_136" data-name="Group 136" transform="rotate(-72)">
+                    <g id="c_62_">
+                      <path id="t_124_" d="M1728.307,270.9l2.1,2.1v-2.1" fill="#fff"/>
+                      <g id="Group_135" data-name="Group 135" transform="rotate(180)">
+                        <path id="t_125_" d="M1728.307-270.9h2.1V-273" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_138" data-name="Group 138" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_63_">
+                      <path id="t_126_" d="M1732.509,275.1V273h-2.1" fill="#fff"/>
+                      <g id="Group_137" data-name="Group 137" transform="rotate(180)">
+                        <path id="t_127_" d="M1732.509-275.1l-2.1,2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_140" data-name="Group 140" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_64_">
+                      <path id="t_128_" d="M1728.309,275.1l2.1-2.1v-2.1" fill="#fff"/>
+                      <g id="Group_139" data-name="Group 139" transform="rotate(180)">
+                        <path id="t_129_" d="M1728.309-275.1v2.1h2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="λSco">
+              <g id="star2_4_">
+                <g id="star_13_">
+                  <g id="c_65_">
+                    <path id="t_130_" d="M2173.5,328.125l-2.625,5.25h2.625" fill="#fff"/>
+                    <g id="Group_141" data-name="Group 141" transform="rotate(180)">
+                      <path id="t_131_" d="M2173.5-328.125l2.625-5.25H2173.5" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_143" data-name="Group 143" transform="rotate(72)">
+                    <g id="c_66_">
+                      <path id="t_132_" d="M2178.759,333.376h-5.25V336" fill="#fff"/>
+                      <g id="Group_142" data-name="Group 142" transform="rotate(180)">
+                        <path id="t_133_" d="M2178.759-333.376,2176.134-336l-2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_145" data-name="Group 145" transform="rotate(-72)">
+                    <g id="c_67_">
+                      <path id="t_134_" d="M2168.259,333.376l2.625,2.625,2.625-2.625" fill="#fff"/>
+                      <g id="Group_144" data-name="Group 144" transform="rotate(180)">
+                        <path id="t_135_" d="M2168.259-333.376h5.25V-336" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_147" data-name="Group 147" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_68_">
+                      <path id="t_136_" d="M2176.136,338.627l-2.625-5.25h-2.625" fill="#fff"/>
+                      <g id="Group_146" data-name="Group 146" transform="rotate(180)">
+                        <path id="t_137_" d="M2176.136-338.627,2173.511-336l2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_149" data-name="Group 149" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_69_">
+                      <path id="t_138_" d="M2170.886,338.627l2.625-2.625-2.625-2.625" fill="#fff"/>
+                      <g id="Group_148" data-name="Group 148" transform="rotate(180)">
+                        <path id="t_139_" d="M2170.886-338.627l2.625,5.25h2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="μSco">
+              <g id="star3_4_">
+                <g id="star_14_">
+                  <g id="c_70_">
+                    <path id="t_140_" d="M1719.9,266.7v2.1h2.1" fill="#fff"/>
+                    <g id="Group_150" data-name="Group 150" transform="rotate(180)">
+                      <path id="t_141_" d="M1719.9-266.7v-2.1h-2.1" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_152" data-name="Group 152" transform="rotate(72)">
+                    <g id="c_71_">
+                      <path id="t_142_" d="M1722.007,268.8h-2.1v2.1" fill="#fff"/>
+                      <g id="Group_151" data-name="Group 151" transform="rotate(180)">
+                        <path id="t_143_" d="M1722.007-268.8l-2.1-2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_154" data-name="Group 154" transform="rotate(-72)">
+                    <g id="c_72_">
+                      <path id="t_144_" d="M1715.707,268.8l2.1,2.1v-2.1" fill="#fff"/>
+                      <g id="Group_153" data-name="Group 153" transform="rotate(180)">
+                        <path id="t_145_" d="M1715.707-268.8h2.1v-2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_156" data-name="Group 156" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_73_">
+                      <path id="t_146_" d="M1722.009,273v-2.1h-2.1" fill="#fff"/>
+                      <g id="Group_155" data-name="Group 155" transform="rotate(180)">
+                        <path id="t_147_" d="M1722.009-273l-2.1,2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_158" data-name="Group 158" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_74_">
+                      <path id="t_148_" d="M1717.809,273l2.1-2.1v-2.1" fill="#fff"/>
+                      <g id="Group_157" data-name="Group 157" transform="rotate(180)">
+                        <path id="t_149_" d="M1717.809-273v2.1h2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="αHya">
+              <g id="star2_5_">
+                <g id="star_15_">
+                  <g id="c_75_">
+                    <path id="t_150_" d="M2029.125,265.125l-2.625,5.25h2.625" fill="#fff"/>
+                    <g id="Group_159" data-name="Group 159" transform="rotate(180)">
+                      <path id="t_151_" d="M2029.125-265.125l2.625-5.25h-2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_161" data-name="Group 161" transform="rotate(72)">
+                    <g id="c_76_">
+                      <path id="t_152_" d="M2034.384,267.751h-5.25v2.625" fill="#fff"/>
+                      <g id="Group_160" data-name="Group 160" transform="rotate(180)">
+                        <path id="t_153_" d="M2034.384-267.751l-2.625-2.625-2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_163" data-name="Group 163" transform="rotate(-72)">
+                    <g id="c_77_">
+                      <path id="t_154_" d="M2026.508,267.751l2.625,2.625,2.625-2.625" fill="#fff"/>
+                      <g id="Group_162" data-name="Group 162" transform="rotate(180)">
+                        <path id="t_155_" d="M2026.508-267.751h5.25v-2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_165" data-name="Group 165" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_78_">
+                      <path id="t_156_" d="M2031.761,273l-2.625-5.25h-2.625" fill="#fff"/>
+                      <g id="Group_164" data-name="Group 164" transform="rotate(180)">
+                        <path id="t_157_" d="M2031.761-273l-2.625,2.625,2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_167" data-name="Group 167" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_79_">
+                      <path id="t_158_" d="M2026.51,273l2.625-2.625-2.625-2.625" fill="#fff"/>
+                      <g id="Group_166" data-name="Group 166" transform="rotate(180)">
+                        <path id="t_159_" d="M2026.51-273l2.625,5.25h2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="γHya">
+              <g id="star3_5_">
+                <g id="star_16_">
+                  <g id="c_80_">
+                    <path id="t_160_" d="M1694.7,201.6v2.1h2.1" fill="#fff"/>
+                    <g id="Group_168" data-name="Group 168" transform="rotate(180)">
+                      <path id="t_161_" d="M1694.7-201.6v-2.1h-2.1" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_170" data-name="Group 170" transform="rotate(72)">
+                    <g id="c_81_">
+                      <path id="t_162_" d="M1698.907,203.7h-2.1v2.1" fill="#fff"/>
+                      <g id="Group_169" data-name="Group 169" transform="rotate(180)">
+                        <path id="t_163_" d="M1698.907-203.7l-2.1-2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_172" data-name="Group 172" transform="rotate(-72)">
+                    <g id="c_82_">
+                      <path id="t_164_" d="M1692.607,203.7l2.1,2.1v-2.1" fill="#fff"/>
+                      <g id="Group_171" data-name="Group 171" transform="rotate(180)">
+                        <path id="t_165_" d="M1692.607-203.7h2.1v-2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_174" data-name="Group 174" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_83_">
+                      <path id="t_166_" d="M1696.809,207.9v-2.1h-2.1" fill="#fff"/>
+                      <g id="Group_173" data-name="Group 173" transform="rotate(180)">
+                        <path id="t_167_" d="M1696.809-207.9l-2.1,2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_176" data-name="Group 176" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_84_">
+                      <path id="t_168_" d="M1692.609,207.9l2.1-2.1v-2.1" fill="#fff"/>
+                      <g id="Group_175" data-name="Group 175" transform="rotate(180)">
+                        <path id="t_169_" d="M1692.609-207.9v2.1h2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="αCru">
+              <g id="star1_4_">
+                <g id="star_17_">
+                  <g id="c_85_">
+                    <path id="t_170_" d="M2497.95,381.15l-3.15,6.3h3.15" fill="#fff"/>
+                    <g id="Group_177" data-name="Group 177" transform="rotate(180)">
+                      <path id="t_171_" d="M2497.95-381.15l3.15-6.3h-3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_179" data-name="Group 179" transform="rotate(72)">
+                    <g id="c_86_">
+                      <path id="t_172_" d="M2504.26,387.452h-6.3v3.15" fill="#fff"/>
+                      <g id="Group_178" data-name="Group 178" transform="rotate(180)">
+                        <path id="t_173_" d="M2504.26-387.452l-6.3-3.15-3.15,3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_181" data-name="Group 181" transform="rotate(-72)">
+                    <g id="c_87_">
+                      <path id="t_174_" d="M2491.66,387.452l6.3,3.15,3.15-3.15" fill="#fff"/>
+                      <g id="Group_180" data-name="Group 180" transform="rotate(180)">
+                        <path id="t_175_" d="M2491.66-387.452h6.3v-3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_183" data-name="Group 183" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_88_">
+                      <path id="t_176_" d="M2501.113,393.752l-3.15-6.3h-3.15" fill="#fff"/>
+                      <g id="Group_182" data-name="Group 182" transform="rotate(180)">
+                        <path id="t_177_" d="M2501.113-393.752l-6.3,3.15,3.15,3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_185" data-name="Group 185" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_89_">
+                      <path id="t_178_" d="M2494.813,393.752l6.3-3.15-3.15-3.15" fill="#fff"/>
+                      <g id="Group_184" data-name="Group 184" transform="rotate(180)">
+                        <path id="t_179_" d="M2494.813-393.752l3.15,6.3h3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="βCru">
+              <g id="star2_6_">
+                <g id="star_18_">
+                  <g id="c_90_">
+                    <path id="t_180_" d="M2097.375,291.375l-2.625,5.25h2.625" fill="#fff"/>
+                    <g id="Group_186" data-name="Group 186" transform="rotate(180)">
+                      <path id="t_181_" d="M2097.375-291.375l2.625-5.25h-2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_188" data-name="Group 188" transform="rotate(72)">
+                    <g id="c_91_">
+                      <path id="t_182_" d="M2102.634,296.626h-5.25v2.625" fill="#fff"/>
+                      <g id="Group_187" data-name="Group 187" transform="rotate(180)">
+                        <path id="t_183_" d="M2102.634-296.626l-2.625-2.625-2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_190" data-name="Group 190" transform="rotate(-72)">
+                    <g id="c_92_">
+                      <path id="t_184_" d="M2092.134,296.626l2.625,2.625,2.625-2.625" fill="#fff"/>
+                      <g id="Group_189" data-name="Group 189" transform="rotate(180)">
+                        <path id="t_185_" d="M2092.134-296.626h5.25v-2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_192" data-name="Group 192" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_93_">
+                      <path id="t_186_" d="M2100.011,301.877v-5.25h-2.625" fill="#fff"/>
+                      <g id="Group_191" data-name="Group 191" transform="rotate(180)">
+                        <path id="t_187_" d="M2100.011-301.877l-2.625,2.625,2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_194" data-name="Group 194" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_94_">
+                      <path id="t_188_" d="M2094.761,301.877l2.625-2.625-2.625-2.625" fill="#fff"/>
+                      <g id="Group_193" data-name="Group 193" transform="rotate(180)">
+                        <path id="t_189_" d="M2094.761-301.877l2.625,5.25h2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="γCru">
+              <g id="star2_7_">
+                <g id="star_19_">
+                  <g id="c_95_">
+                    <path id="t_190_" d="M2081.625,280.875l-2.625,5.25h2.625" fill="#fff"/>
+                    <g id="Group_195" data-name="Group 195" transform="rotate(180)">
+                      <path id="t_191_" d="M2081.625-280.875l2.625-5.25h-2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_197" data-name="Group 197" transform="rotate(72)">
+                    <g id="c_96_">
+                      <path id="t_192_" d="M2086.884,283.5h-5.25v2.625" fill="#fff"/>
+                      <g id="Group_196" data-name="Group 196" transform="rotate(180)">
+                        <path id="t_193_" d="M2086.884-283.5l-2.625-2.625-2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_199" data-name="Group 199" transform="rotate(-72)">
+                    <g id="c_97_">
+                      <path id="t_194_" d="M2076.384,283.5l2.625,2.625,2.625-2.625" fill="#fff"/>
+                      <g id="Group_198" data-name="Group 198" transform="rotate(180)">
+                        <path id="t_195_" d="M2076.384-283.5h5.25v-2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_201" data-name="Group 201" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_98_">
+                      <path id="t_196_" d="M2084.261,288.752l-2.625-5.25h-2.625" fill="#fff"/>
+                      <g id="Group_200" data-name="Group 200" transform="rotate(180)">
+                        <path id="t_197_" d="M2084.261-288.752l-2.625,2.625,2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_203" data-name="Group 203" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_99_">
+                      <path id="t_198_" d="M2079.011,288.752l2.625-2.625-2.625-2.625" fill="#fff"/>
+                      <g id="Group_202" data-name="Group 202" transform="rotate(180)">
+                        <path id="t_199_" d="M2079.011-288.752l2.625,5.25h2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="δCru">
+              <g id="star3_6_">
+                <g id="star_20_">
+                  <g id="c_100_">
+                    <path id="t_200_" d="M1654.8,235.2v2.1h2.1" fill="#fff"/>
+                    <g id="Group_204" data-name="Group 204" transform="rotate(180)">
+                      <path id="t_201_" d="M1654.8-235.2v-2.1h-2.1" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_206" data-name="Group 206" transform="rotate(72)">
+                    <g id="c_101_">
+                      <path id="t_202_" d="M1656.907,237.3h-2.1v2.1" fill="#fff"/>
+                      <g id="Group_205" data-name="Group 205" transform="rotate(180)">
+                        <path id="t_203_" d="M1656.907-237.3l-2.1-2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_208" data-name="Group 208" transform="rotate(-72)">
+                    <g id="c_102_">
+                      <path id="t_204_" d="M1650.607,237.3l2.1,2.1v-2.1" fill="#fff"/>
+                      <g id="Group_207" data-name="Group 207" transform="rotate(180)">
+                        <path id="t_205_" d="M1650.607-237.3h2.1v-2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_210" data-name="Group 210" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_103_">
+                      <path id="t_206_" d="M1656.909,241.5v-2.1h-2.1" fill="#fff"/>
+                      <g id="Group_209" data-name="Group 209" transform="rotate(180)">
+                        <path id="t_207_" d="M1656.909-241.5l-2.1,2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_212" data-name="Group 212" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_104_">
+                      <path id="t_208_" d="M1652.708,241.5l2.1-2.1v-2.1" fill="#fff"/>
+                      <g id="Group_211" data-name="Group 211" transform="rotate(180)">
+                        <path id="t_209_" d="M1652.708-241.5v2.1h2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="εCru">
+              <g id="star4_1_">
+                <g id="star_21_">
+                  <g id="c_105_">
+                    <path id="t_210_" d="M1185,174v1.5h1.5" fill="#fff"/>
+                    <g id="Group_213" data-name="Group 213" transform="rotate(180)">
+                      <path id="t_211_" d="M1185-174v-1.5h-1.5" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_215" data-name="Group 215" transform="rotate(72)">
+                    <g id="c_106_">
+                      <path id="t_212_" d="M1186.505,175.5h-1.5V177" fill="#fff"/>
+                      <g id="Group_214" data-name="Group 214" transform="rotate(180)">
+                        <path id="t_213_" d="M1186.505-175.5h-1.5" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_217" data-name="Group 217" transform="rotate(-72)">
+                    <g id="c_107_">
+                      <path id="t_214_" d="M1183.505,175.5h1.5" fill="#fff"/>
+                      <g id="Group_216" data-name="Group 216" transform="rotate(180)">
+                        <path id="t_215_" d="M1183.505-175.5h1.5V-177" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_219" data-name="Group 219" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_108_">
+                      <path id="t_216_" d="M1186.506,177v0" fill="#fff"/>
+                      <g id="Group_218" data-name="Group 218" transform="rotate(180)">
+                        <path id="t_217_" d="M1186.506-177h0l-1.5,1.5" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_221" data-name="Group 221" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_109_">
+                      <path id="t_218_" d="M1185.006,177h0l1.5-1.5" fill="#fff"/>
+                      <g id="Group_220" data-name="Group 220" transform="rotate(180)">
+                        <path id="t_219_" d="M1185.006-177v0" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="αTrA">
+              <g id="star2_8_">
+                <g id="star_22_">
+                  <g id="c_110_">
+                    <path id="t_220_" d="M2123.625,349.125l-2.625,5.25h2.625" fill="#fff"/>
+                    <g id="Group_222" data-name="Group 222" transform="rotate(180)">
+                      <path id="t_221_" d="M2123.625-349.125l2.625-5.25h-2.625" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_224" data-name="Group 224" transform="rotate(72)">
+                    <g id="c_111_">
+                      <path id="t_222_" d="M2126.259,354.376h-5.25V357" fill="#fff"/>
+                      <g id="Group_223" data-name="Group 223" transform="rotate(180)">
+                        <path id="t_223_" d="M2126.259-354.376,2123.634-357l-2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_226" data-name="Group 226" transform="rotate(-72)">
+                    <g id="c_112_">
+                      <path id="t_224_" d="M2118.384,354.376l2.625,2.625,2.625-2.625" fill="#fff"/>
+                      <g id="Group_225" data-name="Group 225" transform="rotate(180)">
+                        <path id="t_225_" d="M2118.384-354.376h5.25V-357" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_228" data-name="Group 228" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_113_">
+                      <path id="t_226_" d="M2126.261,359.627l-2.625-5.25h-2.625" fill="#fff"/>
+                      <g id="Group_227" data-name="Group 227" transform="rotate(180)">
+                        <path id="t_227_" d="M2126.261-359.627,2123.636-357l2.625,2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_230" data-name="Group 230" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_114_">
+                      <path id="t_228_" d="M2118.386,359.627l2.625-2.625-2.625-2.625" fill="#fff"/>
+                      <g id="Group_229" data-name="Group 229" transform="rotate(180)">
+                        <path id="t_229_" d="M2118.386-359.627l2.625,5.25h2.625" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="βTrA">
+              <g id="star3_7_">
+                <g id="star_23_">
+                  <g id="c_115_">
+                    <path id="t_230_" d="M1707.3,270.9V273h2.1" fill="#fff"/>
+                    <g id="Group_231" data-name="Group 231" transform="rotate(180)">
+                      <path id="t_231_" d="M1707.3-270.9V-273h-2.1" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_233" data-name="Group 233" transform="rotate(72)">
+                    <g id="c_116_">
+                      <path id="t_232_" d="M1709.407,273h-2.1v2.1" fill="#fff"/>
+                      <g id="Group_232" data-name="Group 232" transform="rotate(180)">
+                        <path id="t_233_" d="M1709.407-273l-2.1-2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_235" data-name="Group 235" transform="rotate(-72)">
+                    <g id="c_117_">
+                      <path id="t_234_" d="M1705.207,273l2.1,2.1V273" fill="#fff"/>
+                      <g id="Group_234" data-name="Group 234" transform="rotate(180)">
+                        <path id="t_235_" d="M1705.207-273h2.1v-2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_237" data-name="Group 237" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_118_">
+                      <path id="t_236_" d="M1709.409,277.2v-2.1h-2.1" fill="#fff"/>
+                      <g id="Group_236" data-name="Group 236" transform="rotate(180)">
+                        <path id="t_237_" d="M1709.409-277.2l-2.1,2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_239" data-name="Group 239" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_119_">
+                      <path id="t_238_" d="M1705.209,277.2l2.1-2.1V273" fill="#fff"/>
+                      <g id="Group_238" data-name="Group 238" transform="rotate(180)">
+                        <path id="t_239_" d="M1705.209-277.2v2.1h2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="γTrA">
+              <g id="star3_8_">
+                <g id="star_24_">
+                  <g id="c_120_">
+                    <path id="t_240_" d="M1688.4,268.8v2.1h2.1" fill="#fff"/>
+                    <g id="Group_240" data-name="Group 240" transform="rotate(180)">
+                      <path id="t_241_" d="M1688.4-268.8v-2.1h-2.1" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_242" data-name="Group 242" transform="rotate(72)">
+                    <g id="c_121_">
+                      <path id="t_242_" d="M1692.607,270.9h-2.1V273" fill="#fff"/>
+                      <g id="Group_241" data-name="Group 241" transform="rotate(180)">
+                        <path id="t_243_" d="M1692.607-270.9l-2.1-2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_244" data-name="Group 244" transform="rotate(-72)">
+                    <g id="c_122_">
+                      <path id="t_244_" d="M1686.307,270.9l2.1,2.1v-2.1" fill="#fff"/>
+                      <g id="Group_243" data-name="Group 243" transform="rotate(180)">
+                        <path id="t_245_" d="M1686.307-270.9h2.1V-273" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_246" data-name="Group 246" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_123_">
+                      <path id="t_246_" d="M1690.509,275.1V273h-2.1" fill="#fff"/>
+                      <g id="Group_245" data-name="Group 245" transform="rotate(180)">
+                        <path id="t_247_" d="M1690.509-275.1l-2.1,2.1v2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_248" data-name="Group 248" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_124_">
+                      <path id="t_248_" d="M1688.409,275.1l2.1-2.1v-2.1" fill="#fff"/>
+                      <g id="Group_247" data-name="Group 247" transform="rotate(180)">
+                        <path id="t_249_" d="M1688.409-275.1v2.1h2.1" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="αCar">
+              <g id="star1_5_">
+                <g id="star_25_">
+                  <g id="c_125_">
+                    <path id="t_250_" d="M2431.8,396.9l-3.15,6.3h3.15" fill="#fff"/>
+                    <g id="Group_249" data-name="Group 249" transform="rotate(180)">
+                      <path id="t_251_" d="M2431.8-396.9l3.15-6.3h-3.15" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_251" data-name="Group 251" transform="rotate(72)">
+                    <g id="c_126_">
+                      <path id="t_252_" d="M2438.11,400.052h-6.3v3.15" fill="#fff"/>
+                      <g id="Group_250" data-name="Group 250" transform="rotate(180)">
+                        <path id="t_253_" d="M2438.11-400.052l-6.3-3.15-3.15,3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_253" data-name="Group 253" transform="rotate(-72)">
+                    <g id="c_127_">
+                      <path id="t_254_" d="M2425.51,400.052l6.3,3.15,3.15-3.15" fill="#fff"/>
+                      <g id="Group_252" data-name="Group 252" transform="rotate(180)">
+                        <path id="t_255_" d="M2425.51-400.052h6.3v-3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_255" data-name="Group 255" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_128_">
+                      <path id="t_256_" d="M2438.113,409.5l-3.15-6.3h-3.15" fill="#fff"/>
+                      <g id="Group_254" data-name="Group 254" transform="rotate(180)">
+                        <path id="t_257_" d="M2438.113-409.5l-6.3,3.15,3.15,3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_257" data-name="Group 257" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_129_">
+                      <path id="t_258_" d="M2428.663,409.5l6.3-3.15-3.15-3.15" fill="#fff"/>
+                      <g id="Group_256" data-name="Group 256" transform="rotate(180)">
+                        <path id="t_259_" d="M2428.663-409.5l3.15,6.3h3.15" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g id="σOct">
+              <g id="star5">
+                <g id="star_26_">
+                  <g id="c_130_">
+                    <path id="t_260_" d="M832.65,147h0" fill="#fff"/>
+                    <g id="Group_258" data-name="Group 258" transform="rotate(180)">
+                      <path id="t_261_" d="M832.65-147h0" fill="#fff"/>
+                    </g>
+                  </g>
+                  <g id="Group_260" data-name="Group 260" transform="rotate(72)">
+                    <g id="c_131_">
+                      <path id="t_262_" d="M833.7,148.051h0" fill="#fff"/>
+                      <g id="Group_259" data-name="Group 259" transform="rotate(180)">
+                        <path id="t_263_" d="M833.7-148.051h0" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_262" data-name="Group 262" transform="rotate(-72)">
+                    <g id="c_132_">
+                      <path id="t_264_" d="M831.6,148.051h0" fill="#fff"/>
+                      <g id="Group_261" data-name="Group 261" transform="rotate(180)">
+                        <path id="t_265_" d="M831.6-148.051h0" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_264" data-name="Group 264" transform="matrix(-0.809, 0.588, -0.588, -0.809, 0, 0)">
+                    <g id="c_133_">
+                      <path id="t_266_" d="M832.654,148.051h0" fill="#fff"/>
+                      <g id="Group_263" data-name="Group 263" transform="rotate(180)">
+                        <path id="t_267_" d="M832.654-148.051h0" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Group_266" data-name="Group 266" transform="matrix(-0.809, -0.588, 0.588, -0.809, 0, 0)">
+                    <g id="c_134_">
+                      <path id="t_268_" d="M832.654,148.051h0" fill="#fff"/>
+                      <g id="Group_265" data-name="Group 265" transform="rotate(180)">
+                        <path id="t_269_" d="M832.654-148.051h0" fill="#fff"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

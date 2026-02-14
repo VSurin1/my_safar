@@ -1,0 +1,365 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    height: 1800px;
+}
+
+.basket__open {
+    background: #fff;
+    border-radius: 7px;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    box-shadow: 0 4px 10px 0 #1c242826;
+    position: fixed;
+    right: 30px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 15px;
+    padding-right: 50px;
+    transition: all 1.1s ease-in-out;
+    z-index: 10;
+    bottom: 0;
+}
+
+.basket__open span {
+    font-size: 21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.basket__open span svg {
+    width: 20px;
+    height: 20px;
+    margin-left: 3px;
+    margin-top: 4px;
+}
+
+.basket__open .basket__close {
+    position: absolute;
+    right: 12px;
+    top: 18px;
+    width: 27px;
+    height: 27px;
+    cursor: pointer;
+    display: none;
+}
+
+.basket__open .basket__close svg {
+    width: 20px;
+    height: 20px;
+}
+
+.basket__open .basket__open_btn {
+    position: absolute;
+    top: -28px;
+    right: -3px;
+    font-size: 12px;
+    color: #4CAF50;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: 0.6s all;
+    cursor: pointer;
+}
+
+.basket__open .basket__agent {
+    position: absolute;
+    top: -28px;
+    left: -3px;
+    font-size: 12px;
+    color: #0c5d9e;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: 0.6s all;
+    cursor: pointer;
+}
+
+.basket__open .basket__agent:hover {
+    text-decoration: underline;
+}
+
+.basket__box {
+    position: fixed;
+    right: 30px;
+    bottom: 50px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px 0 #1c242826;
+    display: flex;
+    flex-direction: column;
+    transition: all 1s ease-in-out;
+    width: 280px;
+    min-height: 265px;
+    padding-right: 10px;
+    z-index: 10;
+    opacity: 0;
+}
+
+.basket__title {
+    font-size: 25px;
+    padding-left: 12px;
+    padding-top: 19px;
+}
+
+.basket__close {
+    position: absolute;
+    right: 15px;
+    top: 25px;
+    width: 27px;
+    height: 27px;
+    cursor: pointer;
+}
+
+.basket__close svg {
+    width: 24px;
+    height: 24px;
+}
+
+.basket__order {
+    margin-top: 18px;
+    padding-right: 1px;
+    padding-left: 12.9px;
+}
+
+.basket__order .order {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.order__box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 10px;
+    padding-top: 5px;
+    border-top: 1px #ececec solid;
+}
+
+.order__box_block {
+    text-align: center;
+}
+
+.basket__price {
+    font-size: 25px;
+    margin-right: auto;
+    margin-left: 15px;
+    color: #59b55d;
+    font-weight: 600;
+}
+
+.basket__price_low {
+    font-size: 15px;
+    margin-left: 12px;
+    margin-right: -12px;
+    text-decoration: line-through;
+    color: rgb(89 181 93 / 57%);
+}
+
+
+.agent__price {
+    font-size: 25px;
+    margin-right: auto;
+    margin-left: 15px;
+    color: #59b55d;
+    font-weight: 600;
+    display: none;
+}
+
+.order__img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.order__price_low {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    background: #4CAF50;
+    border-radius: 30px;
+    padding: 4px 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 3px;
+}
+
+.order__img img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.order__title {
+    color: #243237;
+    font-size: 18px;
+    line-height: 18px;
+    width: 185px;
+    margin-right: 12px;
+    margin-left: 12px;
+
+}
+
+.order__prices {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order__price {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 18px;
+    background: #4CAF50;
+    border-radius: 30px;
+    padding: 5px 21px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 3px;
+}
+
+.order__price_agent {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 18px;
+    background: #4CAF50;
+    border-radius: 30px;
+    padding: 5px 21px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 3px;
+    display: none;
+}
+
+.order__close {
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+
+.order__close svg {
+    width: 24px;
+    height: 24px;
+}
+
+.order__agent {
+    font-size: 12px;
+    color: #0c5d9e;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+.order__agent:hover {
+    text-decoration: underline;
+}
+
+.order__agent_close {
+    font-size: 12px;
+    color: #0c5d9e;
+    text-decoration: none;
+    margin-top: 5px;
+    display: none;
+}
+
+.order__agent_close:hover {
+    text-decoration: underline;
+}
+
+.order__union_box {
+    margin-top: 3px;
+    width: 100%;
+    overflow-y: scroll;
+    height: 90px;
+}
+
+.order__union_box::-webkit-scrollbar {
+    width: 2px;
+    background-color: #f9f9f9;
+    height: 0px;
+}
+
+.order__union_box::-webkit-scrollbar-thumb {
+    background-color: var(--red-color);
+}
+
+.order__union {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+    border-bottom: 1px #ececec solid;
+}
+
+.order__union_title {
+    font-size: 12px;
+    line-height: 16px;
+    width: 100px;
+    text-align: left;
+}
+
+.order__union_price {
+    font-size: 12px;
+    line-height: 18px;
+    width: 100px;
+    text-align: center;
+}
+
+.order__union_count {
+    font-size: 12px;
+    line-height: 18px;
+    width: 100px;
+    text-align: center;
+}
+
+.basket__buy {
+    width: 90%;
+    height: 48px;
+    background-color: var(--red-color);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    margin-left: 21px;
+    cursor: pointer;
+    transition: 0.6s all;
+}
+
+.basket__buy:hover {
+    background: #e6b532;
+}
+
+.basket__buy svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+
+.basket__buy svg path {
+    stroke: #ffffff;
+}
+
+
+.hide-basket {
+    bottom: -350px;
+}
+
+.hide-btn {
+    bottom: -150px;
+}

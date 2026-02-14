@@ -1,0 +1,226 @@
+.schedule-calendar[data-v-605ab672] {
+	padding: 16px;
+	background-color: #fff;
+	border-radius: 8px;
+}
+.schedule-calendar-datepicker[data-v-5f12943e] {
+	border-radius: 5px;
+	background-color: #fff;
+	padding: 16px 4px;
+}
+.month td[data-v-86c0215e],
+.month th[data-v-86c0215e] {
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	user-select: none;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	-webkit-touch-callout: none;
+	outline: none;
+	height: 37px;
+	min-width: 37px;
+	text-align: center;
+	font-size: 16px;
+}
+.custom-date-picker[data-v-1af036b1] {
+	position: relative;
+	padding-top: 4px;
+	overflow: hidden;
+	padding-right: 1px;
+}
+.legend[data-v-5f12943e] {
+	display: flex;
+	flex-wrap: wrap;
+	min-height: 30px;
+	margin-top: 25px;
+	margin-left: 8px;
+	font-family: "Museo Sans", sans-serif;
+	align-items: center;
+	color: #2b3a49;
+	font-style: normal;
+	font-weight: 300;
+	font-size: 12px;
+	line-height: 14px;
+}
+.months[data-v-1af036b1] {
+	display: flex;
+	justify-content: center;
+}
+@media (max-width: 768px) {
+	.months[data-v-1af036b1] {
+		flex-direction: column;
+	}
+}
+[data-v-5f12943e] .custom-date-picker .prev {
+	left: 8px;
+}
+[data-v-5f12943e] .custom-date-picker .prev,
+[data-v-5f12943e] .custom-date-picker .next {
+	cursor: pointer;
+	outline: none;
+	position: absolute;
+	background-color: #fff;
+	top: 0;
+	right: 8px;
+	width: 40px;
+	height: 40px;
+	line-height: 40px;
+	text-align: center;
+	border: 1px solid #d5d8db;
+	border-radius: 20px;
+	box-sizing: border-box;
+}
+.close {
+	left: 50%;
+	transform: translate(-50%);
+	top: 0;
+	cursor: pointer;
+	outline: 0;
+	position: absolute;
+	background-color: #fff;
+	border: 1px solid #d5d8db;
+	border-radius: 20px;
+	width: 40px;
+	height: 40px;
+	line-height: 40px;
+	text-align: center;
+	box-sizing: border-box;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+@media (max-width: 768px) {
+	.close {
+		left: 0;
+		transform: translate(0);
+	}
+}
+.close .icon {
+	margin: auto;
+	width: 15px;
+	height: 15px;
+}
+.close svg {
+	fill: var(--brand-color);
+}
+.next[data-v-1af036b1] {
+	right: 0;
+	transform: scaleX(-1);
+}
+.legend .legend-item[data-v-5f12943e] {
+	position: relative;
+	margin-right: 40px;
+	white-space: nowrap;
+	line-height: 19px;
+}
+[data-v-5f12943e] .calendar-month {
+	width: 100%;
+}
+.calendar-month[data-v-86c0215e] {
+	--day-breakpoint-color: #a3efcb;
+	--day-interval-color: #e8fbf2;
+	font-family: "Museo Sans", sans-serif;
+}
+[data-v-5f12943e] .months > :not(:first-child) {
+	margin-left: 2px;
+}
+.legend .legend-item.busy[data-v-5f12943e]:before {
+	background-color: #efefef;
+}
+.legend .legend-item[data-v-5f12943e]:before {
+	content: "";
+	display: inline-block;
+	width: 24px;
+	height: 16px;
+	margin-right: 10px;
+	vertical-align: middle;
+}
+.legend .legend-item.available[data-v-5f12943e]:before {
+	background-color: #00be8b;
+}
+.prev .icon[data-v-1af036b1],
+.next .icon[data-v-1af036b1] {
+	margin: auto;
+	fill: #a7a7a7;
+	width: 15px;
+	height: 15px;
+	transform: rotate(180deg);
+}
+.icon[data-v-3f2998e8] {
+	display: inline-flex;
+}
+[data-v-5f12943e] .custom-date-picker .prev svg,
+[data-v-5f12943e] .custom-date-picker .next svg {
+	fill: var(--brand-color);
+	width: 15px;
+	height: 15px;
+}
+[data-v-5f12943e] .calendar-month .title {
+	font-style: normal;
+	font-weight: 600;
+	font-size: 16px;
+	line-height: 19px;
+	text-align: center;
+	color: #495662;
+	margin-top: 8px;
+}
+[data-v-5f12943e] .calendar-month .month {
+	border-collapse: separate;
+	margin-top: 10px;
+	width: 100%;
+	border-spacing: 2px 2px;
+}
+[data-v-5f12943e] .calendar-month .month th {
+	font-weight: 300;
+	font-size: 14px;
+	line-height: 17px;
+	color: #bbbcbf;
+}
+[data-v-5f12943e] .calendar-month .month td,
+[data-v-5f12943e] .calendar-month .month th {
+	position: relative;
+	font-size: 14px;
+	min-width: 32px;
+	height: 42px;
+	box-sizing: border-box;
+	font-family: "Museo Sans", sans-serif;
+	font-style: normal;
+	font-weight: 600;
+	line-height: 19px;
+}
+[data-v-5f12943e] .calendar-month .month th::first-letter {
+	text-transform: uppercase;
+}
+.month th[data-v-86c0215e] {
+	color: #ccc;
+	font-weight: normal;
+	background-color: #fff;
+}
+.title[data-v-86c0215e] {
+	font-size: 22px;
+	font-weight: bold;
+	padding-bottom: 12px;
+	text-align: center;
+}
+[data-v-5f12943e] .calendar-month .month td.disabled,
+[data-v-5f12943e] .calendar-month .month th.disabled {
+	font-weight: 300;
+	color: #bbbcbf;
+	background-color: #efefef;
+}
+.price[data-v-5f12943e] {
+	font-weight: 500;
+	font-size: 9px;
+	line-height: 12px;
+}
+[data-v-5f12943e] .calendar-month .month td.busy,
+[data-v-5f12943e] .calendar-month .month th.busy {
+	background-color: #efefef;
+}
+[data-v-5f12943e] .calendar-month .month td.available,
+[data-v-5f12943e] .calendar-month .month th.available {
+	cursor: pointer;
+	background-color: #00be8b;
+	color: #fff;
+}

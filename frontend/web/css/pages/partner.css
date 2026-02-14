@@ -1,0 +1,315 @@
+.footer {
+    background: #1b4f6d !important;
+}
+@media (min-width: 1201px) and (max-width: 1440px) {
+    .partner-page .partner-promo__image-block {
+        margin-left: 60px;
+    }
+}
+.modal-partner-register,
+.modal-partner-register-success {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.75);
+    z-index: 555555;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+.modal-partner-register .modal-partner-register--content,
+.modal-partner-register-success .modal-partner-register--content {
+    position: relative;
+    z-index: 1;
+    background: #FFFFFF;
+    border-radius: 14px;
+}
+
+.modal-partner-register .modal-partner-register--content {
+    height: 632px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+.modal-partner-register-success .modal-partner-register--content {
+    height: 638px;
+    width: 800px;
+    border-radius: 18px;
+    overflow: hidden;
+}
+.modal-partner-register-success .partner-register-text {
+    padding: 45px 50px 25px 46px;
+}
+.modal-partner-register .modal-partner-register--content > div:first-child {
+    width: 380px;
+    padding: 45px 50px 25px 46px;
+}
+.modal-partner-register .modal-partner-register--content > div:last-child {
+    width: 420px
+}
+.modal-partner-register input,
+.modal-partner-register textarea {
+    box-sizing: border-box;
+    border: 1px solid #D9D9D9;
+    border-radius: 5px;
+    padding: 4px;
+    font-size: 10px;
+}
+
+.modal-partner-register .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+.modal-partner-register .partner-register-bg {
+    background: url("/img/pages/partners/pexels-tirachard-kumtanom-desc.png");
+}
+
+.modal-partner-register-success .partner-register-success-bg {
+    background: url("/img/pages/partners/pexels-tirachard-kumtanom-success-pc.png");
+}
+
+.modal-partner-register .field-signupform-name,
+.modal-partner-register .field-signupform-lastname,
+.modal-partner-register .field-signupform-post_code,
+.modal-partner-register .field-signupform-phone {
+    width: 135px;
+}
+.modal-partner-register .field-signupform-name.has-error .help-block,
+.modal-partner-register .field-signupform-lastname.has-error .help-block,
+.modal-partner-register .field-signupform-post_code.has-error .help-block,
+.modal-partner-register .field-signupform-phone.has-error .help-block,
+.modal-partner-register .field-signupform-email.has-error .help-block,
+.modal-partner-register .field-signupform-address.has-error .help-block,
+.modal-partner-register .field-signupform-company_name.has-error .help-block,
+.modal-partner-register .field-signupform-site.has-error .help-block,
+.modal-partner-register .field-signupform-desc.has-error .help-block {
+    margin-top: -20px;
+    text-align: right;
+    padding-right: 5px;
+}
+.modal-partner-register input,
+.modal-partner-register input {
+    height: 31px;
+}
+.modal-partner-register .field-signupform-name label::before,
+.modal-partner-register .field-signupform-lastname label::before,
+.modal-partner-register .field-signupform-post_code label::before,
+.modal-partner-register .field-signupform-phone label::before,
+.modal-partner-register .field-signupform-email label::before,
+.modal-partner-register .field-signupform-address label::before,
+.modal-partner-register .field-signupform-company_name label::before,
+.modal-partner-register .field-signupform-site label::before,
+.modal-partner-register .field-signupform-desc label::before {
+    margin-right: 5px;
+    position: relative;
+    top: 2px;
+}
+
+.modal-partner-register .field-signupform-name label::before,
+.modal-partner-register .field-signupform-lastname label::before {
+    content: url('/img/pages/partners/person.png');
+}
+
+.modal-partner-register .field-signupform-post_code label::before {
+    content: url('/img/pages/partners/mark_as_unread.png');
+}
+
+.modal-partner-register .field-signupform-email label::before {
+    content: url('/img/pages/partners/alternate_email.png');
+}
+
+.modal-partner-register .field-signupform-phone label::before {
+    content: url('/img/pages/partners/phone_iphone.png');
+}
+
+.modal-partner-register .field-signupform-address label::before {
+    content: url('/img/pages/partners/corporate_fare.png');
+}
+
+.modal-partner-register .field-signupform-company_name label::before {
+    content: url('/img/pages/partners/business_center.png');
+}
+
+.modal-partner-register .field-signupform-site label::before {
+    content: url('/img/pages/partners/add_link.png');
+}
+
+.modal-partner-register .field-signupform-desc label::before {
+    content: url('/img/pages/partners/description.png');
+}
+.modal-partner-register label {
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 15px;
+    color: #545454;
+    padding-bottom: 4px;
+}
+.modal-partner-register label span {
+    color: #A50000;
+}
+.modal-partner-register .btn-partner-register {
+    background-color: #1B4F6D;
+}
+.modal-partner-register .btn-partner-register:hover {
+    background-color: #174662;
+}
+.modal-partner-register .partner-register-text {
+    padding: 50px 40px;
+}
+.modal-partner-register .partner-register-text h3 {
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 44px;
+    color: #FFFFFF;
+    padding-top: 0px;
+    margin: 0;
+    padding-bottom: 10px;
+}
+.modal-partner-register-success .partner-register-text h3 {
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 38px;
+    color: #FFFFFF;
+    padding-top: 50px;
+}
+.modal-partner-register .partner-register-text p {
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 23px;
+    color: #FFFFFF;
+    padding-bottom: 30px;
+}
+.modal-partner-register-success .partner-register-text p {
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 23px;
+    color: #FFFFFF;
+    padding-bottom: 30px;
+}
+.modal-partner-register .partner-register-text .close,
+.modal-partner-register-success .close {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 50px;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    font-size: 11px;
+    align-items: center;
+}
+
+.modal-partner-register .modal-partner-register-mob-header {
+    width: 421px;
+    height: 223px;
+    background-image: url('/img/pages/partners/pexels-tirachard-kumtanom-header-mob.png');
+    display: none;
+    padding-left: 40px;
+    padding-top: 51px;
+}
+
+.modal-partner-register-mob-header h3 {
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 38px;
+    margin-bottom: 11px;
+    margin-top: 11px;
+    color: #FFFFFF;
+}
+
+.modal-partner-register-mob-header p {
+    font-family: 'Noto Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 23px;
+    color: #FFFFFF;
+}
+
+@media (max-width: 780px) {
+    .modal-partner-register .modal-partner-register-mob-header {
+        display: block;
+    }
+    .modal-partner-register .modal-partner-register--content > div:last-child {
+        display: none;
+    }
+    .modal-partner-register .modal-partner-register--content > div:first-child {
+        padding-top: 0;
+        padding-left: 0;
+        padding-right: 0;
+        width: 100%;
+    }
+
+    .modal-partner-register form {
+        padding-left: 18px;
+        padding-right: 18px;
+        padding-top: 32px;
+        overflow: hidden;
+    }
+
+    .modal-partner-register .modal-partner-register--content {
+        height: auto;
+        overflow: auto;
+    }
+
+    .modal-partner-register .modal-partner-register--content {
+        margin-top: 150px;
+    }
+
+    .modal-partner-register .form-group {
+        width: 100% !important;
+    }
+    .modal-partner-register, .modal-partner-register-success {
+        padding-top: 260px;
+    }
+
+    .modal-partner-register-success .partner-register-success-bg {
+        background-image: url('/img/pages/partners/pexels-tirachard-kumtanom-success-mob.png');
+        width: 100%;
+        max-width: 433px;
+        max-height: 850px;
+        height: auto;
+    }
+
+    .modal-partner-register-success .modal-partner-register--content h3 {
+        font-family: 'Noto Sans';
+        font-style: normal;
+        font-weight: 500;
+        font-size: 28px;
+        line-height: 38px;
+        color: #FFFFFF;
+    }
+    .modal-partner-register-success .modal-partner-register--content p {
+        font-family: 'Noto Sans';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 23px;
+        color: #FFFFFF;
+    }
+
+    .modal-partner-register-success .modal-partner-register--content {
+        width: 100%;
+        max-width: 433px;
+        height: 850px;
+    }
+}
+
+.help-block {
+    font-size: 9px;
+}

@@ -1,0 +1,1065 @@
+.widget-container-wrapper--5ef9b197c865f .new-search__item {
+    display: none;
+}
+
+@media screen and (min-width: 1024.9px) {
+    .widget-container-wrapper--5ef9b197c865f .old__design-card {
+        display: none;
+    }
+    .widget-container-wrapper--5ef9b197c865f .btn-order {
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 25px;
+        color: #FFFFFF;
+        background: #d53b48;
+        border-radius: 9px;
+        padding: 8px 12px;
+        cursor: pointer;
+        transition: 0.7s;
+        min-width: 200px;
+        text-align: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .btn-order:hover {
+        background: #d53b48;
+        opacity: 0.9;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__setting .btn-order {
+        margin-top: 15px;
+        font-size: 16px;
+        display: block;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item {
+        position: relative;
+        background: #FFFFFF;
+        border-radius: 7px;
+        min-height: auto;
+        margin-bottom: 30px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box {
+        display: flex;
+        height: 100%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__setting {
+        display: flex;
+        flex-direction: column;
+        padding: 0 30px;
+        min-height: auto;
+        border-right: 1px solid #F0F1F5;
+        min-width: auto;
+        background: #fff;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__discaunt {
+        font-weight: 500;
+        font-size: 11px;
+        line-height: 20px;
+        color: #FFFFFF;
+        width: 175px;
+        height: 22px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #EF4050;
+        top: 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__setting .search__price {
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 20px;
+        color: #000000;
+        display: block;
+        text-align: center;
+        margin-bottom: 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__setting .search__price-origin {
+        text-decoration: line-through;
+        color: #ef4050;
+        font-size: 19px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__setting .search__price-sale {
+        margin-top: 10px;
+        white-space: nowrap;
+        position: relative;
+        font-size: 27px;
+        height: 24px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__setting .search__support {
+        justify-content: center;
+        align-items: center;
+        font-weight: 500;
+        font-size: 11px;
+        line-height: 20px;
+        color: #000000;
+        text-align: center;
+        border: 1px solid #D9D9D9;
+        border-radius: 7px;
+        padding: 5px 10px;
+        padding-left: 16px;
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__setting .search__info {
+        text-align: center;
+        font-weight: 500;
+        font-size: 11px;
+        line-height: 20px;
+        color: #616161;
+        margin-top: 12px;
+        margin-bottom: 12px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .block-plains {
+        position: relative;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: flex-start;
+        -ms-flex-pack: flex-start;
+        justify-content: flex-start;
+        -webkit-box-align: flex-start;
+        -ms-flex-align: flex-start;
+        margin: 0;
+        background: #2575BF;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .departure-arrival {
+        width: 100%;
+        padding: 0.75rem 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .departure-arrival__body {
+        display: -ms-grid;
+        display: grid;
+        grid-template-columns: initial;
+        -webkit-column-gap: 3.75rem;
+        -moz-column-gap: 3.75rem;
+        column-gap: 3.75rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane {
+        color: #fff;
+        font-size: 0.9375rem;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        position: relative;
+        justify-content: center;
+        gap: 0.875rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane__wrapper {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-column-gap: 0.875rem;
+        -moz-column-gap: 0.875rem;
+        column-gap: 0.875rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane__info {
+        line-height: 1.3;
+        text-align: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane__time {
+        color: #fff;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane__city {
+        width: 70px;
+        word-break: break-word;
+        margin-bottom: 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane__info-center {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search_tour_item_img {
+        flex: 0 0 1.5rem;
+        width: 2.5rem;
+        height: auto;
+        object-fit: contain;
+        border-radius: 5px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane__icon {
+        -webkit-box-flex: 0;
+        -ms-flex: 0 0 2.5rem;
+        flex: 0 0 2.5rem;
+        width: 2.5rem;
+        height: 2.5rem;
+        position: relative;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane__icon img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        -o-object-fit: cover;
+        object-fit: cover;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information {
+        position: relative;
+        width: 100%;
+        order: 1;
+        background: #fff;
+        border-radius: 7px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item_box {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item {
+        position: relative;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item .search__description {
+        font-style: normal;
+        color: #000000;
+        margin-top: 5px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item .search__title {
+        color: #000000;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item .search__description {
+        font-style: normal;
+        color: #000000;
+        margin-top: 5px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item .search__description {
+        font-style: normal;
+        margin-top: 5px;
+        white-space: nowrap;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item span {
+        font-weight: 400;
+        line-height: 20px;
+        display: flex;
+        align-items: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item {
+        position: relative;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item .search__description {
+        font-style: normal;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 20px;
+        color: #000000;
+        margin-top: 5px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item span {
+        font-weight: 400;
+        line-height: 20px;
+        display: flex;
+        align-items: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item span svg {
+        margin-right: 3px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item span {
+        line-height: 20px;
+        display: flex;
+        align-items: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels {
+        position: relative;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding-bottom: 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button {
+        display: flex;
+        align-items: center;
+        border-radius: 7px;
+        width: 272px;
+        height: 59px;
+        transition: 0.5s;
+        cursor: pointer;
+        text-decoration: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button:hover {
+        background-color: #f7f7f7;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__ico {
+        background: #FFFFFF;
+        box-shadow: 0px 1px 10px -4px rgba(0, 0, 0, 0.18);
+        width: 44px;
+        height: 44px;
+        margin-right: 8px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__ico img {
+        width: 34px;
+        height: 34px;
+        -o-object-fit: cover;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__box {
+        display: flex;
+        flex-direction: column;
+        width: 75%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__box .hotels__title {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 20px;
+        color: #000000;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__box .hotels__description {
+        font-size: 11px;
+        line-height: 13px;
+        margin-top: 0;
+        font-weight: 300;
+        color: #B1B1B1;
+        height: 28px;
+        overflow-y: scroll;
+    }
+
+    a,
+    a:visited {
+        text-decoration: none;
+        color: #3c3c3c;
+    }
+
+    a:hover {
+        text-decoration: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item .search__title::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+        height: 0px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item .search__title::-webkit-scrollbar-thumb {
+        background-color: #EEEFF5;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__box .hotels__title::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+        height: 0px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__box .hotels__title::-webkit-scrollbar-thumb {
+        background-color: #EEEFF5;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__box .hotels__description::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+        height: 0px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__box .hotels__description::-webkit-scrollbar-thumb {
+        background-color: #EEEFF5;
+    }
+
+
+
+
+
+
+    .widget-container-wrapper--5ef9b197c865f .block__filter-container {
+        max-width: 92vw;
+        width: 92vw;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union {
+        flex-direction: column;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox #sidebar-tour {
+        width: 100%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__block {
+        width: 100%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar {
+        margin-bottom: 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block:last-child .block__filter-body {
+        display: flex;
+        justify-content: stretch;
+        background: #FFFFFF;
+        border-radius: 7px;
+        position: relative;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block:last-child {
+        background: transparent;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block:last-child {
+        position: fixed;
+        bottom: -300px;
+        z-index: 100;
+        width: 100%;
+        opacity: 0;
+        transition: 1s all;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block:last-child.visible {
+        bottom: 100px;
+        opacity: 1;
+        transition: 1s all;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block .filter {
+        width: 100%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .sitebar__block-filter {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        border-radius: 10px;
+        height: 85px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .sitebar__block-filter-title {
+        color: #000;
+        font-size: 1.6rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .sitebar__block-filter-btn {
+        background-color: #d53b48;
+        -webkit-transition: background-color 0.3s ease 0s;
+        transition: background-color 0.3s ease 0s;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        gap: 0.40625rem;
+        font-size: 1.1rem;
+        color: white;
+        padding: 1rem 3rem;
+        height: 3.5625rem;
+        font-weight: 400;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .sitebar__block-filter-btn:hover {
+        background-color: #d53b48;
+        opacity: 0.9;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .sitebar__block-filter-btn:visited {
+        color: #fff;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .block-plains-box {
+        order: 2;
+        height: auto;
+        margin-top: auto;
+        border-bottom-left-radius: 7px;
+        border-bottom-right-radius: 7px;
+        margin: 0;
+        position: relative;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__setting {
+        order: 3;
+        margin: 0;
+        border-radius: 0;
+        border-bottom-right-radius: 7px;
+        border-top-right-radius: 7px;
+        position: relative;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__discaunt {
+        position: absolute !important;
+        left: inherit !important;
+        right: 0;
+        border-radius: 0 0 0 5px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__setting .search__price {
+        margin-top: 35px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__block-information-main {
+        display: flex;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__block-information-main .search__block-image {
+        display: inline-block;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__block-information-main .search__block-image img {
+        width: 167px;
+        height: 187px!important;
+        object-fit: cover;
+        padding: 0;
+        border: 0px solid #D9D9D9;
+        border-radius: 6px;
+        border-bottom-left-radius: 6px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane__icon {
+        flex: 0 0 2rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant {
+        width: 100%;
+        margin-left: 21px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__contant-row {
+        width: 100%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item.search__block_item-tour-options {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item.search__block_item-tour-options .search__option-item {
+        display: flex;
+        padding: 4px 9px;
+        background: #EBEBEB;
+        border-radius: 20px;
+        gap: 2px;
+        align-items: center;
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 400;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item span svg {
+        width: 15px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-info .search__title {
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-info .search__title a {
+        color: #000;
+        text-decoration: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-info .search__title a:visited {
+        color: #000;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-info .search__description {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item .current__date-tour {
+        background: transparent;
+        color: #000;
+        font-weight: 400;
+        border: 1px solid #2575BF;
+        padding: 3px 7px;
+        border-radius: 20px;
+        display: flex;
+        height: fit-content;
+        margin-left: 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-weather .search__description {
+        display: flex;
+        padding: 3px 7px;
+        background: #EBEBEB;
+        border-radius: 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-weather .search__description-weather:nth-child(2) {
+        color: #2575BF;
+        font-weight: 700;
+        border-right: 2px solid #9D9D9D;
+        padding-right: 10px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-weather .search__description-weather:last-child {
+        color: #2575BF;
+        font-weight: 700;
+        padding-left: 10px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item span {
+        gap: 5px;
+        color: #101010;
+        font-size: 14px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__information.currentDateTour {
+        border-top: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item {
+        background: #fff;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels {
+        border-top: none;
+        padding-top: 0;
+        margin-top: 0;
+    }
+
+    /*.functionBox .search .search__union .search__block .search__items .search__item .search__box .search__information .search__contant .search__hotels .hotels {*/
+    /*    gap: 10px;*/
+    /*}*/
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels-placement {
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button {
+        border: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .vertical-line{
+        margin-left: 5px;
+        margin-right: 5px;
+        width: 1px;
+        background-color: #00000036;
+        height: 55px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button {
+        margin-bottom: 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__box .hotels__description {
+        display: flex;
+        align-items: center;
+        width: 130px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button .hotels__box .hotels__title {
+        width: 130px;
+        overflow-y: inherit;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .viewMoreInformation {
+        position: relative;
+        width: 31px;
+        height: 31px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid #D6D6D6;
+        border-radius: 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .moreInformation {
+        position: absolute;
+        left: -1px;
+        top: -37px;
+        background: #FFFFFF;
+        box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.12);
+        border-radius: 7px;
+        width: 180px;
+        min-height: 30px;
+        border-radius: 10px;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 20px;
+        color: #000000;
+        text-align: center;
+        padding: 4px 18px;
+        z-index: 10;
+        justify-content: center;
+        align-items: center;
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .viewMoreInformation svg {
+        width: 13px;
+        height: 13px;
+    }
+
+
+    .widget-container-wrapper--5ef9b197c865f .moreInformation span::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+        height: 0px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .moreInformation span::-webkit-scrollbar-thumb {
+        background-color: #EEEFF5;
+    }
+
+
+    .widget-container-wrapper--5ef9b197c865f .moreInformation::after {
+        position: absolute;
+        content: "";
+        left: 5px;
+        top: 24px;
+        width: 23px;
+        height: 5px;
+        transform: rotate(4deg);
+        border: 14px solid transparent;
+        border-top: 14px solid white;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .viewMoreInformation:hover .moreInformation {
+        display: flex;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-more-options {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-more-options .search__more-options {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-left: auto;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item .moreInformation span {
+        width: 150px;
+        overflow-y: scroll;
+        white-space: nowrap;
+        font-size: 12px;
+        font-weight: 400;
+        justify-content: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item:not(.search__item-more-tours-button):not(.new-search__item) {
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item {
+        display: block;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .search__block-image .search__block_item.search__block_item-main-logo {
+        height: 100%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .search__block-image .search__block_item.search__block_item-main-logo img {
+        height: 100% !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .block-plains-box .departure-arrival__body .all-plains__btn {
+        width: max-content;
+        margin: 0 auto;
+        cursor: pointer;
+        position: relative;
+        z-index: 2;
+        font-size: 13px;
+        font-weight: 400;
+        color: #fff;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .block-plains-box .departure-arrival__body .all-plains__btn:hover {
+        text-decoration: underline;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .block-plains {
+        height: 100% !important;
+        align-items: center;
+        padding: 0 30px 0 30px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .all__plains {
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: 2;
+        background: #2575bf;
+        border-radius: 10px;
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .all__plains-block-hide {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 65px;
+        border-top: 1px solid #629CD1;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .all__plains-block-hide a {
+        font-size: 13px;
+        font-weight: 400;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .all__plains-block-hide a:hover {
+        text-decoration: underline;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .all__plains .departure-arrival {
+        padding: 35px 20px 35px 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .departure-arrival .departure-arrival__body {
+        row-gap: 0.75rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .all__plains .departure-arrival .departure-arrival__body {
+        display: flex;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .all__plains .departure-arrival .departure-arrival__body .plane__vertical-line:last-of-type {
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block-slide.fixed {
+        position: fixed;
+        top: -70px;
+        z-index: 1;
+        width: 100%;
+        opacity: 0;
+        transition: 1s all;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .sitebar__block-close {
+        position: absolute;
+        top: 5px;
+        right: 5px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .sitebar__block-close .sitebar__block-close-btn {
+        width: 31px;
+        height: 31px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #E5E5E5;
+        border-radius: 5px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .moreInformation {
+        left: -3px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-info {
+        display: flex;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button {
+        width: max-content;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item_box {
+        flex-wrap: wrap;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block:first-child {
+        display: block;
+        background: #F8F8F8;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block-slide {
+        background: #F8F8F8;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block-slide.show {
+        opacity: 1;
+        top: 70px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__block.items-opacity {
+        opacity: 0.4;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block-slide .sitebar__block-filter {
+        height: 60px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block-slide .sitebar__block-filter .sitebar__block-filter-title {
+        font-size: 1.4rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block-slide .sitebar__block-filter .sitebar__block-filter-btn {
+        padding: 1rem 2rem;
+        height: 3rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar .sitebar__block:last-child .sitebar__block-close {
+        display: block;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane__time {
+        font-size: 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .item-plane {
+        font-size: 12px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .functionBox .search .search__union .search__sitebar.fixed .sitebar__block:first-child {
+        margin-bottom: 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .plane__vertical-line {
+        margin-left: 5px;
+        margin-right: 5px;
+        width: 1px;
+        background-color: #629CD1;
+        height: auto;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .all__plains .departure-arrival .departure-arrival__body .item-plane:first-child {
+        margin-bottom: 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-more-options .hotels__box span svg {
+        margin-right: 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__hotels-text-body {
+        padding: 8px 12px;
+        background: #EBEBEB;
+        border-radius: 8px;
+        width: 65%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__hotels-text-body .search__hotels-text {
+        font-size: 12px;
+        line-height: 15px;
+        margin-top: 0;
+        font-weight: 400;
+        color: #6A6A6A;
+        width: auto;
+        height: 45px;
+        overflow-y: scroll;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__hotels-text-body .search__hotels-text::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+        height: 0px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__hotels-text-body .search__hotels-text::-webkit-scrollbar-thumb {
+        background-color: #EEEFF5;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item {
+        margin: 0 5px 0 0;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information {
+        padding-bottom: 0;
+        padding: 20px 5px 20px 15px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-more-options.true__btns {
+        margin-top: 10px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__block_item-tour-more-options.true__desc {
+        margin-top: 20px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .search__box .search__information .search__contant .search__hotels .hotels .hotels__button {
+        padding: 12px 10px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .search__box .search__information .search__contant .search__hotels .hotels {
+        gap: 5px;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item-more-tours-button .btn {
+        width: 200px;
+        margin: 0 auto;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search__item .search__box .search__information .search__contant .search__contant-row:first-child .search__block_item_box {
+        margin-bottom: 18px;
+    }
+
+
+}
+
+@media screen and (min-width: 1440px) {
+    .widget-container-wrapper--5ef9b197c865f .container {
+        max-width: 1420px !important;
+        width: 1420px !important;
+    }
+}
+
+@media screen and (min-width: 1490px) {
+    .widget-container-wrapper--5ef9b197c865f .new-search__item .search__block-image .search__block_item.search__block_item-main-logo img {
+        height: 187px!important;
+    }
+}

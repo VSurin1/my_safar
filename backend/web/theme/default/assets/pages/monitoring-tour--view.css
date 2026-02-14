@@ -1,0 +1,131 @@
+.monitoring-tour-view_dashboard {
+    /* вложенные селекторы делаем через пробел */
+}
+
+.monitoring-tour-view_dashboard .grid-margin {
+    margin-bottom: 1.5rem;
+}
+
+.monitoring-tour-view_dashboard .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 1px solid rgba(0, 0, 0, 0.125);
+    border-radius: 0.25rem;
+    box-shadow: none;
+}
+
+.monitoring-tour-view_dashboard .card .card-body {
+    padding: 2rem 3rem;
+    flex: 1 1 auto;
+    min-height: 1px;
+}
+
+.monitoring-tour-view_dashboard .align-self-start {
+    align-self: flex-start !important;
+}
+
+.monitoring-tour-view_dashboard .card .text-zeero,
+.monitoring-tour-view_dashboard .card .text-muted {
+    color: #000 !important;
+}
+
+.monitoring-tour-view_dashboard .font-weight-medium {
+    font-weight: 500;
+}
+
+.monitoring-tour-view_dashboard .icon-lg {
+    font-size: 3.75rem;
+}
+
+.monitoring-tour-view_dashboard .col-9 {
+    flex: 0 0 75%;
+    max-width: 75%;
+}
+
+.monitoring-tour-view_dashboard .col-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+}
+
+.monitoring-tour-view_dashboard .d-flex,
+.monitoring-tour-view_dashboard .page-header,
+.monitoring-tour-view_dashboard .loader-demo-box,
+.monitoring-tour-view_dashboard .list-wrapper ul li,
+.monitoring-tour-view_dashboard .lightGallery .image-tile .demo-gallery-poster,
+.monitoring-tour-view_dashboard .swal2-modal,
+.monitoring-tour-view_dashboard .navbar .navbar-menu-wrapper .navbar-nav .nav-item.dropdown .dropdown-menu.navbar-dropdown .dropdown-item,
+.monitoring-tour-view_dashboard .navbar .navbar-menu-wrapper .navbar-nav .nav-item.nav-profile .nav-link {
+    display: flex !important;
+}
+
+.monitoring-tour-view_dashboard .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -0.75rem;
+    margin-left: -0.75rem;
+}
+
+.monitoring-tour-view_dashboard h3,
+.monitoring-tour-view_dashboard .h3 {
+    font-size: 1.5rem;
+}
+
+.monitoring-tour-view_dashboard h1,
+.monitoring-tour-view_dashboard h2,
+.monitoring-tour-view_dashboard h3,
+.monitoring-tour-view_dashboard h4,
+.monitoring-tour-view_dashboard h5,
+.monitoring-tour-view_dashboard h6,
+.monitoring-tour-view_dashboard .h1,
+.monitoring-tour-view_dashboard .h2,
+.monitoring-tour-view_dashboard .h3,
+.monitoring-tour-view_dashboard .h4,
+.monitoring-tour-view_dashboard .h5,
+.monitoring-tour-view_dashboard .h6 {
+    font-weight: 500;
+}
+
+.monitoring-tour-view_dashboard .align-items-center,
+.monitoring-tour-view_dashboard .page-header,
+.monitoring-tour-view_dashboard .loader-demo-box,
+.monitoring-tour-view_dashboard .list-wrapper ul li,
+.monitoring-tour-view_dashboard .navbar .navbar-menu-wrapper .navbar-nav .nav-item.dropdown .dropdown-menu.navbar-dropdown .dropdown-item {
+    align-items: center !important;
+}
+
+.monitoring-tour-view_dashboard .font-weight-medium {
+    font-weight: 500;
+}
+
+.monitoring-tour-view_dashboard .mb-0,
+.monitoring-tour-view_dashboard .my-0 {
+    font-size: 30px;
+    margin: 0 !important;
+    font-weight: bold;
+}
+
+.monitoring-tour-view_dashboard p {
+    font-size: 0.875rem;
+}
+
+.monitoring-tour-view_dashboard .card .text-muted {
+    color: #000 !important;
+    font-size: 16px;
+}
+
+.monitoring-tour-view_dashboard .ml-2 {
+    margin-left: 0.5rem !important;
+}
+
+.monitoring-tour-view_dashboard .icon.icon-box-zeero {
+    width: 40px;
+    height: 37px;
+    background: rgba(255, 255, 255, 0.11);
+    border-radius: 7px;
+    color: #fff;
+}

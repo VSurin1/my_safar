@@ -1,0 +1,125 @@
+.lider-wrapper {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.80);
+    z-index: 555555;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+.lider-wrapper.active{
+    display: flex;
+}
+.lider {
+    position: absolute;
+    left: 50%;
+    top: 47%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 700px;
+    height: 365px;
+    margin: 0 auto;
+    box-shadow: 0 0 10px rgb(0 0 0 / 50%);
+}
+
+.lider__box {
+    width: 400px;
+    padding: 30px;
+    height: 270px;
+    overflow-x: scroll;
+    padding-top: 18px;
+    box-sizing: initial;
+}
+
+.lider__box::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+    height: 0px;
+    background-color: #EEEFF5;
+}
+
+.lider__box::-webkit-scrollbar-thumb {
+    background-color: #817f7f;
+}
+
+.lider__name {
+    font-size: 25px;
+    width: 300px;
+    margin-bottom: 14px;
+    margin-top: 5px;
+}
+
+.lider__message {
+    line-height: 22px;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+
+.lider__img {
+    width: 300px;
+    height: 100%;
+}
+
+.lider__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.lider__close {
+    position: absolute;
+    right: 10px;
+    top: -35px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.lider__close:hover svg path {
+    fill: #ff0000;
+}
+
+.lider__box > div.lider__close > svg > path {
+    fill: #fff;
+}
+
+@media (max-width: 780px) {
+    .lider {
+        flex-direction: column;
+        height: auto;
+        width: 83%;
+        padding: 20px;
+        padding-top: 10px;
+    }
+
+    .lider__name {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .lider__box {
+        width: 100%;
+        height: 290px;
+        display: block;
+        padding: 0;
+        overflow-x: scroll;
+        margin-bottom: 12px;
+    }
+
+    .lider__img {
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .lider__img img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+}

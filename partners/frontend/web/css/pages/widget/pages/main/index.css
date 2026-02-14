@@ -1,0 +1,3381 @@
+@charset "UTF-8";
+@import url(https://fonts.googleapis.com/css?family=Roboto:regular,500&display=swap);
+
+.body-no-scroll {
+    overflow: hidden;
+}
+.widget-container-wrapper--5ef9b197c865f .main-calendar {
+    position: absolute;
+    top: 105px;
+    left: 0;
+    width: 718px;
+    -webkit-transform: translate(-43%);
+    -ms-transform: translate(-43%);
+    transform: translate(-43%);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 700;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__selected._active+.main-calendar {
+    opacity: 1;
+    visibility: visible;
+}
+
+.widget-container-wrapper--5ef9b197c865f .schedule-calendar[data-v-605ab672] {
+    padding: 16px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .schedule-calendar-datepicker[data-v-5f12943e] {
+    border-radius: 5px;
+    background-color: #fff;
+    padding: 16px 4px;
+    z-index: 700;
+    position: relative;
+}
+
+.widget-container-wrapper--5ef9b197c865f .month td[data-v-86c0215e],
+.widget-container-wrapper--5ef9b197c865f .month th[data-v-86c0215e] {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    -webkit-touch-callout: none;
+    outline: none;
+    height: 37px;
+    min-width: 37px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .custom-date-picker[data-v-1af036b1] {
+    position: relative;
+    padding-top: 4px;
+    overflow: hidden;
+    padding-right: 1px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .legend[data-v-5f12943e] {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    min-height: 30px;
+    margin-top: 25px;
+    margin-left: 8px;
+    font-family: "Museo Sans", sans-serif;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    color: #2b3a49;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 14px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .months[data-v-1af036b1] {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .custom-date-picker .prev {
+    left: 8px;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .custom-date-picker .prev,
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .custom-date-picker .next {
+    cursor: pointer;
+    outline: none;
+    position: absolute;
+    color: #104050;
+    top: 5px;
+    right: 110px;
+    width: 20px;
+    height: 20px;
+    line-height: 40px;
+    text-align: center;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .custom-date-picker .prev {
+    left: 95px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .close {
+    right: 20px;
+    top: 0;
+    cursor: pointer;
+    outline: 0;
+    position: absolute;
+    background-color: transparent;
+    width: 20px;
+    height: 20px;
+    line-height: 40px;
+    text-align: center;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.widget-container-wrapper--5ef9b197c865f .close .icon {
+    margin: auto;
+    width: 20px;
+    height: 20px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .close svg {
+    fill: var(--brand-color);
+}
+
+.widget-container-wrapper--5ef9b197c865f .next[data-v-1af036b1] {
+    right: 0;
+    -webkit-transform: scaleX(-1);
+    -ms-transform: scaleX(-1);
+    transform: scaleX(-1);
+}
+
+.widget-container-wrapper--5ef9b197c865f .legend .legend-item[data-v-5f12943e] {
+    position: relative;
+    margin-right: 40px;
+    white-space: nowrap;
+    line-height: 19px;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month {
+    width: 100%;
+}
+
+.widget-container-wrapper--5ef9b197c865f .calendar-month[data-v-86c0215e] {
+    --day-breakpoint-color: #a3efcb;
+    --day-interval-color: #e8fbf2;
+    font-family: "Museo Sans", sans-serif;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .months> :not(:first-child) {
+    margin-left: 2px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .legend .legend-item.busy[data-v-5f12943e]:before {
+    background-color: #bbbcbf;
+}
+
+.widget-container-wrapper--5ef9b197c865f .legend .legend-item[data-v-5f12943e]:before {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 16px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.widget-container-wrapper--5ef9b197c865f .legend .legend-item.available[data-v-5f12943e]:before {
+    background-color: #2575bf;
+}
+
+.widget-container-wrapper--5ef9b197c865f .prev .icon[data-v-1af036b1],
+.widget-container-wrapper--5ef9b197c865f .next .icon[data-v-1af036b1] {
+    margin: auto;
+    fill: #104050;
+    width: 20px;
+    height: 20px;
+    -webkit-transform: rotate(180deg);
+    -ms-transform: rotate(180deg);
+    transform: rotate(180deg);
+}
+
+.widget-container-wrapper--5ef9b197c865f .icon[data-v-3f2998e8] {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .custom-date-picker .prev svg,
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .custom-date-picker .next svg {
+    fill: var(--brand-color);
+    width: 20px;
+    height: 20px;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .title {
+    font-style: normal;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 19px;
+    text-align: center;
+    color: #495662;
+    margin-top: 8px;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month {
+    border-collapse: separate;
+    margin-top: 10px;
+    width: 100%;
+    border-spacing: 2px 2px;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month th {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 17px;
+    color: #bbbcbf;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month td,
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month th {
+    position: relative;
+    font-size: 14px;
+    min-width: 32px;
+    height: 42px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    font-family: "Museo Sans", sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 19px;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month th::first-letter {
+    text-transform: uppercase;
+}
+
+.widget-container-wrapper--5ef9b197c865f .month th[data-v-86c0215e] {
+    color: #ccc;
+    font-weight: normal;
+    background-color: #fff;
+}
+
+.widget-container-wrapper--5ef9b197c865f .title[data-v-86c0215e] {
+    font-size: 22px;
+    font-weight: bold;
+    padding-bottom: 12px;
+    text-align: center;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month td.disabled,
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month th.disabled {
+    font-weight: 300;
+    color: #bbbcbf;
+    background-color: #efefef;
+}
+
+.widget-container-wrapper--5ef9b197c865f .price[data-v-5f12943e] {
+    font-weight: 500;
+    font-size: 9px;
+    line-height: 12px;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month td.busy,
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month th.busy {
+    background-color: #efefef;
+    color: #bbbcbf;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month td.available,
+.widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .calendar-month .month th.available {
+    cursor: pointer;
+    background-color: #2575bf;
+    color: #fff;
+}
+
+
+@font-face {
+    font-family: icons;
+    font-display: swap;
+    src: url("../../../../../fonts/pages/widget/pages/main/icons.woff2") format("woff2"), url("../../../../../fonts/pages/widget/pages/main/icons.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+}
+
+.widget-container-wrapper--5ef9b197c865f [class*=_icon-]:before {
+    font-family: "icons";
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.widget-container-wrapper--5ef9b197c865f [class*=_icon-]:before {
+    display: block;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-airplane_ticket:before {
+    content: "\e911";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-apartment:before {
+    content: "\e912";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-checked-forms:before {
+    content: "\e920";
+    color: #fff;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-connecting:before {
+    content: "\e913";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-car:before {
+    content: "\e914";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-edit_calendar:before {
+    content: "\e915";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-emoji_transportation:before {
+    content: "\e916";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-event_upcoming:before {
+    content: "\e917";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-flight:before {
+    content: "\e918";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-hotel:before {
+    content: "\e919";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-location1:before {
+    content: "\e91a";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-month:before {
+    content: "\e91b";
+}
+
+
+.widget-container-wrapper--5ef9b197c865f ._icon-shuttle:before {
+    content: "\e91e";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-topic:before {
+    content: "\e91f";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-location:before {
+    content: "\e910";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-edit-calendar:before {
+    content: "\e90e";
+}
+
+.widget-container-wrapper--5ef9b197c865f ._icon-person:before {
+    content: "\e90f";
+}
+
+
+.widget-container-wrapper--5ef9b197c865f ._icon-search:before {
+    content: "\e90c";
+}
+
+.widget-container-wrapper--5ef9b197c865f * {
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+}
+
+.widget-container-wrapper--5ef9b197c865f *,
+.widget-container-wrapper--5ef9b197c865f *:before,
+.widget-container-wrapper--5ef9b197c865f *:after {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.widget-container-wrapper--5ef9b197c865f {
+    color: #fff;
+    line-height: 1;
+    font-family: "Roboto";
+    font-size: 1rem;
+    -ms-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.widget-container-wrapper--5ef9b197c865f input,
+.widget-container-wrapper--5ef9b197c865f button,
+.widget-container-wrapper--5ef9b197c865f textarea {
+    font-family: "Roboto";
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.widget-container-wrapper--5ef9b197c865f button {
+    cursor: pointer;
+    color: inherit;
+    background-color: transparent;
+}
+
+.widget-container-wrapper--5ef9b197c865f a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f ul li {
+    list-style: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f img {
+    vertical-align: top;
+}
+
+
+
+
+
+@supports (overflow: clip) {
+    .widget-container-wrapper--5ef9b197c865f .wrapper {
+        overflow: clip;
+    }
+}
+
+
+
+
+.widget-container-wrapper--5ef9b197c865f [class*=__container] {
+    max-width: 75.3125rem;
+    margin: 0 auto;
+    padding: 0 0.9375rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .button-completed {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    border-radius: 0.25rem;
+    background-color: #2575bf;
+    padding: 0.625rem 1.4375rem;
+    text-align: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    color: white;
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.1428571429;
+    -webkit-transition: background-color 0.3s ease 0s;
+    -o-transition: background-color 0.3s ease 0s;
+    transition: background-color 0.3s ease 0s;
+}
+
+.widget-container-wrapper--5ef9b197c865f .button-completed._fw {
+    width: 100%;
+}
+
+.widget-container-wrapper--5ef9b197c865f .quantity {
+    width: 100px;
+    height: 34px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    border-radius: 0.125rem;
+    border: 0.0625rem solid #949494;
+}
+
+.widget-container-wrapper--5ef9b197c865f .quantity__button {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 40px;
+    flex: 0 0 40px;
+    position: relative;
+    cursor: pointer;
+}
+
+.widget-container-wrapper--5ef9b197c865f .quantity__button::before,
+.widget-container-wrapper--5ef9b197c865f .quantity__button::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transition: all 0.3s ease 0s;
+    -o-transition: all 0.3s ease 0s;
+    transition: all 0.3s ease 0s;
+    margin: 0px 0px 0px -4.5px;
+    background-color: #216d86;
+    width: 9px;
+    height: 1px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .quantity__button_plus::before {
+    -webkit-transform: rotate(-90deg);
+    -ms-transform: rotate(-90deg);
+    transform: rotate(-90deg);
+}
+
+.widget-container-wrapper--5ef9b197c865f .quantity__input {
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+}
+
+.widget-container-wrapper--5ef9b197c865f .quantity__input input {
+    height: 100%;
+    color: black;
+    font-size: 0.875rem;
+    font-weight: 500;
+    width: 100%;
+    text-align: center;
+}
+
+.widget-container-wrapper--5ef9b197c865f [class*=-ibg] {
+    position: relative;
+}
+
+.widget-container-wrapper--5ef9b197c865f [class*=-ibg] img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.widget-container-wrapper--5ef9b197c865f [class*=-ibg_contain] img {
+    -o-object-fit: contain;
+    object-fit: contain;
+}
+
+.widget-container-wrapper--5ef9b197c865f .hidden-el {
+    display: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .inp-hidden {
+    position: absolute;
+    width: 0;
+    height: 0;
+    opacity: 0;
+    visibility: hidden;
+    display: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .checkbox {
+    display: inline-block;
+    width: 1.125rem;
+    height: 1.125rem;
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 1.125rem;
+    flex: 0 0 1.125rem;
+    border-radius: 0.25rem;
+    border: 0.0625rem solid #080408;
+    padding: 0 !important;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.widget-container-wrapper--5ef9b197c865f .checkbox::before {
+    position: relative;
+    top: 0.0625rem;
+    font-size: 0.6875rem;
+    color: #080408;
+    opacity: 0;
+    -webkit-transition: opacity 0.2s ease;
+    -o-transition: opacity 0.2s ease;
+    transition: opacity 0.2s ease;
+}
+
+.widget-container-wrapper--5ef9b197c865f input {
+    width: 100%;
+    outline: none;
+    cursor: pointer;
+}
+
+.widget-container-wrapper--5ef9b197c865f input[type=search]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-wrapper {
+    height: 100%;
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    color: #363636;
+    font-size: 0.8125rem;
+    -webkit-column-gap: 0.4375rem;
+    -moz-column-gap: 0.4375rem;
+    column-gap: 0.4375rem;
+    color: black !important;
+    outline: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-wrapper.secect-arrow::after {
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    color: #7d7d7d;
+    -webkit-transition: -webkit-transform 0.3s ease;
+    transition: -webkit-transform 0.3s ease;
+    -o-transition: transform 0.3s ease;
+    transition: transform 0.3s ease;
+    transition: transform 0.3s ease, -webkit-transform 0.3s ease;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: end;
+    -ms-flex-pack: end;
+    justify-content: end;
+    pointer-events: none;
+    font-family: "icons";
+    content: "\e901";
+    width: 20px;
+    height: 20px;
+    font-size: 0.5rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-search-input]:checked~[data-serch-line] .checkbox::before {
+    opacity: 1;
+}
+
+.widget-container-wrapper--5ef9b197c865f .search-params__content {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: reverse;
+    -ms-flex-direction: row-reverse;
+    flex-direction: row-reverse;
+    -webkit-column-gap: 0.625rem;
+    -moz-column-gap: 0.625rem;
+    column-gap: 0.625rem;
+    cursor: pointer;
+}
+
+.widget-container-wrapper--5ef9b197c865f .search-params__content .checkbox {
+    border-color: #fff;
+}
+
+.widget-container-wrapper--5ef9b197c865f .search-params__content .checkbox::before {
+    color: #fff;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item {
+    background-color: #fff;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-column-gap: 0.5rem;
+    -moz-column-gap: 0.5rem;
+    column-gap: 0.5rem;
+    height: 100%;
+    padding: 0.3125rem 1.0625rem !important;
+    position: relative;
+    width: 100%;
+    border-radius: 0.25rem;
+    -webkit-transition: opacity 0.2s ease;
+    -o-transition: opacity 0.2s ease;
+    transition: opacity 0.2s ease;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item::before {
+    color: #7d7d7d;
+    font-size: 1.0625rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown {
+    position: absolute;
+    top: calc(100% + 2px);
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 0 0 0.25rem 0.25rem;
+    opacity: 0;
+    -webkit-transition: opacity 0.2s ease 0s;
+    -o-transition: opacity 0.2s ease 0s;
+    transition: opacity 0.2s ease 0s;
+    visibility: hidden;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__label {
+    display: block;
+    line-height: 1.2;
+    position: relative;
+    -webkit-transition: background-color 0.2s ease;
+    -o-transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__label:hover {
+    background-color: #e5eff1;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__content {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: start;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 0.625rem 1.125rem;
+    cursor: pointer;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__wrappers_hotel-city-wrapper::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    -webkit-transform: translate(160%, -80%);
+    -ms-transform: translate(160%, -80%);
+    transform: translate(160%, -80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_where {
+    top: calc(100% + 10px);
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_where::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    -webkit-transform: translate(150%, -80%);
+    -ms-transform: translate(150%, -80%);
+    transform: translate(150%, -80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_days {
+    top: calc(100% + 10px);
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_days::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 10%;
+    width: 0;
+    height: 0;
+    -webkit-transform: translateY(-80%);
+    -ms-transform: translateY(-80%);
+    transform: translateY(-80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_placement {
+    max-height: 9.375rem;
+    overflow: auto;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_excursions {
+    max-width: 31.25rem;
+    top: calc(100% + 10px);
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_excursions::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    -webkit-transform: translate(180%, -80%);
+    -ms-transform: translate(180%, -80%);
+    transform: translate(180%, -80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_cities-hotels {
+    top: calc(100% + 10px);
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_type-of-transfer {
+    top: calc(100% + 10px);
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_type-of-transfer::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    -webkit-transform: translate(150%, -80%);
+    -ms-transform: translate(150%, -80%);
+    transform: translate(150%, -80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_visa-cities {
+    top: calc(100% + 10px);
+    width: 151%;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_visa-cities::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    -webkit-transform: translate(150%, -80%);
+    -ms-transform: translate(150%, -80%);
+    transform: translate(150%, -80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_type-of-visa {
+    top: calc(100% + 10px);
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_type-of-visa::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    -webkit-transform: translate(160%, -80%);
+    -ms-transform: translate(160%, -80%);
+    transform: translate(160%, -80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__items label,
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__items div {
+    display: block;
+    color: #06181e;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__items label span,
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__items div span {
+    display: block;
+    font-size: 0.875rem;
+    line-height: 1.1428571429;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__items:hover {
+    background-color: #e5eff1;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__title {
+    color: #494949;
+    font-size: 0.875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown.row-tourists__items {
+    min-width: 18.125rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._active ._input-item {
+    opacity: 0.3;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._active {
+    opacity: 1;
+    z-index: 10;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._active .secect-arrow::after {
+    -webkit-transform: scale(1, -1);
+    -ms-transform: scale(1, -1);
+    transform: scale(1, -1);
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown {
+    border-radius: 4px;
+    padding: 0.3125rem 0rem;
+    opacity: 1;
+    visibility: visible;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown_tourists {
+    top: calc(100% + 10px);
+    display: grid;
+    gap: 0.625rem;
+    padding: 1.75rem 1.25rem 1.5625rem 1.25rem;
+    color: #262626;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown_tourists::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    -webkit-transform: translate(150%, -80%);
+    -ms-transform: translate(150%, -80%);
+    transform: translate(150%, -80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown_tourists-hotels {
+    top: calc(100% + 10px);
+    display: grid;
+    gap: 0.625rem;
+    padding: 1.75rem 1.25rem 1.5625rem 1.25rem;
+    color: #262626;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown_tourists-hotels::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    -webkit-transform: translate(150%, -80%);
+    -ms-transform: translate(150%, -80%);
+    transform: translate(150%, -80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown_tourists-visa {
+    top: calc(100% + 10px);
+    display: grid;
+    gap: 0.625rem;
+    padding: 1.75rem 1.25rem 1.5625rem 1.25rem;
+    color: #262626;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown_tourists-visa::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    -webkit-transform: translate(200%, -80%);
+    -ms-transform: translate(200%, -80%);
+    transform: translate(200%, -80%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 8px solid white;
+    z-index: 2;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._input-item._bg-checked input:checked~span {
+    background-color: #e5eff1;
+}
+
+.widget-container-wrapper--5ef9b197c865f .search-btn {
+    height: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    white-space: nowrap;
+    background-color: var(--red-color);
+    color: #fff;
+    border-radius: 0.25rem;
+    font-size: 1rem;
+    line-height: 1.1875;
+    -webkit-column-gap: 0.625rem;
+    -moz-column-gap: 0.625rem;
+    column-gap: 0.625rem;
+    row-gap: 0.625rem;
+    padding: 1.25rem 1.375rem;
+    height: 100%;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-transition: background-color 0.2s ease;
+    -o-transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease;
+}
+
+.widget-container-wrapper--5ef9b197c865f .search-btn::before {
+    font-size: 1.1875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency {
+    position: relative;
+    display: block;
+    background-color: transparent;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency__selected {
+    padding: 8px;
+    cursor: pointer;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-orient: horizontal !important;
+    -webkit-box-direction: reverse !important;
+    -ms-flex-direction: row-reverse !important;
+    flex-direction: row-reverse !important;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 0.3125rem;
+    -moz-column-gap: 0.3125rem;
+    column-gap: 0.3125rem;
+    font-size: 0.8125rem;
+    line-height: 1.0769230769;
+    width: 4.375rem !important;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    background-color: transparent !important;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency__selected span {
+    overflow: visible !important;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency__selected::before {
+    -webkit-transition: -webkit-transform 0.3s ease;
+    transition: -webkit-transform 0.3s ease;
+    -o-transition: transform 0.3s ease;
+    transition: transform 0.3s ease;
+    transition: transform 0.3s ease, -webkit-transform 0.3s ease;
+    font-size: 0.5rem !important;
+    color: #ffffff;
+}
+
+.widget-container-wrapper--5ef9b197c865f .select-open-currency .currency__selected::before {
+    -webkit-transform: scale(1, -1);
+    -ms-transform: scale(1, -1);
+    transform: scale(1, -1);
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency__items {
+    color: #104050;
+    background-color: #efefef;
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transition: all 0.2s ease 0s;
+    -o-transition: all 0.2s ease 0s;
+    transition: all 0.2s ease 0s;
+    min-width: 13.3125rem;
+    z-index: 5;
+    -webkit-transform: translateY(100%);
+    -ms-transform: translateY(100%);
+    transform: translateY(100%);
+    -webkit-box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 0.25rem;
+    cursor: pointer;
+    left: 0;
+    bottom: 0;
+    -webkit-transition: background-color 0.3s ease;
+    -o-transition: background-color 0.3s ease;
+    transition: background-color 0.3s ease;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency__item {
+    position: relative;
+    display: block;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency__item input:checked~.currency__content {
+    background-color: #186984;
+    color: white;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency__wrapper {
+    display: block;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency__content {
+    position: relative;
+    z-index: 1;
+    padding: 0.75rem 1.0625rem;
+    display: grid;
+    grid-template-columns: 2.5rem auto;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 0.9375rem;
+    -moz-column-gap: 0.9375rem;
+    column-gap: 0.9375rem;
+    pointer-events: none;
+    color: #757575;
+    font-size: 0.875rem;
+    line-height: 1.1428571429;
+    -webkit-transition: color 0.2s ease;
+    -o-transition: color 0.2s ease;
+    transition: color 0.2s ease;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency__content span {
+    font-weight: 600;
+}
+
+.widget-container-wrapper--5ef9b197c865f .currency._active .currency__items {
+    visibility: visible;
+    opacity: 1;
+}
+
+.widget-container-wrapper--5ef9b197c865f .flight-tour {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 0.5rem;
+    -moz-column-gap: 0.5rem;
+    column-gap: 0.5rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .flight-tour label {
+    display: inline-block;
+}
+
+.widget-container-wrapper--5ef9b197c865f .flight-tour span {
+    display: inline-block;
+    cursor: pointer;
+    padding: 0.4375rem 0.875rem;
+    border-radius: 0.1875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .flight-tour input:checked~span {
+    background-color: var(--red-color);
+}
+
+.widget-container-wrapper--5ef9b197c865f .error {
+    color: #ef4050;
+    font-size: 0.6875rem;
+    position: absolute;
+    bottom: 0.3125rem;
+    right: 0.4375rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .error_days {
+    -webkit-transform: translateX(-24%);
+    -ms-transform: translateX(-24%);
+    transform: translateX(-24%);
+}
+
+.widget-container-wrapper--5ef9b197c865f .error_dats {
+    -webkit-transform: translateX(-24%);
+    -ms-transform: translateX(-24%);
+    transform: translateX(-24%);
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-track.simplebar-vertical {
+    width: 0.3125rem !important;
+    left: auto !important;
+    right: 0 !important;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-track.simplebar-vertical::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0.15625rem;
+    width: 0.15625rem;
+    height: 100%;
+    background-color: #dddddd;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-scrollbar {
+    width: 0.15625rem;
+    background-color: #104050;
+    z-index: 2;
+    border-radius: 0.25rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-scrollbar::before {
+    display: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .full-search__header:not(:last-child) {
+    margin-bottom: 2.6875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .full-search__label {
+    font-size: 2.0625rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .full-search__title {
+    font-size: 2.0625rem;
+    line-height: 1.2121212121;
+}
+
+.widget-container-wrapper--5ef9b197c865f .full-search__title:not(:last-child) {
+    margin-bottom: 0.875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .full-search__subtitle {
+    font-size: 1.1875rem;
+    line-height: 1.3157894737;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__navigation {
+    overflow-x: auto;
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-auto-flow: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: start;
+    position: relative;
+    -webkit-column-gap: 0.3125rem;
+    -moz-column-gap: 0.3125rem;
+    column-gap: 0.3125rem;
+    -webkit-box-shadow: 0rem 0.0625rem 0.0625rem 0rem rgba(16, 64, 80, 0.3137254902);
+    box-shadow: 0rem 0.0625rem 0.0625rem 0rem rgba(16, 64, 80, 0.3137254902);
+    overflow-y: hidden;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__navigation button,
+.widget-container-wrapper--5ef9b197c865f .tabs-main__navigation a {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-column-gap: 0.3125rem;
+    -moz-column-gap: 0.3125rem;
+    column-gap: 0.3125rem;
+    padding: 0.75rem 2.375rem;
+    background-color: #ffffff;
+    font-size: 0.875rem;
+    line-height: 1.1428571429;
+    color: #3f3f3f;
+    border-radius: 0.25rem 0.25rem 0 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__navigation::-webkit-scrollbar {
+    width: 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__navigation {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    overflow: -moz-scrollbars-none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__navigation::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__header {
+    font-size: 0.875rem;
+    padding: 0.8125rem 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-column-gap: 1.5625rem;
+    -moz-column-gap: 1.5625rem;
+    column-gap: 1.5625rem;
+    min-height: 3.375rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__filters {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 3.125rem;
+    -moz-column-gap: 3.125rem;
+    column-gap: 3.125rem;
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    -webkit-box-pack: end;
+    -ms-flex-pack: end;
+    justify-content: end;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__filters .checkbox__content::before {
+    position: relative;
+    top: -0.0625rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__filters .checkbox__content::after {
+    left: 0.25rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__nav {
+    position: relative;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__nav::before {
+    display: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .tabs-main__body {
+    position: relative;
+    z-index: 3;
+}
+
+.widget-container-wrapper--5ef9b197c865f .search-params_guide {
+    display: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-3 .search-params_guide,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-4 .search-params_guide {
+    display: block;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-1 .flight-tour,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-2 .flight-tour,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-3 .flight-tour,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-4 .flight-tour,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-5 .flight-tour {
+    display: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-1 .form-excursions__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-2 .form-excursions__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-3 .form-excursions__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-4 .form-excursions__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-5 .form-excursions__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-1 .form-hotels__search-line,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-2 .form-hotels__search-line,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-3 .form-hotels__search-line,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-4 .form-hotels__search-line,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-5 .form-hotels__search-line,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-1 .form-transfer__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-2 .form-transfer__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-3 .form-transfer__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-4 .form-transfer__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-5 .form-transfer__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-1 .form-visa__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-2 .form-visa__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-3 .form-visa__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-4 .form-visa__body,
+.widget-container-wrapper--5ef9b197c865f ._tab-spoller-5 .form-visa__body {
+    padding-top: 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .daterangepicker {
+    text-transform: capitalize;
+    position: absolute !important;
+    border-radius: 0.375rem;
+    border: none;
+    -webkit-box-shadow: 0 0.3125rem 0.5rem 0 rgba(116, 116, 116, 0.3019607843);
+    box-shadow: 0 0.3125rem 0.5rem 0 rgba(116, 116, 116, 0.3019607843);
+    top: calc(100% + 10px) !important;
+    width: 200% !important;
+    -webkit-transition: opacity 0.2s, visibility 0.2s;
+    -o-transition: opacity 0.2s, visibility 0.2s;
+    transition: opacity 0.2s, visibility 0.2s;
+    display: block !important;
+    z-index: 20;
+    opacity: 0;
+    left: 0;
+    visibility: hidden;
+    margin: 0;
+    color: black !important;
+}
+
+.daterangepicker .monthselect,
+.daterangepicker .yearselect {
+    font-size: 1.0625rem !important;
+}
+
+.daterangepicker .drp-buttons {
+    display: none !important;
+}
+
+.daterangepicker .drp-selected {
+    display: none !important;
+}
+
+.daterangepicker .applyBtn {
+    display: none !important;
+}
+
+.daterangepicker .daterangepicker .drp-buttons {
+    padding: 0 !important;
+}
+
+#calendarContainer .daterangepicker .drp-buttons {
+    display: none !important;
+}
+
+#calendarContainer .daterangepicker .ranges,
+#calendarContainer .daterangepicker .drp-calendar {
+    max-width: 100% !important;
+}
+
+#calendarContainer .daterangepicker .calendar-table table tr {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+}
+
+#calendarContainer .daterangepicker .calendar-table table tr td,
+#calendarContainer .daterangepicker .calendar-table table tr th {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+}
+
+#calendarContainer .daterangepicker .drp-calendar.left,
+#calendarContainer .daterangepicker .drp-calendar.right {
+    padding: 0.5rem;
+    border-radius: 0;
+    width: 50%;
+}
+
+#calendarContainer .daterangepicker .calendar-table th,
+#calendarContainer .daterangepicker .calendar-table td {
+    min-width: 1.25rem;
+    padding: 5% 0;
+    font-size: 0.8125rem;
+    border-radius: 0.25rem;
+    border: 0.0625rem solid transparent;
+}
+
+#calendarContainer th.prev.available {
+    -webkit-box-pack: start !important;
+    -ms-flex-pack: start !important;
+    justify-content: start !important;
+    padding-left: 1.25rem !important;
+}
+
+#calendarContainer th.next.available {
+    -webkit-box-pack: end !important;
+    -ms-flex-pack: end !important;
+    justify-content: end !important;
+    padding-right: 1.25rem !important;
+}
+
+#calendarContainer .drp-buttons {
+    position: absolute !important;
+    top: 0.625rem;
+    right: 0.625rem;
+    display: block !important;
+}
+
+#calendarVisa .daterangepicker {
+    left: 0 !important;
+}
+
+#calendarVisa .daterangepicker::before,
+#calendarVisa .daterangepicker::after {
+    content: "";
+    left: 6%;
+}
+
+#calendarVisa .monthselect,
+#calendarVisa .yearselect {
+    font-size: 0.9375rem !important;
+}
+
+#calendarVisa .daterangepicker .drp-calendar.left,
+#calendarVisa .daterangepicker .drp-calendar.right {
+    width: 100% !important;
+}
+
+#calendarTransfer .daterangepicker {
+    width: 100% !important;
+    left: 0 !important;
+}
+
+#calendarTransfer .daterangepicker::before,
+#calendarTransfer .daterangepicker::after {
+    content: "";
+    left: 6%;
+}
+
+#calendarTransfer .daterangepicker .calendar-table table {
+    width: 100%;
+}
+
+#calendarTransfer .monthselect,
+#calendarTransfer .yearselect {
+    font-size: 0.9375rem !important;
+}
+
+#calendarTransfer .daterangepicker .drp-calendar.left,
+#calendarTransfer .daterangepicker .drp-calendar.right {
+    width: 100% !important;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-tour__columns {
+    display: grid;
+    grid-template-columns: 1fr 18.75rem 1fr 10.9375rem;
+    -webkit-column-gap: 0.1875rem;
+    -moz-column-gap: 0.1875rem;
+    column-gap: 0.1875rem;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: start;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-tour .row-tourists__wrapper {
+    border-radius: 0 0 0.25rem 0.25rem;
+    position: relative;
+}
+
+.widget-container-wrapper--5ef9b197c865f .columns-tour__column {
+    height: 6.125rem;
+    row-gap: 0.125rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.widget-container-wrapper--5ef9b197c865f .columns-tour__center {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: start;
+    height: 100%;
+    position: relative;
+    -webkit-column-gap: 0.125rem;
+    -moz-column-gap: 0.125rem;
+    column-gap: 0.125rem;
+    z-index: 5;
+}
+
+.widget-container-wrapper--5ef9b197c865f .select-open-days .columns-tour__center {
+    z-index: 3;
+}
+
+.widget-container-wrapper--5ef9b197c865f .columns-tour__button {
+    height: 100%;
+}
+
+.widget-container-wrapper--5ef9b197c865f .columns-tour__button button {
+    width: 100%;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-location {
+    row-gap: 0.125rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    row-gap: 0.125rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-location__input--from._inputs-false {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-location__input--where {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    position: relative;
+    border-radius: 0 0 0.25rem 0.25rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-location__input--where input {
+    border-radius: 0 0 0.25rem 0.25rem;
+    outline: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-days {
+    height: 100%;
+    padding: 5 0.9375rem;
+    position: relative;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-days__wrapper {
+    position: static;
+    height: 100%;
+    border-radius: 0.25rem 0 0 0.25rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-days__selected {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    padding: 0.3125rem;
+    border-radius: 0.25rem 0 0 0.25rem;
+    color: #343434 !important;
+    font-size: 0.8125rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-days__selected span {
+    font-size: 2.0625rem;
+    line-height: 1.2;
+    color: #343434 !important;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-days__selected-days {
+    font-size: 0.9375rem;
+    font-weight: 400;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-days__item {
+    padding: 0.9375rem 1.125rem;
+    position: relative;
+    -webkit-transition: background-color 0.2s ease;
+    -o-transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-days__item:hover {
+    background-color: #e5eff1;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date {
+    position: relative;
+    height: 100%;
+    min-width: 4.0625rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__wrapper {
+    position: static;
+    height: 100%;
+    border-radius: 0 0.25rem 0.25rem 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__selected {
+    background-color: transparent;
+    background-color: #fff;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__cont {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__return {
+    padding: 0.3125rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    font-size: 0.8125rem;
+    position: relative;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__return::before {
+    position: absolute;
+    top: 0rem;
+    left: -0.625rem;
+    font-size: 1.25rem;
+    color: #606060;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__day {
+    font-size: 1.875rem;
+    line-height: 1.2;
+    color: #343434;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__bottom {
+    color: #343434;
+    font-size: 0.8125rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.widget-container-wrapper--5ef9b197c865f .row-placement__wrapper {
+    border-radius: 0.25rem 0.25rem 0 0 !important;
+    position: relative;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__cont {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    margin-top: -0.625rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-days__cont {
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-days__cont span {
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    -o-text-overflow: ellipsis;
+    text-overflow: ellipsis;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__cont,
+.widget-container-wrapper--5ef9b197c865f .column-days__cont {
+    max-width: 100%;
+    text-align: center;
+}
+
+.widget-container-wrapper--5ef9b197c865f .column-date__cont span,
+.widget-container-wrapper--5ef9b197c865f .column-days__cont span {
+    color: #343434;
+}
+
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__item {
+    color: #494949;
+    font-size: 0.875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__item_false {
+    display: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__wrapper_no-triangle::after {
+    content: "";
+    display: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__search-header {
+    overflow: hidden;
+    margin-bottom: 0.625rem;
+    padding: 1.0625rem 0.875rem 0rem 1.0625rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__search-input {
+    width: 100%;
+    border-radius: 0.25rem;
+    border: 0.0875rem solid #216d86;
+    height: 2.375rem !important;
+    font-size: 0.875rem;
+    color: #212121;
+    padding: 0rem 0.9375rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__list {
+    max-height: 18.75rem;
+    overflow: auto;
+}
+
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__list_days,
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__list_aeroports,
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__list_type-transfer,
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__list_visa-list {
+    max-height: 9.375rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .row-tourists__item {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 0.9375rem;
+    -moz-column-gap: 0.9375rem;
+    column-gap: 0.9375rem;
+    color: black;
+}
+
+.widget-container-wrapper--5ef9b197c865f .row-tourists__button {
+    margin-top: 0.625rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-excursions__body {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    width: 100%;
+    padding-top: 1.25rem;
+    -webkit-column-gap: 1.25rem;
+    -moz-column-gap: 1.25rem;
+    column-gap: 1.25rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-excursions__search-line {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    grid-auto-rows: 3.4375rem;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    width: 100%;
+    -webkit-column-gap: 0.1875rem;
+    -moz-column-gap: 0.1875rem;
+    column-gap: 0.1875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-excursions__input {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 0.625rem;
+    -moz-column-gap: 0.625rem;
+    column-gap: 0.625rem;
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    height: 100%;
+    padding: 0rem 1.1875rem;
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-excursions__input input {
+    display: block;
+    height: 100%;
+    width: 100%;
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    outline: none;
+    font-size: 0.8125rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-excursions__input::before {
+    font-size: 1.375rem;
+    color: #7d7d7d;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-excursions .checkbox__content {
+    white-space: nowrap;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels__search-line {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto auto;
+    grid-auto-rows: 3.3125rem;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 0.1875rem;
+    -moz-column-gap: 0.1875rem;
+    column-gap: 0.1875rem;
+    row-gap: 0.1875rem;
+    padding-top: 1.25rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels__wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    height: 100%;
+    -webkit-column-gap: 0.3125rem;
+    -moz-column-gap: 0.3125rem;
+    column-gap: 0.3125rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels__wrapper--tourists {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 1 14.1875rem;
+    flex: 0 1 14.1875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels__column {
+    height: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 0.1875rem;
+    -moz-column-gap: 0.1875rem;
+    column-gap: 0.1875rem;
+    -webkit-box-flex: 0;
+    -ms-flex: 0 1 17.8125rem;
+    flex: 0 1 17.8125rem;
+    position: relative;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels__input {
+    position: relative;
+    font-size: 0.8125rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels__date {
+    padding: 0 !important;
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels__date input {
+    font-size: 0.875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels .row-tourists {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 1 14.1875rem;
+    flex: 0 1 14.1875rem;
+    height: 100%;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels .row-tourists__wrapper {
+    border-radius: 0.25rem !important;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-hotels .checkbox {
+    padding-left: 0.9375rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__body {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-auto-rows: auto;
+    padding-top: 1.25rem;
+    row-gap: 2.1875rem;
+    -webkit-column-gap: 0.1875rem;
+    -moz-column-gap: 0.1875rem;
+    column-gap: 0.1875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__rows {
+    row-gap: 0.125rem;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 3rem;
+    -webkit-column-gap: 0.1875rem;
+    -moz-column-gap: 0.1875rem;
+    column-gap: 0.1875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__row--top .form-transfer__input {
+    border-radius: 0.25rem 0.25rem 0 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__row--bottom .form-transfer__input {
+    border-radius: 0 0 0.25rem 0.25rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__input {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    height: 100%;
+    font-size: 0.8125rem;
+    background-color: #fff;
+    padding: 0.3125rem 1.0625rem;
+    -webkit-column-gap: 0.625rem;
+    -moz-column-gap: 0.625rem;
+    column-gap: 0.625rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__input input {
+    height: 100%;
+    width: 100%;
+    outline: none;
+    font-size: 0.875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__input::before {
+    color: #7d7d7d;
+    font-size: 1rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__input._icon-shuttle {
+    -webkit-column-gap: 0.4375rem;
+    -moz-column-gap: 0.4375rem;
+    column-gap: 0.4375rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-transfer__input._icon-shuttle::before {
+    font-size: 0.75rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-visa__body {
+    padding-top: 1.25rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-visa__search-line {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto auto;
+    grid-auto-rows: 3.3125rem;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 0.1875rem;
+    -moz-column-gap: 0.1875rem;
+    column-gap: 0.1875rem;
+    row-gap: 0.1875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-visa__wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    height: 100%;
+    -webkit-column-gap: 0.3125rem;
+    -moz-column-gap: 0.3125rem;
+    column-gap: 0.3125rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-visa__wrapper--tourists {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 1 14.1875rem;
+    flex: 0 1 14.1875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-visa__input {
+    border-radius: 0.25rem;
+    position: relative;
+    font-size: 0.8125rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-visa__column {
+    height: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-column-gap: 0.1875rem;
+    -moz-column-gap: 0.1875rem;
+    column-gap: 0.1875rem;
+    -webkit-box-flex: 0;
+    -ms-flex: 0 1 17.8125rem;
+    flex: 0 1 17.8125rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-visa__date {
+    -webkit-box-flex: 1;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+}
+
+.widget-container-wrapper--5ef9b197c865f .form-visa__date input {
+    font-size: 0.875rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .row-tourists {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 1 14.1875rem;
+    flex: 0 1 14.1875rem;
+    height: 100%;
+}
+
+.widget-container-wrapper--5ef9b197c865f .row-tourists__selected {
+    border-radius: 0.25rem !important;
+}
+
+.widget-container-wrapper--5ef9b197c865f .row-tourists__selected::before {
+    color: #606060;
+}
+
+.widget-container-wrapper--5ef9b197c865f .checkbox {
+    padding-left: 0.9375rem;
+}
+
+.widget-container-wrapper--5ef9b197c865f .transfers {
+    color: #3f3f3f;
+}
+
+.widget-container-wrapper--5ef9b197c865f .transfers__items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8.75rem, 1fr));
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 1.5625rem 0;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.widget-container-wrapper--5ef9b197c865f .transfers__item {
+    -webkit-box-flex: 0;
+    -ms-flex: 0 0 14.28%;
+    flex: 0 0 14.28%;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    justify-items: center;
+    row-gap: 0.625rem;
+    min-width: 8.125rem;
+    position: relative;
+}
+
+.widget-container-wrapper--5ef9b197c865f .transfers__item:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    right: 0;
+    width: 0rem;
+    height: 2.6875rem;
+    background-color: #cbcbcb;
+    outline: 0.0625rem solid #cbcbcb;
+}
+
+.widget-container-wrapper--5ef9b197c865f .transfers__img {
+    width: 5.25rem;
+    position: relative;
+    padding-bottom: 78.571429%;
+}
+
+.widget-container-wrapper--5ef9b197c865f .transfers__img img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    -o-object-fit: contain;
+    object-fit: contain;
+    width: 100%;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-simplebar] {
+    position: relative;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    -ms-flex-line-pack: start;
+    align-content: flex-start;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: flex-start;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-wrapper {
+    overflow: hidden;
+    width: inherit;
+    height: inherit;
+    max-width: inherit;
+    max-height: inherit;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-mask {
+    direction: inherit;
+    position: absolute;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: auto !important;
+    height: auto !important;
+    z-index: 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-offset {
+    direction: inherit !important;
+    -webkit-box-sizing: inherit !important;
+    box-sizing: inherit !important;
+    resize: none !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    padding: 0;
+    margin: 0;
+    -webkit-overflow-scrolling: touch;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-content-wrapper {
+    direction: inherit;
+    -webkit-box-sizing: border-box !important;
+    box-sizing: border-box !important;
+    position: relative;
+    display: block;
+    height: 100%;
+    /* Required for horizontal native scrollbar to not appear if parent is taller than natural height */
+    width: auto;
+    max-width: 100%;
+    /* Not required for horizontal scroll to trigger */
+    max-height: 100%;
+    /* Needed for vertical scroll to trigger */
+    overflow: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-content-wrapper::-webkit-scrollbar,
+.widget-container-wrapper--5ef9b197c865f .simplebar-hide-scrollbar::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-content:before,
+.widget-container-wrapper--5ef9b197c865f .simplebar-content:after {
+    content: " ";
+    display: table;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-placeholder {
+    max-height: 100%;
+    max-width: 100%;
+    width: 100%;
+    pointer-events: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-height-auto-observer-wrapper {
+    -webkit-box-sizing: inherit !important;
+    box-sizing: inherit !important;
+    height: 100%;
+    width: 100%;
+    max-width: 1px;
+    position: relative;
+    float: left;
+    max-height: 1px;
+    overflow: hidden;
+    z-index: -1;
+    padding: 0;
+    margin: 0;
+    pointer-events: none;
+    -webkit-box-flex: inherit;
+    -ms-flex-positive: inherit;
+    flex-grow: inherit;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    -ms-flex-preferred-size: 0;
+    flex-basis: 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-height-auto-observer {
+    -webkit-box-sizing: inherit;
+    box-sizing: inherit;
+    display: block;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 1000%;
+    width: 1000%;
+    min-height: 1px;
+    min-width: 1px;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-track {
+    z-index: 1;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-simplebar].simplebar-dragging {
+    pointer-events: none;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-simplebar].simplebar-dragging .simplebar-content {
+    pointer-events: none;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f [data-simplebar].simplebar-dragging .simplebar-track {
+    pointer-events: all;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-scrollbar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    min-height: 10px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-scrollbar:before {
+    position: absolute;
+    content: "";
+    background: black;
+    border-radius: 7px;
+    left: 2px;
+    right: 2px;
+    opacity: 0;
+    -webkit-transition: opacity 0.2s 0.5s linear;
+    -o-transition: opacity 0.2s 0.5s linear;
+    transition: opacity 0.2s 0.5s linear;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-scrollbar.simplebar-visible:before {
+    opacity: 0.5;
+    -webkit-transition-delay: 0s;
+    -o-transition-delay: 0s;
+    transition-delay: 0s;
+    -webkit-transition-duration: 0s;
+    -o-transition-duration: 0s;
+    transition-duration: 0s;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-track.simplebar-vertical {
+    top: 0;
+    width: 11px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-scrollbar:before {
+    top: 2px;
+    bottom: 2px;
+    left: 2px;
+    right: 2px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-track.simplebar-horizontal {
+    left: 0;
+    height: 11px;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-track.simplebar-horizontal .simplebar-scrollbar {
+    right: auto;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    min-height: 0;
+    min-width: 10px;
+    width: auto;
+}
+
+/* Rtl support */
+
+.widget-container-wrapper--5ef9b197c865f [data-simplebar-direction=rtl] .simplebar-track.simplebar-vertical {
+    right: auto;
+    left: 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-dummy-scrollbar-size {
+    direction: rtl;
+    position: fixed;
+    opacity: 0;
+    visibility: hidden;
+    height: 500px;
+    width: 500px;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    -ms-overflow-style: scrollbar !important;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-dummy-scrollbar-size>div {
+    width: 200%;
+    height: 200%;
+    margin: 10px 0;
+}
+
+.widget-container-wrapper--5ef9b197c865f .simplebar-hide-scrollbar {
+    position: fixed;
+    left: 0;
+    visibility: hidden;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.widget-container-wrapper--5ef9b197c865f .items-dropdown__list .simplebar-content {
+    padding: 0 !important;
+}
+
+@media (min-width: 38.5em) {
+    .widget-container-wrapper--5ef9b197c865f .currency__selected span {
+        color: #ffffff !important;
+    }
+}
+
+@media (min-width: 47.99875em) {
+    .widget-container-wrapper--5ef9b197c865f .form-excursions__save-search {
+        margin-left: 1.25rem;
+    }
+}
+
+@media (min-width: 56.3125em) {
+
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__navigation button._tab-active,
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__navigation a._tab-active {
+        color: #ffffff;
+        background-color: var(--red-color);
+    }
+}
+
+@media (min-width: 68.8125em) {
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker {
+        right: auto !important;
+        left: 0 !important;
+        -webkit-transform: translateX(-25%) !important;
+        -ms-transform: translateX(-25%) !important;
+        transform: translateX(-25%) !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker::before,
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker::after {
+        content: "";
+        position: absolute;
+        top: -7px;
+        left: 28.5% !important;
+    }
+}
+
+@media (min-width: 68.75em) {
+    .widget-container-wrapper--5ef9b197c865f .form-hotels .form-hotels__save-search {
+        margin-left: 1.25rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-visa .form-visa__save-search {
+        margin-left: 1.25rem;
+    }
+}
+
+@media (min-width: 564px) {
+    .daterangepicker {
+        width: auto;
+    }
+
+    .daterangepicker .ranges ul {
+        width: 140px;
+    }
+
+    .daterangepicker.single .ranges ul {
+        width: 100%;
+    }
+
+    .daterangepicker.single .drp-calendar.left {
+        clear: none;
+    }
+
+    .daterangepicker.single .ranges,
+    .daterangepicker.single .drp-calendar {
+        float: left;
+    }
+
+    .daterangepicker {
+        direction: ltr;
+        text-align: left;
+    }
+
+    .daterangepicker .drp-calendar.left {
+        clear: left;
+        margin-right: 0;
+    }
+
+    .daterangepicker .drp-calendar.left .calendar-table {
+        border-right: none;
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+
+    .daterangepicker .drp-calendar.right {
+        margin-left: 0;
+    }
+
+    .daterangepicker .drp-calendar.right .calendar-table {
+        border-left: none;
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+    }
+
+    .daterangepicker .drp-calendar.left .calendar-table {
+        padding-right: 8px;
+    }
+
+    .daterangepicker .ranges,
+    .daterangepicker .drp-calendar {
+        float: left;
+    }
+}
+
+@media (min-width: 730px) {
+    .daterangepicker .ranges {
+        width: auto;
+    }
+
+    .daterangepicker .ranges {
+        float: left;
+    }
+
+    .daterangepicker.rtl .ranges {
+        float: right;
+    }
+
+    .daterangepicker .drp-calendar.left {
+        clear: none !important;
+    }
+}
+
+@media (min-width:1181px) {
+    .widget-container-wrapper--5ef9b197c865f .main-calendar::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 53%;
+        width: 0;
+        height: 0;
+        -webkit-transform: translateY(-80%);
+        -ms-transform: translateY(-80%);
+        transform: translateY(-80%);
+        border-left: 6px solid transparent;
+        border-right: 6px solid transparent;
+        border-bottom: 8px solid white;
+        z-index: 2;
+    }
+}
+
+@media (max-width: 1180px) {
+    .widget-container-wrapper--5ef9b197c865f .main-calendar {
+        -webkit-transform: translate(0);
+        -ms-transform: translate(0);
+        transform: translate(0);
+        left: initial;
+        right: 0;
+        top: 100px;
+        width: 304%;
+    }
+}
+
+@media (max-width: 914px) {
+    .months[data-v-1af036b1] {
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 640px) {
+    .widget-container-wrapper--5ef9b197c865f .main-calendar {
+        width: 201%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .custom-date-picker .prev {
+        left: 20%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f [data-v-5f12943e] .custom-date-picker .next {
+        right: 20%;
+    }
+}
+
+@media (max-width: 40em) {
+    .widget-container-wrapper--5ef9b197c865f ._tab-spoller-4 .search-params__content {
+        margin-top: 0.625rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown_tourists-640 {
+        top: calc(100% + 10px);
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .flight-tour input:checked~span {
+        background-color: #295c6d;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .full-search {
+        padding-top: 11.25rem !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .full-search__subtitle {
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-tour__columns {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr auto;
+        row-gap: 0.1875rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .columns-tour__button {
+        padding-top: 0.625rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-hotels .checkbox {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-visa__search-line {
+        grid-template-columns: 1fr !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-visa .form-visa__save-search {
+        justify-self: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-visa__button {
+        margin-top: 1.25rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .checkbox {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 73.75em) {
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_where {
+        top: calc(100% + 3px);
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_where::after {
+        content: "";
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_days {
+        top: calc(100% + 3px);
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_days::after {
+        content: "";
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .error_days {
+        left: 50%;
+        -webkit-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+        text-align: center;
+        width: 100%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .error_dats {
+        left: 50%;
+        -webkit-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+        transform: translateX(-50%);
+        text-align: center;
+        width: 100%;
+    }
+}
+
+@media (max-width: 68.75em) {
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__wrapper_no-triangle-1100::after {
+        content: "";
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__wrappers_hotel-city-wrapper::after {
+        content: "";
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_cities-hotels {
+        top: calc(100% + 3px);
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_visa-cities {
+        top: calc(100% + 3px);
+        width: 100%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_visa-cities::after {
+        content: "";
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_type-of-visa {
+        top: calc(100% + 3px);
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_type-of-visa::after {
+        content: "";
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker {
+        width: 201% !important;
+        top: calc(100% + 3px) !important;
+        right: 0 !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker::before,
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker::after {
+        content: "";
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarVisa .daterangepicker {
+        top: calc(100% + 3px) !important;
+        left: 0 !important;
+        width: 203% !important;
+        -webkit-transform: translateX(-50.5%) !important;
+        -ms-transform: translateX(-50.5%) !important;
+        transform: translateX(-50.5%) !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarVisa .daterangepicker::before,
+    .widget-container-wrapper--5ef9b197c865f #calendarVisa .daterangepicker::after {
+        content: "";
+        display: none !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-hotels__search-line {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-visa__search-line {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 63.125em) {
+    .widget-container-wrapper--5ef9b197c865f .transfers__item::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+        -ms-transform: translateY(-50%);
+        transform: translateY(-50%);
+        left: 0;
+        width: 0rem;
+        height: 2.6875rem;
+        outline: 0.0625rem solid #cbcbcb;
+        background-color: #cbcbcb;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .transfers__item::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+        -ms-transform: translateY(-50%);
+        transform: translateY(-50%);
+        right: 0;
+        width: 0rem;
+        height: 2.6875rem;
+        background-color: #cbcbcb;
+        outline: 0.0625rem solid #cbcbcb;
+    }
+}
+
+@media (max-width: 62.5em) {
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__nav::before {
+        display: block;
+        position: absolute;
+        top: 35%;
+        -webkit-transform: translateY(-50%) rotate(-90deg);
+        -ms-transform: translateY(-50%) rotate(-90deg);
+        transform: translateY(-50%) rotate(-90deg);
+        right: -0.3125rem;
+        width: 1.875rem;
+        color: rgba(16, 64, 80, 0.2);
+        font-size: 0.625rem;
+        z-index: 2;
+        pointer-events: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__nav::after {
+        content: "";
+        position: absolute;
+        top: -0.1875rem;
+        bottom: 0rem;
+        right: -0.3125rem;
+        width: 1.5625rem;
+        z-index: 1;
+        background: rgba(24, 63, 79, 0.09);
+        pointer-events: none;
+    }
+}
+
+@media (max-width: 58.75em) {
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown__wrapper::after {
+        content: "";
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_excursions::after {
+        content: "";
+        display: block;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-transfer__body {
+        grid-template-columns: 1fr;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-transfer__btn {
+        width: 40%;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 56.25em) {
+
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__navigation button._tab-active,
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__navigation a._tab-active {
+        color: #ffffff;
+        background-color: rgba(16, 64, 80, 0.65);
+        -webkit-box-ordinal-group: 0;
+        -ms-flex-order: -1;
+        order: -1;
+    }
+}
+
+@media (max-width: 56.25em) and (max-width: 40em) {
+
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__navigation button._tab-active,
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__navigation a._tab-active {
+        background-color: rgba(43, 83, 101, 0.95);
+        -webkit-box-shadow: 0rem 0rem 0.625rem 62.5rem #104050;
+        box-shadow: 0rem 0rem 0.625rem 62.5rem #104050;
+    }
+}
+
+@media (max-width: 53.125em) {
+    .widget-container-wrapper--5ef9b197c865f .hidden-el {
+        display: block;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .full-search {
+        padding-top: 6.875rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .full-search__title {
+        font-size: 1.875rem;
+    }
+}
+
+@media (max-width: 49.375em) {
+    .widget-container-wrapper--5ef9b197c865f .form-excursions__body {
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 47.99875em) {
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_aeroports {
+        top: calc(100% + 10px);
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_aeroports::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 0;
+        -webkit-transform: translate(150%, -80%);
+        -ms-transform: translate(150%, -80%);
+        transform: translate(150%, -80%);
+        border-left: 6px solid transparent;
+        border-right: 6px solid transparent;
+        border-bottom: 8px solid white;
+        z-index: 2;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown_tourists-transfer {
+        top: calc(100% + 3px);
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item._active .items-dropdown_tourists-transfer::after {
+        content: "";
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .full-search__header:not(:last-child) {
+        text-align: center;
+        margin-bottom: 1.875rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .full-search__title {
+        text-align: center;
+        font-size: 1.5625rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .full-search__title:not(:last-child) {
+        margin-bottom: 0rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._tab-spoller-1 .tabs-main__header,
+    .widget-container-wrapper--5ef9b197c865f ._tab-spoller-2 .tabs-main__header,
+    .widget-container-wrapper--5ef9b197c865f ._tab-spoller-3 .tabs-main__header,
+    .widget-container-wrapper--5ef9b197c865f ._tab-spoller-4 .tabs-main__header,
+    .widget-container-wrapper--5ef9b197c865f ._tab-spoller-5 .tabs-main__header {
+        display: none;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__filters {
+        margin-top: 0.9375rem;
+        font-size: 0.875rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .tabs-main__nav:not(:last-child) {
+        margin-bottom: 1.5625rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarVisa .daterangepicker {
+        top: calc(100% + 3px) !important;
+        width: 202% !important;
+        -webkit-transform: translateX(-50.8%) !important;
+        -ms-transform: translateX(-50.8%) !important;
+        transform: translateX(-50.8%) !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarVisa .daterangepicker::before,
+    .widget-container-wrapper--5ef9b197c865f #calendarVisa .daterangepicker::after {
+        content: "";
+        display: none !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarTransfer .daterangepicker {
+        top: calc(100% + 3px) !important;
+        width: 100% !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarTransfer .daterangepicker::before,
+    .widget-container-wrapper--5ef9b197c865f #calendarTransfer .daterangepicker::after {
+        content: "";
+        display: none !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-excursions__search-line {
+        grid-template-columns: 1fr auto;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-transfer__body {
+        row-gap: 1.25rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-transfer__rows {
+        display: grid;
+        gap: 0.1875rem;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-transfer__row {
+        gap: 0.1875rem;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-transfer__btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 47.99875em) and (max-width: 41.25em) {
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_aeroports {
+        top: calc(100% + 3px);
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_aeroports::after {
+        content: "";
+        display: none;
+    }
+}
+
+@media (max-width: 41.25em) {
+    .widget-container-wrapper--5ef9b197c865f .form-transfer__rows {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 38.4375em) {
+    .widget-container-wrapper--5ef9b197c865f .currency__selected span {
+        font-size: 1.0625rem;
+        line-height: 1.1764705882;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .currency__selected::before {
+        color: #06181e;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .currency__items {
+        left: -20% !important;
+        bottom: -1.25rem !important;
+    }
+}
+
+@media (max-width: 37.5em) {
+    .widget-container-wrapper--5ef9b197c865f ._tab-spoller-2 .search-params__content {
+        margin-top: 0.625rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker {
+        width: 100% !important;
+        -webkit-transform: translateX(0%) !important;
+        -ms-transform: translateX(0%) !important;
+        transform: translateX(0%) !important;
+        left: 0 !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-hotels__search-line {
+        grid-template-columns: 1fr !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-hotels__button {
+        margin-top: 1.25rem;
+    }
+}
+
+@media (max-width: 37.5625em) {
+    .widget-container-wrapper--5ef9b197c865f .form-hotels .form-hotels__save-search {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 36.875em) {
+
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker .drp-calendar.left,
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker .drp-calendar.right {
+        width: 100% !important;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker .calendar-table th,
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker .calendar-table td {
+        padding: 3% 0;
+    }
+}
+
+@media (max-width: 36.5625em) {
+    .widget-container-wrapper--5ef9b197c865f .form-excursions__input {
+        width: 100%;
+    }
+}
+
+@media (max-width: 34.0625em) {
+    .widget-container-wrapper--5ef9b197c865f ._tab-spoller-1 .search-params__content {
+        margin-top: 0.625rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f ._input-item .items-dropdown_excursions {
+        max-width: 100%;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-excursions__search-line {
+        grid-template-columns: 1fr;
+        row-gap: 0.1875rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-excursions__save-search {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-excursions__button {
+        margin-top: 1.25rem;
+    }
+}
+
+@media (max-width: 32.5em) {
+    .widget-container-wrapper--5ef9b197c865f .columns-tour__button button {
+        -webkit-box-orient: horizontal;
+        -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+        flex-direction: row;
+        height: 3.4375rem;
+    }
+}
+
+@media (max-width: 31.25em) {
+    .widget-container-wrapper--5ef9b197c865f ._tab-spoller-3 .tabs-main__filters {
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-transfer__input {
+        border-radius: 0.25rem !important;
+    }
+}
+
+@media (max-width: 29.99875em) {
+
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker .calendar-table th,
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker .calendar-table td {
+        padding: 4% 0;
+    }
+}
+
+@media (max-width: 28.125em) {
+    .widget-container-wrapper--5ef9b197c865f .currency__items {
+        left: -150% !important;
+    }
+}
+
+@media (max-width: 23.125em) {
+    .widget-container-wrapper--5ef9b197c865f .full-search__title {
+        font-size: 1.75rem;
+    }
+}
+
+@media (min-width: 40.0625em) and (max-width: 73.75em) {
+    .widget-container-wrapper--5ef9b197c865f .search-btn_big {
+        font-size: 1.5625rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search-btn_big::before {
+        font-size: 1.5625rem;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .form-tour__columns {
+        grid-template-columns: 50% 50%;
+        grid-template-rows: 1fr 1fr;
+        row-gap: 0.1875rem;
+    }
+}
+
+@media (max-width: 47.99875em) and (min-width: 34.0625em) {
+    .widget-container-wrapper--5ef9b197c865f .form-excursions__save-search {
+        grid-column: 2;
+    }
+}
+
+@media (max-width: 68.75em) and (min-width: 37.5625em) {
+    .widget-container-wrapper--5ef9b197c865f .form-hotels .form-hotels__save-search {
+        grid-column: 2;
+        justify-self: end;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+    }
+}
+
+@media (max-width: 68.75em) and (min-width: 40em) {
+    .widget-container-wrapper--5ef9b197c865f .form-visa .form-visa__save-search {
+        grid-column: 2;
+        justify-self: end;
+    }
+}
+
+@media (any-hover: hover) {
+    .widget-container-wrapper--5ef9b197c865f .button-completed:hover {
+        background-color: #0d6cc5;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .quantity__button:hover::before,
+    .widget-container-wrapper--5ef9b197c865f .quantity__button:hover::after {
+        background-color: #216d86;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .search-btn:hover {
+        background-color: #ffbc11;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f .currency__item:hover div {
+        color: #104050;
+    }
+
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker .calendar-table table tr td:hover,
+    .widget-container-wrapper--5ef9b197c865f #calendarContainer .daterangepicker .calendar-table table tr th:hover {
+        background-color: #eee;
+        border-color: transparent;
+        color: inherit;
+    }
+}
+
+@keyframes anim_131668991286059 {
+    0% {
+        transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+    }
+
+    100% {
+        transform: rotateX(360deg) rotateY(180deg) rotateZ(360deg);
+    }
+}
+
+@keyframes anim_141668991286059 {
+    0% {
+        transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+    }
+
+    100% {
+        transform: rotateX(180deg) rotateY(360deg) rotateZ(360deg);
+    }
+}

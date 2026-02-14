@@ -1,0 +1,97 @@
+.results-wrapper-list-item__inner_toggle {
+    border-top: solid 2px #fff;
+    padding: 15px;
+    font-size: 12px;
+}
+.results-wrapper-list-item__inner_toggle p {
+    margin-bottom: 0.5rem;
+}
+.results-wrapper-list-item__inner_toggle iframe {
+    border: 0;
+    width: 100%;
+    height: 1000px !important;
+}
+.results-wrapper-list-item__inner_toggle iframe::-webkit-scrollbar {
+    display: none;
+}
+.main-info {
+    max-height: 360px;
+    overflow: hidden;
+}
+.main-info > div {
+    max-height: 360px;
+}
+.main-info > div:after {
+    content: "";
+    height: 110px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: block;
+    position: absolute;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0, hsla(0, 0%, 100%, 0)), color-stop(90%, #eee), to(#eee));
+    background: -o-linear-gradient(top, hsla(0, 0%, 100%, 0) 0, #eee 90%, #eee 100%);
+    background: linear-gradient(
+            180deg, hsla(0, 0%, 100%, 0) 0, #eee 90%, #eee);
+}
+.hotel-full-desc {
+    position: absolute;
+    bottom: 2px;
+    left: 23px;
+    z-index: 2;
+    color: #297eb6;
+    text-decoration: none;
+}
+.hotel-services {
+    padding: 0;
+    margin: 20px 0 30px;
+    font-size: 0;
+    list-style-type: none;
+    color: #313140;
+    -webkit-column-count: 2;
+    -moz-column-count: 2;
+    column-count: 2;
+    -webkit-column-width: 50%;
+    -moz-column-width: 50%;
+    column-width: 50%;
+}
+.hotel-services_search-result {
+    -webkit-column-count: 4;
+    -moz-column-count: 4;
+    column-count: 4;
+    -webkit-column-width: 25%;
+    -moz-column-width: 25%;
+    column-width: 25%;
+}
+.hotel-services__item_search-result {
+    min-height: 52px;
+    position: relative;
+}
+.hotel-services__item p {
+    font-weight: 600;
+    color: #313140;
+}
+.hotel-services__item {
+    min-height: 70px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    font-size: 13px;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    -webkit-column-break-inside: avoid;
+    -moz-column-break-inside: avoid;
+    break-inside: avoid;
+}
+.hotel-services__list {
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+#tourDialog {
+    overflow: hidden;
+}
+#tourDialog iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}

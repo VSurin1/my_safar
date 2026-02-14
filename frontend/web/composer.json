@@ -1,0 +1,79 @@
+{
+    "name": "yiisoft/yii2-app-advanced",
+    "description": "Yii 2 Advanced Project Template",
+    "keywords": ["yii2", "framework", "advanced", "project template"],
+    "homepage": "http://www.yiiframework.com/",
+    "type": "project",
+    "license": "BSD-3-Clause",
+    "support": {
+        "issues": "https://github.com/yiisoft/yii2/issues?state=open",
+        "forum": "http://www.yiiframework.com/forum/",
+        "wiki": "http://www.yiiframework.com/wiki/",
+        "irc": "irc://irc.freenode.net/yii",
+        "source": "https://github.com/yiisoft/yii2"
+    },
+    "minimum-stability": "dev",
+    "require": {
+        "php": ">=7.3.0",
+        "ext-pdo": "*",
+        "yiisoft/yii2": "~2.0.14",
+        "yiisoft/yii2-bootstrap": "~2.0.0",
+        "yiisoft/yii2-swiftmailer": "~2.0.0 || ~2.1.0",
+        "yiisoft/yii2-bootstrap4": "2.0.8",
+        "dmstr/yii2-adminlte-asset": "2.6.2",
+        "yii2mod/yii2-rbac": "2.3",
+        "components/font-awesome": "5.12.0",
+        "kartik-v/yii2-widget-activeform": "^1.5@dev",
+        "vlucas/phpdotenv": "^4.1@dev",
+        "npm-asset/html5sortable": "0.9.17",
+        "kartik-v/yii2-widget-select2": "dev-master",
+        "kartik-v/yii2-widget-depdrop": "dev-master",
+        "kartik-v/yii2-widget-rating": "dev-master",
+        "kartik-v/yii2-grid": "dev-master",
+        "kartik-v/yii2-ipinfo": "dev-master",
+        "cetver/yii2-languages-dispatcher": "^1.0",
+        "cetver/yii2-language-url-manager": "^1.0",
+        "cetver/yii2-language-selector": "^1.0",
+        "creocoder/yii2-translateable": "~1.0",
+        "kartik-v/yii2-widget-datetimepicker": "dev-master",
+        "kartik-v/yii2-widget-datepicker": "dev-master",
+        "lysenkobv/yii2-geoip": "~1.0",
+        "kartik-v/yii2-widget-timepicker": "^1.0@dev",
+        "pheme/yii2-settings": "*",
+        "bower-asset/jquery.form-styler": "dev-master",
+        "sjaakp/yii2-loadmore": "dev-master",
+        "yii2mod/yii2-ion-slider": "*",
+        "mihaildev/yii2-ckeditor": "*",
+        "mihaildev/yii2-elfinder": "*",
+        "kidzen/yii2-dynamicform": "*",
+        "conquer/momentjs": "*",
+        "timurmelnikov/yii2-loading-overlay": "dev-master",
+		"kemsolmir/sletatru": "*",
+        "kartik-v/yii2-widget-fileinput": "dev-master",
+        "kartik-v/yii2-mpdf": "^1.0@dev",
+        "sendpulse/rest-api": "dev-master",
+        "borales/yii2-phone-input": "dev-master",
+        "consik/yii2-websocket": "dev-master",
+        "phpoffice/phpspreadsheet": "~1.25.2"
+    },
+    "require-dev": {
+        "yiisoft/yii2-debug": "~2.1.0",
+        "yiisoft/yii2-gii": "~2.1.0",
+        "bazilio/yii2-stubs-generator": "dev-master"
+    },
+    "config": {
+        "process-timeout": 1800,
+        "fxp-asset": {
+            "enabled": false
+        },
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        }
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ]
+}

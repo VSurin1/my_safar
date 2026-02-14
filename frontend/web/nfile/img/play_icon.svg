@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58" height="58" viewBox="0 0 58 58">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#5690ff"/>
+      <stop offset="1" stop-color="#387dff"/>
+    </linearGradient>
+  </defs>
+  <path id="Subtraction_75" data-name="Subtraction 75" d="M29,58A29.008,29.008,0,0,1,17.712,2.279,29.008,29.008,0,0,1,40.288,55.721,28.82,28.82,0,0,1,29,58ZM25.4,20.3a2.2,2.2,0,0,0-2.2,2.215V35.468A2.2,2.2,0,0,0,26.517,37.4l11.059-6.476a2.224,2.224,0,0,0,0-3.867L26.517,20.6a2.206,2.206,0,0,0-1.111-.3Z" fill="url(#linear-gradient)"/>
+</svg>

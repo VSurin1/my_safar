@@ -1,0 +1,113 @@
+@font-face {
+    font-family: "Material Symbols Outlined";
+    font-style: normal;
+    font-weight: 100 700;
+    src: url(../../../../../fonts/pages/widget/common/MaterialSymbolsOutlined[FILL,GRAD,opsz,wght].woff2) format("woff2"), url(../../../../../fonts/pages/widget/common/MaterialSymbolsOutlined[FILL,GRAD,opsz,wght].ttf) format("truetype")
+  }
+  .widget-container-wrapper--5ef9b197c865f .material-symbols-outlined {
+    font-family: "Material Symbols Outlined";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-grid;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased
+  }
+  @font-face {
+    font-family: "Material Symbols Rounded";
+    font-style: normal;
+    font-weight: 100 700;
+    src: url(../../../../../fonts/pages/widget/common/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].woff2) format("woff2"), url(../../../../../fonts/pages/widget/common/MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf) format("truetype")
+  }
+  .widget-container-wrapper--5ef9b197c865f .material-symbols-rounded {
+    font-family: "Material Symbols Rounded";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-grid;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon {
+    --mat-size: 1.5rem;
+    --mat-wght: 300;
+    --mat-fill: 0;
+    --mat-grad: 0;
+    font-size: var(--mat-size);
+    font-variation-settings: "wght" var(--mat-wght), "FILL" var(--mat-fill), "GRAD" var(--mat-grad)
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-16 {
+    --mat-size: 16px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-20 {
+    --mat-size: 20px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-24 {
+    --mat-size: 24px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-28 {
+    --mat-size: 28px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-32 {
+    --mat-size: 32px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-36 {
+    --mat-size: 36px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-40 {
+    --mat-size: 40px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-44 {
+    --mat-size: 44px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-48 {
+    --mat-size: 48px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-52 {
+    --mat-size: 52px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-56 {
+    --mat-size: 56px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-60 {
+    --mat-size: 60px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fs-64 {
+    --mat-size: 64px
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fw-100 {
+    --mat-wght: 100
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fw-200 {
+    --mat-wght: 200
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fw-300 {
+    --mat-wght: 300
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fw-400 {
+    --mat-wght: 400
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fw-500 {
+    --mat-wght: 500
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fw-600 {
+    --mat-wght: 600
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.fw-700 {
+    --mat-wght: 700
+  }
+  .widget-container-wrapper--5ef9b197c865f .mat-icon.solid {
+    --mat-fill: 1
+  }

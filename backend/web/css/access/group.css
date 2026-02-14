@@ -1,0 +1,113 @@
+.accesses {
+    width: 950px;
+    margin: 30px;
+}
+
+.accesses .accesses__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.accesses .accesses__header .header__block {
+    font-size: 31px;
+}
+
+.accesses .accesses__header span {
+    width: 310px;
+    height: 1px;
+    background: rgb(207, 205, 205);
+}
+
+.accesses .accesses__union {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.accesses .accesses__union .accesses__box {
+    width: 45%;
+}
+
+.accesses .accesses__union .accesses__box .accesses__name {
+    font-size: 25px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: align-items;
+}
+
+.accesses .accesses__union .accesses__box .accesses__name svg {
+    width: 40px;
+    height: 40px;
+    margin-top: -8px;
+    margin-right: 5px;
+}
+
+.accesses .accesses__union .accesses__box .accesses__items {
+    margin-bottom: 15px;
+}
+
+.accesses .accesses__union .accesses__box .accesses__checkbox .checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 5px;
+    padding-right: 0;
+    margin-bottom: 20px;
+}
+
+.accesses .accesses__union .accesses__box .accesses__checkbox .checkbox .badge {
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 20px;
+    color: #000000;
+    background: initial;
+    padding: initial;
+}
+
+.accesses .accesses__union .accesses__box .accesses__checkbox .checkbox .toggler-wrapper {
+    display: block;
+    width: 45px;
+    height: 25px;
+    cursor: pointer;
+    position: relative;
+}
+
+.accesses .accesses__union .accesses__box .accesses__checkbox .checkbox .toggler-wrapper input[type=checkbox] {
+    display: none;
+}
+
+.accesses .accesses__union .accesses__box .accesses__checkbox .checkbox .toggler-wrapper input[type=checkbox]:checked+.toggler-slider {
+    background-color: #26867a;
+}
+
+.accesses .accesses__union .accesses__box .accesses__checkbox .checkbox .toggler-wrapper .toggler-slider {
+    background-color: #ccc;
+    position: absolute;
+    border-radius: 100px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: all 300ms ease;
+}
+
+.accesses .accesses__union .accesses__box .accesses__checkbox .checkbox .toggler-wrapper .toggler-knob {
+    position: absolute;
+    transition: all 300ms ease;
+}
+
+.accesses .accesses__union .accesses__box .accesses__checkbox .checkbox .toggler-wrapper.style-1 input[type=checkbox]:checked+.toggler-slider .toggler-knob {
+    left: calc(100% - 19px - 3px);
+}
+
+.accesses .accesses__union .accesses__box .accesses__checkbox .checkbox .toggler-wrapper.style-1 .toggler-knob {
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    left: 3px;
+    top: 3px;
+    background-color: #fff;
+}

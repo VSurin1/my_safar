@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 593 703">
+  <defs>
+    <linearGradient id="c" x1=".913" x2=".247" y1=".189" y2=".692" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff7d0" stop-opacity=".098"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="d" x1="1.725" x2=".026" y1="-.72" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#dbaebc"/>
+      <stop offset=".525" stop-color="#d4c9e0"/>
+      <stop offset=".914" stop-color="#6c92f0"/>
+      <stop offset="1" stop-color="#5690ff"/>
+    </linearGradient>
+    <linearGradient id="f" x1="-.569" x2=".722" y1=".142" y2=".297" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#cfe0ff"/>
+      <stop offset="1" stop-color="#5d90fa"/>
+    </linearGradient>
+    <linearGradient id="g" x1="-.222" x2="1.365" y1=".202" y2=".599" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e6f0ff"/>
+      <stop offset="1" stop-color="#5690ff"/>
+    </linearGradient>
+    <linearGradient id="h" x1="1.239" x2=".252" y1=".062" y2=".621" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#5f5eab"/>
+      <stop offset="1" stop-color="#e5a6c1"/>
+    </linearGradient>
+    <linearGradient id="a" x1=".493" x2=".54" y1=".211" y2=".798" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#cfe0ff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="i" x1=".847" x2=".5" y1="-.051" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#eef5ff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="j" x1=".815" x2=".274" y1=".229" y2=".535" xlink:href="#a"/>
+    <linearGradient id="l" x1=".5" x2=".5" y1=".256" y2=".853" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#004bd6" stop-opacity=".376"/>
+      <stop offset="1" stop-color="#387dff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="m" x1=".5" x2=".5" y1=".417" y2=".928" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <radialGradient id="e" cx=".307" cy=".194" r=".576" gradientTransform="rotate(49.18 .1552 .2843)" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fffbe5" stop-opacity=".502"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="k" cx=".512" cy=".799" r=".772" gradientTransform="matrix(.11 -.994 1.137 .125 -.453 1.208)" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".557" stop-color="#fff" stop-opacity=".706"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="b">
+      <path d="M0 0h593v703H0z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#b)">
+    <path fill="#fff" d="M0 0h593v703H0z"/>
+    <path fill="url(#c)" d="M0 0h688v697H0z" data-name="Path 23723" transform="translate(444 -10)"/>
+    <path fill="url(#d)" d="M0 0h1242.066v696.43H0z" data-name="Path 9510" transform="translate(-142.461 -17.584)"/>
+    <g data-name="Group 10748" transform="translate(524.142 108.785)">
+      <circle cx="1.394" cy="1.394" r="1.394" fill="rgba(255,255,255,0.38)" data-name="Ellipse 1995" transform="translate(0 37.95)"/>
+      <circle cx="1.394" cy="1.394" r="1.394" fill="rgba(255,255,255,0.38)" data-name="Ellipse 1996" transform="translate(113.838 68.238)"/>
+      <circle cx="2.395" cy="2.395" r="2.395" fill="rgba(255,255,255,0.38)" data-name="Ellipse 1997" transform="translate(8.443)"/>
+      <circle cx="2.395" cy="2.395" r="2.395" fill="rgba(255,248,216,0.76)" data-name="Ellipse 1998" transform="translate(43.905 111.475)"/>
+      <circle cx="1.394" cy="1.394" r="1.394" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2000" transform="translate(396.716 50.838)"/>
+      <circle cx="1.394" cy="1.394" r="1.394" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2001" transform="translate(250.893 43.642)"/>
+      <circle cx="1.394" cy="1.394" r="1.394" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2002" transform="translate(140.899 1.476)"/>
+      <circle cx="2.395" cy="2.395" r="2.395" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2003" transform="translate(333.674 63.2)"/>
+      <circle cx="2.395" cy="2.395" r="2.395" fill="rgba(255,248,216,0.51)" data-name="Ellipse 2004" transform="translate(263.892 7.167)"/>
+      <circle cx="2.395" cy="2.395" r="2.395" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2005" transform="translate(169.833 76.717)"/>
+      <circle cx="1.394" cy="1.394" r="1.394" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2011" transform="translate(384.106 14.077)"/>
+      <circle cx="1.726" cy="1.726" r="1.726" fill="rgba(255,248,216,0.76)" data-name="Ellipse 2241" transform="translate(134.13 211.726)"/>
+    </g>
+    <path fill="#9179b3" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" stroke-width="1.00014" d="M525.5197 312.796c10.0665-31.147 17.2377-68.6788 26.0947-102.6641 2.0664-7.8984 5.3428-15.6954 8.7382-18.4959 8.1376-6.6912 16.8191-9.2805 25.0209-15.7298a48.094 48.094 0 0014.721-18.8416c7.6625-17.1672 14.2302-37.6527 21.6085-55.8264 2.3358-5.7583 5.7844-12.4289 8.7285-12.0618 12.4014 1.4567 24.849 3.8668 37.161 8.84 9.7699 3.9441 19.3007 12.7177 29.013 18.3302 7.2238 4.1665 13.816 9.594 18.3566 27.0299 3.78 14.59 8.8347 27.3117 12.0909 42.5648 5.7376 26.7102 15.2816 36.4348 25.2626 45.6768 13.1785 12.2256 19.305 14.7372 32.3818 27.7987 2.5965 2.5766 14.0247 23.7535 15.91 29.7382 12.7573 39.8147 18.5962 52.4191 31.3023 89.69s16.0619 47.6167 17.3953 54.444c-116.611 1.9824-242.0563-10.9643-359.4673-8.9684l-.3209-18.878c12.1847-30.4688 25.1688-59.1638 36.0029-92.6466z"/>
+    <path fill="rgba(255,251,229,0.03)" d="M247.918 130.03c0-66.84 53.893-121.025 120.373-121.025S488.663 63.19 488.663 130.03s-53.892 121.024-120.372 121.024-120.373-54.185-120.373-121.024z" data-name="Intersection 36"/>
+    <path fill="url(#e)" d="M0 105.671C0 47.311 47.019 0 105.019 0s105.019 47.311 105.019 105.671-47.019 105.67-105.019 105.67S0 164.031 0 105.671z" data-name="Intersection 37" transform="translate(263.271 24.359)"/>
+    <path fill="url(#f)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" d="M177.076 259.371c-10.78-1.3-21.586-3.343-32.236-7.382-8.453-3.2-16.622-10.169-25-14.673-6.23-3.343-11.891-7.661-15.588-21.312-3.076-11.422-7.29-21.4-9.9-33.339-4.6-20.894-12.769-28.6-21.326-35.938-11.3-9.7-22.645-19.038-33.839-29.392-2.222-2.044-4.033-7.522-5.583-12.213Q17.824 58.318 2.275 11.143C1.448 8.636 1.06 5.339 0 0h257.085v133.158c-3.127 11.1-6.229 22.269-9.567 32.977-1.913 6.129-4.885 12.165-7.884 14.3-7.186 5.108-14.786 7.011-22.024 11.933a38.745 38.745 0 00-13.11 14.488c-6.928 13.28-12.951 29.16-19.647 43.229-2.055 4.322-5.034 9.3-7.547 9.3a1.844 1.844 0 01-.23-.014z" data-name="Intersection 12" transform="rotate(180 330.633 217.6705)"/>
+    <path fill="url(#g)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" d="M0 260.684c.959-5.4 1.31-8.728 2.058-11.263q14.1-47.654 28.346-94.979c1.4-4.74 3.041-10.277 5.052-12.342 10.127-10.465 20.394-19.9 30.615-29.7 7.742-7.415 15.132-15.2 19.3-36.321 2.362-12.061 6.175-22.149 8.958-33.693 3.345-13.8 8.466-18.161 14.1-21.54 7.577-4.557 14.971-11.596 22.615-14.834A100.4 100.4 0 01151.278 0c-1.408 6.269-2.051 16.876 2.565 32.321 8.1 27.117 8.1 39.409 8.1 39.409s-5.1-3.428-15.03 13.886-20.942 27.436-24.7 55.371 9.683 56.371 9.683 56.371-4.7 38.094-7.818 63.325z" data-name="Intersection 13" transform="translate(332.057 175.18)"/>
+    <path fill="url(#h)" stroke="rgba(0,0,0,0)" stroke-miterlimit="10" d="M366.136 60.116c-12.368 43.759-37.215 15.484-62.93 55.031s-36.623 100.418-39.93 103.153c-7.924 6.55-15.359 19.8-23.34 26.109a47.717 47.717 0 00-14.451 18.577c-7.639 17.029-14.28 37.393-21.662 55.435-2.337 5.716-5.652 14.4-8.473 13.981-11.886-1.667-23.906-6.36-35.649-11.54-9.32-4.109-18.327-13.04-27.562-18.816-6.869-4.287-13.111-9.825-17.187-27.33-3.392-14.648-8.038-27.449-10.917-42.752-5.074-26.794-14.08-36.679-23.515-46.086-12.456-12.445-24.968-24.413-37.31-37.691-2.451-2.62-4.446-9.646-6.157-15.66Q19.653 72.511 2.508 12.016C1.6 8.8 1.169 4.573 0-2.275h391.042c-12.199 30.248-12.542 18.632-24.906 62.391z" data-name="Path" transform="rotate(180 422.881 213.184)"/>
+    <path fill="url(#a)" d="M5144.457 1402.057s-147.859 11.625-176.949-29.7-84.061-62.885-87.67-90.547 172.975-151.352 60.582-148.983-235.346 59.9-343.256 52.2-180.752-1-291.546-6.79-159.113 27.074-233.71 30.335-146.073-23.545-146.073-23.545v288.463l1245.853-.651z" data-name="Path 9543" transform="translate(-4070.263 -794.545)"/>
+    <path fill="url(#i)" d="M0 349.986V309.28c118.838-5.618 299.257-22.143 375.283-70.651 118.055-75.325-87.277-102.645 29.034-142.5 71.548-24.514 172.04-20.768 268.377-17.021 60.274 2.343 118.921 4.687 167.836.11 127.1-11.893 68.528-27.825 68.99-52.4S1211.2 0 1211.2 0h30.845v26.565c-30.9-.507-115.874-.549-140.307 13.541-30.047 17.327 50.908 3.665 39.651 39.114s-184.489 59.516-97.38 107.18c34.484 18.869 118.138 42.909 198.039 71.616v91.969z" data-name="Intersection 33" transform="translate(-144.035 330.928)"/>
+    <path fill="url(#j)" d="M50 349.986H0V309.28c34.019-1.608 67.018-3.824 98.082-6.588 38.247-3.4 73.781-7.66 105.615-12.654 17.968-2.819 35.049-5.921 50.769-9.219 16.872-3.54 32.624-7.4 46.818-11.477a398.184 398.184 0 0040.916-13.981 210.6 210.6 0 0033.079-16.732 164.138 164.138 0 0016.921-12.221 87.861 87.861 0 0011.5-11.38 48.315 48.315 0 006.771-10.6 31.347 31.347 0 002.721-9.891 27.943 27.943 0 00-.111-6.322 31.009 31.009 0 00-1.443-6.045 44.923 44.923 0 00-6.038-11.337c-5.144-7.25-12.072-13.842-18.771-20.218-5.652-5.379-10.991-10.46-14.674-15.418a27.44 27.44 0 01-4.1-7.35 13.161 13.161 0 01-.545-7.242 14.791 14.791 0 012.985-5.989 31.117 31.117 0 016.734-6.037 75.316 75.316 0 0111.076-6.141 170.364 170.364 0 0116.012-6.3A291.306 291.306 0 01440.5 86.47c12.2-2.479 25.579-4.517 39.777-6.058 24.981-2.711 53.483-4.029 87.134-4.029 35.133 0 72.4 1.449 105.281 2.728l1.728.067h.01c35.175 1.368 68.4 2.66 100.241 2.66 25.493 0 47.036-.856 65.859-2.617 28.115-2.631 48.171-5.552 61.313-8.93a62.486 62.486 0 0014.064-5.054c3.081-1.682 5.045-3.482 6-5.5 1-2.1.912-4.41-.267-7.265a49.5 49.5 0 00-4.746-8.048 69.619 69.619 0 01-5.076-8.385 20.253 20.253 0 01-2.3-9.211c.028-1.5 1.194-2.961 3.464-4.351a41.409 41.409 0 019.631-3.857c7.849-2.288 19.369-4.424 34.237-6.35 25.05-3.249 59.929-5.963 103.685-8.07 21.486-1.036 56.9-2.478 103.595-3.461C1191.912.15 1211.018 0 1211.2 0h30.845v16.4c-44.229.988-107.931 3.008-160.246 7.028-61.548 4.73-92.833 11.073-92.983 18.854a19.74 19.74 0 002.376 9.211 69.207 69.207 0 005.235 8.379v.007a49.751 49.751 0 014.871 7.982c1.221 2.834 1.337 5.125.361 7.212-.952 2.037-2.947 3.849-6.1 5.541A64.567 64.567 0 01981.1 85.7c-13.561 3.4-34.329 6.337-63.49 8.981-19.427 1.761-41.664 2.617-67.981 2.617-32.869 0-67.158-1.292-103.461-2.66l-1.8-.068c-33.938-1.279-72.4-2.728-108.673-2.728-34.739 0-64.159 1.318-89.94 4.029-14.655 1.541-28.468 3.579-41.057 6.058a308.434 308.434 0 00-37.35 9.663c-6.322 2.1-11.9 4.228-16.593 6.33a78.012 78.012 0 00-11.453 6.17 31.446 31.446 0 00-6.934 6.065 14.481 14.481 0 00-3.037 6.017 12.842 12.842 0 00.618 7.214 27.459 27.459 0 004.242 7.323c3.8 4.94 9.289 10 15.1 15.36 6.9 6.364 14.037 12.942 19.344 20.174a44.611 44.611 0 016.239 11.31 30.275 30.275 0 011.5 6.029 27.1 27.1 0 01.137 6.305 30.5 30.5 0 01-2.78 9.912 47.965 47.965 0 01-6.977 10.627 89.158 89.158 0 01-11.883 11.408 169.2 169.2 0 01-17.5 12.253 220.163 220.163 0 01-34.144 16.733 420.275 420.275 0 01-42.235 13.978c-14.65 4.075-30.91 7.936-48.326 11.477-16.227 3.3-33.859 6.4-52.4 9.219-32.858 4.994-69.536 9.251-109.016 12.654-32.058 2.761-66.12 4.977-101.25 6.586v25.249z" data-name="Subtraction 71" transform="translate(-144.035 330.928)"/>
+    <g data-name="Group 10748" transform="translate(-79.87 80.108)">
+      <circle cx="2.269" cy="2.269" r="2.269" fill="rgba(255,255,255,0.38)" data-name="Ellipse 1995" transform="translate(0 61.763)"/>
+      <circle cx="2.269" cy="2.269" r="2.269" fill="rgba(255,255,255,0.38)" data-name="Ellipse 1996" transform="translate(185.272 53.14)"/>
+      <circle cx="3.897" cy="3.897" r="3.897" fill="rgba(255,255,255,0.38)" data-name="Ellipse 1997" transform="translate(13.741)"/>
+      <circle cx="3.897" cy="3.897" r="3.897" fill="rgba(255,248,216,0.76)" data-name="Ellipse 1998" transform="translate(71.456 85.911)"/>
+      <circle cx="2.269" cy="2.269" r="2.269" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2000" transform="translate(645.656 39.589)"/>
+      <circle cx="2.269" cy="2.269" r="2.269" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2001" transform="translate(408.329 33.986)"/>
+      <circle cx="2.269" cy="2.269" r="2.269" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2002" transform="translate(229.314 2.402)"/>
+      <circle cx="3.897" cy="3.897" r="3.897" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2003" transform="translate(543.054 48.706)"/>
+      <circle cx="3.897" cy="3.897" r="3.897" fill="rgba(255,248,216,0.51)" data-name="Ellipse 2004" transform="translate(429.484 11.664)"/>
+      <circle cx="3.897" cy="3.897" r="3.897" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2005" transform="translate(276.403 59.123)"/>
+      <circle cx="2.269" cy="2.269" r="2.269" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2011" transform="translate(625.133 22.91)"/>
+      <circle cx="2.809" cy="2.809" r="2.809" fill="rgba(255,248,216,0.76)" data-name="Ellipse 2241" transform="translate(218.297 164.316)"/>
+    </g>
+    <g fill="rgba(255,255,255,0.38)" data-name="Group 10749" transform="translate(401.988 64.88)">
+      <circle cx="1.399" cy="1.399" r="1.399" data-name="Ellipse 1995" transform="translate(0 38.081)"/>
+      <circle cx="1.399" cy="1.399" r="1.399" data-name="Ellipse 1996" transform="translate(114.23 68.473)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" data-name="Ellipse 1997" transform="translate(8.472)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" data-name="Ellipse 1998" transform="translate(44.057 111.859)"/>
+      <circle cx="1.399" cy="1.399" r="1.399" data-name="Ellipse 2000" transform="translate(398.083 51.013)"/>
+      <circle cx="1.399" cy="1.399" r="1.399" data-name="Ellipse 2001" transform="translate(251.758 43.792)"/>
+      <circle cx="1.399" cy="1.399" r="1.399" data-name="Ellipse 2002" transform="translate(141.385 1.481)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" data-name="Ellipse 2003" transform="translate(334.823 63.418)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" data-name="Ellipse 2004" transform="translate(264.801 7.191)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" data-name="Ellipse 2005" transform="translate(170.418 76.981)"/>
+      <circle cx="1.399" cy="1.399" r="1.399" data-name="Ellipse 2011" transform="translate(385.429 14.125)"/>
+    </g>
+    <g data-name="Group 10750" transform="translate(80.024 116.694)">
+      <circle cx="1.399" cy="1.399" r="1.399" fill="rgba(255,255,255,0.38)" data-name="Ellipse 1995" transform="translate(0 38.081)"/>
+      <circle cx="4.118" cy="4.118" r="4.118" fill="rgba(255,248,216,0.38)" data-name="Ellipse 1996" transform="translate(114.23 68.473)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" fill="rgba(255,255,255,0.38)" data-name="Ellipse 1997" transform="translate(8.472)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" fill="rgba(255,255,255,0.38)" data-name="Ellipse 1998" transform="translate(44.057 111.859)"/>
+      <circle cx="1.399" cy="1.399" r="1.399" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2000" transform="translate(398.083 51.013)"/>
+      <circle cx="1.399" cy="1.399" r="1.399" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2001" transform="translate(251.758 43.792)"/>
+      <circle cx="1.399" cy="1.399" r="1.399" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2002" transform="translate(141.385 1.481)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2003" transform="translate(334.823 63.418)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2004" transform="translate(264.801 7.191)"/>
+      <circle cx="2.403" cy="2.403" r="2.403" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2005" transform="translate(170.418 76.981)"/>
+      <circle cx="1.399" cy="1.399" r="1.399" fill="rgba(255,255,255,0.38)" data-name="Ellipse 2011" transform="translate(385.429 14.125)"/>
+    </g>
+    <g data-name="Group 6188">
+      <path fill="#2f41b2" d="M616.402 100.57l-24.158-18.234-.373.559 25.439 20.977z" data-name="Path 7775"/>
+    </g>
+    <path fill="url(#k)" d="M0 0h663.699v758.976H0z" data-name="Rectangle 9563" transform="rotate(90 317.1445 299.6745)"/>
+    <path fill="url(#l)" d="M0 0h737v174H0z" data-name="Colors/White/Shadow background" transform="translate(-61)"/>
+    <path fill="url(#c)" d="M411.981 908.55l1023.027-807.4-183.74 161.085-589.442 666.727zm-97.733-103.614L1423.682 51.788l-12.564 12.559-1004 808.55zm-51.588-12.519L1371.955 39.04l6.161 9.921L268.821 802.338zm-33.741-149.849L1312.269 34.1l15.659-6.6L251.6 758.178zm-89.711-130.263l922.567-382.883L1310.505 0 0 739.875z" data-name="Subtraction 74" transform="translate(-150.168 -97.587)"/>
+    <path fill="url(#m)" d="M0 0h1244v208H0z" data-name="Rectangle 9633" transform="translate(-145 469)"/>
+  </g>
+</svg>

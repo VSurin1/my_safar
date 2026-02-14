@@ -1,0 +1,187 @@
+.manager {
+    display: grid;
+    grid-template-columns: 100%;
+}
+.chat-wrapper {
+    display: grid;
+    grid-template-columns: 424px calc(100% - 424px);
+}
+.card {
+    position: relative;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 0 solid rgba(0, 0, 0, .125);
+    border-radius: .25rem;
+}
+.card {
+    box-shadow: 0 0 1px rgba(0, 0, 0, .125), 0 1px 3px rgba(0, 0, 0, .2);
+    margin-bottom: 1rem;
+}
+.card-widget {
+    border: 0;
+    position: relative;
+}
+.widget-user .widget-user-header {
+    border-top-left-radius: .25rem;
+    border-top-right-radius: .25rem;
+    height: 135px;
+    padding: 1rem;
+    text-align: center;
+}
+.bg-info {
+    background-color: #17a2b8 !important;
+}
+.bg-info, .bg-info>a {
+    color: #fff !important;
+}
+.widget-user .widget-user-image {
+    left: 50%;
+    margin-left: -45px;
+    position: absolute;
+    top: 80px;
+}
+.widget-user .widget-user-username {
+    font-size: 25px;
+    font-weight: 300;
+    margin-bottom: 0;
+    margin-top: 0;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, .2);
+}
+.widget-user .widget-user-desc {
+    margin-top: 0;
+}
+.img-circle {
+    border-radius: 50%;
+}
+.elevation-2 {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .16), 0 3px 6px rgba(0, 0, 0, .23) !important;
+}
+.widget-user .widget-user-image>img {
+    border: 3px solid #fff;
+    height: auto;
+    width: 90px;
+}
+.card-footer {
+    padding: 1.25rem 1.75rem;
+    background-color: rgba(0, 0, 0, .03);
+    border-top: 0 solid rgba(0, 0, 0, .125);
+}
+.widget-user .card-footer {
+    padding-top: 50px;
+}
+.border-right {
+    border-right: 1px solid #dee2e6 !important;
+}
+.messenger-index .content-header {
+    padding: 0;
+}
+.messenger-index .main-title {
+    margin-top: 0;
+}
+.messenger-index .card-primary.card-outline {
+    border-top: 3px solid #007bff;
+}
+.messenger-index .direct-chat-text {
+    border-radius: .5rem;
+    background: #d2d6de;
+    border: 1px solid #d2d6de;
+    color: #444;
+    margin: 5px 0 0 50px;
+    padding: 7px 10px;
+    position: relative;
+    font-size: 1.5rem;
+}
+.messenger-index .right .direct-chat-text {
+    margin-left: 0;
+    margin-right: 50px;
+}
+.messenger-index .direct-chat-primary .right>.direct-chat-text {
+    background: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+.messenger-index .direct-chat-primary .right>.direct-chat-text::after,
+.messenger-index .direct-chat-primary .right>.direct-chat-text::before {
+    border-left-color: #007bff;
+}
+.messenger-index .input-group {
+    position: relative;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+    width: 100%;
+}
+.messenger-index .input-group-append, .input-group-prepend {
+    display: -ms-flexbox;
+    display: flex;
+}
+.messenger-index .input-group-append .btn, .input-group-prepend .btn {
+    position: relative;
+    z-index: 2;
+}
+.messenger-index .btn-primary {
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+    box-shadow: none;
+}
+.messenger-index .btn-primary:hover {
+    color: #fff;
+    background-color: #0069d9;
+    border-color: #0062cc;
+}
+.messenger-index .input-group>.input-group-append>.btn {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.messenger-index .form-control {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding: .375rem .75rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #495057;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    border-radius: .25rem;
+    box-shadow: inset 0 0 0 transparent;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+.messenger-index .input-group>.custom-file, .input-group>.custom-select, .input-group>.form-control, .input-group>.form-control-plaintext {
+    position: relative;
+    -ms-flex: 1 1 0%;
+    flex: 1 1 0%;
+    min-width: 0;
+    margin-bottom: 0;
+}
+.messenger-index .form-control:focus {
+    color: #495057;
+    background-color: #fff;
+    border-color: #80bdff;
+    outline: 0;
+}
+.messenger-index .input-group>.form-control:focus {
+    z-index: 3;
+}
+.messenger-index .widget-user .widget-user-username {
+    font-size: 25px;
+    font-weight: 300;
+    margin-bottom: 0;
+    margin-top: 0;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, .2);
+}
+.messenger-index .widget-user .widget-user-desc {
+    font-size: 21px;
+}

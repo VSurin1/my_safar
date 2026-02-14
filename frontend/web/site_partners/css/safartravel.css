@@ -1,0 +1,8 @@
+.rebrand .header {
+    background-color: #02975e !important;
+    border: none;
+}
+
+.logo__image-ibg img {
+    object-fit: contain !important;
+}

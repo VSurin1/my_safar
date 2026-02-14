@@ -1,0 +1,3 @@
+User-Agent: *
+
+Sitemap: https://kupitur24.ru/sitemap.xml

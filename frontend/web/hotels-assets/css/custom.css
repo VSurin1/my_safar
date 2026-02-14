@@ -1,0 +1,114 @@
+@import url('../../css/common/style.css');
+/*============================================================================================*/
+/* Your custom styles below */
+/*============================================================================================*/
+.page-item.active .page-link {
+    background-color: #2575bf !important;
+    border-color: #2575bf !important;
+    color: white !important;
+}
+
+.page-link {
+    color: #2575bf !important;
+}
+
+.big-desc {
+
+}
+
+.lead p{
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+a {
+    color: #104050;
+}
+
+.item-near-div p{
+    margin-bottom: 0 !important;
+}
+
+.block__personal-data,
+.block__offerta {
+    display: flex;
+    justify-content: end;
+    padding: 21px 0 0px 0;
+    flex-direction: column;
+    align-items: end;
+}
+
+.block__offerta {
+    padding: 10px 0 0 0;
+}
+
+.block__personal-main,
+.block__offerta-main {
+    display: flex;
+    gap: 5px;
+}
+
+.block__personal-error,
+.block__offerta-error {
+    font-size: 12px;
+    color: red;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.block__personal-data label,
+.block__offerta label {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.block__personal-data .btn__for-personal-data,
+.block__offerta .btn__for-offerta {
+    color: var(--red-color);
+}
+
+.block__personal-data .btn__for-personal-data:hover,
+.block__offerta .btn__for-offerta:hover {
+    color: var(--red-color);
+    opacity: 0.8;
+}
+
+#checkbox__personal-data,
+#checkbox__offerta {
+    accent-color: var(--red-color);
+}
+
+/* Стили для доп услуги поезда на странице отелей */
+#bookingform .additional-service_train-form-to .form-group,
+#bookingform .additional-service_train-form-return .form-group {
+    margin-bottom: 0;
+}
+#bookingform .additional-service_train-form-to .checkbox_service_train_is_return {
+    appearance: auto;
+}
+@media (max-width: 1400px) {
+    #bookingform .additional-service_train-form-to .form-group:not(.service_form_train_checkbox),
+    #bookingform .additional-service_train-form-return .form-group {
+        width: 49%;
+    }
+    #bookingform .additional-service_train-form-to .form-group input:not(.checkbox_service_train_is_return),
+    #bookingform .additional-service_train-form-return .form-group input {
+        width: 100%;
+    }
+    #bookingform .additional-service_train-form-to .form-group .select2-container,
+    #bookingform .additional-service_train-form-return .form-group .select2-container {
+        width: 100% !important;
+    }
+    #bookingform .additional-service_train-form-to .form-group .select2-container .select2-selection--single .select2-selection__rendered,
+    #bookingform .additional-service_train-form-return .form-group .select2-container .select2-selection--single .select2-selection__rendered {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+@media (max-width: 1024px) {
+    #bookingform .additional-service_train-form-to .form-group:not(.service_form_train_checkbox),
+    #bookingform .additional-service_train-form-return .form-group {
+        width: 100%;
+    }
+}

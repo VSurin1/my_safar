@@ -1,0 +1,233 @@
+.schedule {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.schedule__notification {
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.notification__price {
+    color: #636363;
+    font-size: 12px;
+    text-align: right;
+    padding-right: 10px;
+}
+
+.schedule__block {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.schedule__line_1 {
+    position: absolute;
+    left: 0;
+    top: 20px;
+    width: 100%;
+    height: 1px;
+    background: #ccc;
+}
+
+.schedule__line_2 {
+    position: absolute;
+    left: 0;
+    top: 40px;
+    width: 100%;
+    height: 1px;
+    background: #ccc;
+}
+
+.schedule__line_3 {
+    position: absolute;
+    left: 0;
+    top: 60px;
+    width: 100%;
+    height: 1px;
+    background: #ccc;
+}
+
+.schedule__line_4 {
+    position: absolute;
+    left: 0;
+    top: 80px;
+    width: 100%;
+    height: 1px;
+    background: #ccc;
+}
+
+.schedule__box {
+    width: 100%;
+    border: 1px #ccc solid;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.schedule__day {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    border-right: 1px solid #ccc;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.day__name {
+    position: absolute;
+    transform: translateX(-50%);
+    left: 50%;
+    text-align: center;
+    bottom: -17px;
+    font-size: 9px;
+    width: 100%;
+    color: #000;
+}
+
+.day__line {
+    position: relative;
+    width: 9px;
+    background: var(--main-background-color-second-opacity);
+    cursor: pointer;
+    margin: 0px 2px;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+}
+
+.day__line:hover .line__box {
+    opacity: 1;
+    visibility: visible;
+}
+
+.line__box {
+    position: absolute;
+    right: -214px;
+    top: -75px;
+    width: 230px;
+    background: #f8f8f8;
+    border: 1px #ccc solid;
+    border-radius: 7px;
+    padding: 10px;
+    padding-top: 12px;
+    z-index: 1;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.line__box:after {
+    position: absolute;
+    content: '';
+    left: 3px;
+    bottom: -16px;
+    transform: rotate(270deg);
+    border: 8px solid transparent;
+    border-right: 8px solid #cccccc;
+}
+
+.line__box_union {
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.line__name {
+    color: #000;
+    font-size: 13.8px;
+    line-height: 17px;
+    width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.line__price {
+    font-size: 14px;
+    line-height: 21px;
+    color: var(--main-background-color-second-opacity);
+    font-weight: 600;
+}
+
+.line__night {
+    font-size: 14px;
+    line-height: 21px;
+    color: #000000;
+    margin-left: 21px;
+    font-weight: 600;
+}
+
+.graphic__title {
+    padding: 15px 0;
+    padding-bottom: 12px;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+@media (max-width: 1280px) {
+    .day__line {
+        width: 7px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .schedule__day a.day__line:nth-child(n+8) {
+        display: none;
+    }
+
+    .day__line {
+        width: 5px;
+    }
+}
+
+@media (max-width: 768px) {
+    .functionBox .priceBlock .price {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .day__line {
+        width: 4px;
+    }
+
+    .schedule__day a.day__line:nth-child(n+7) {
+        display: none;
+    }
+}
+
+@media (max-width: 620px) {
+    .day__line {
+        width: 3px;
+    }
+
+    .schedule__day a.day__line:nth-child(n+6) {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .schedule__day a.day__line:nth-child(n+5) {
+        display: none;
+    }
+}
+
+@media (max-width: 420px) {
+    .graphic__title {
+        text-align: center;
+        padding: 15px 10px;
+    }
+
+    .functionBox .priceBlock .price .price__title {
+        margin-left: 40px !important;
+    }
+}

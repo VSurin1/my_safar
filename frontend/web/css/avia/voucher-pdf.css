@@ -1,0 +1,77 @@
+body {
+    font-family: Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+.ticket {
+    width: 1000px;
+    margin: 50px auto;
+    border-radius: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+.ticket-header {
+    background-color: #f0f0f0;
+    color: #fff;
+    padding: 20px 20px;
+    text-align: center;
+    border-bottom: 2px solid #acacac;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ticket-header h2 {
+    color: #414141;
+}
+.ticket-header img {
+    height: 25px;
+    object-fit: contain;
+}
+.ticket-header-item.first,
+.ticket-header-item.last {
+    width: 153px;
+}
+.voucher-agent-photo {
+    position: absolute;
+    left: 25px;
+    top: 30px;
+}
+.voucher-logo {
+    position: absolute;
+    right: 25px;
+    top: 30px;
+}
+.flight-details {
+    padding: 20px;
+}
+.flight-details table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.flight-details th, .flight-details td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+.ticket-footer {
+    background-color: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid #ddd;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.ticket-footer p {
+    margin: 0;
+}
+.decorative-line {
+    border-bottom: 2px dashed #ccc;
+}
+.decorative-line.last {
+    border-bottom: 2px dashed #ccc;
+    margin-bottom: 20px;
+}
