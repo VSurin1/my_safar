@@ -76,7 +76,7 @@ class OrderTransactionsController extends Controller
         $model = VisaOrder::findOne($orderId);
 
         $price = $model->price * $model->people_count;
-        $priceWithSale = $model->fullPrice - (float)$model->getPriceAdditionalService() ;
+        $priceWithSale = $model->fullPrice - (float) $model->getPriceAdditionalService();
         $discount_percent = (($price - $priceWithSale) / $price) * 100;
         $discount_percent = round($discount_percent, 2);
         $priceSale = $price - ($model->fullPrice - $model->getPriceAdditionalService());
@@ -87,7 +87,7 @@ class OrderTransactionsController extends Controller
 
         return [
             'title' => $model->visaView->title,
-            'price_catalog' => $price. '$',
+            'price_catalog' => $price . '$',
             'price_all' => $priceWithSale . '$',
             'price_paid' => $priceWithSale . '$',
             'title_discount' => $model->visaView->title,
@@ -110,20 +110,20 @@ class OrderTransactionsController extends Controller
         $totalAmount = $orderInvoiceForPay->number == 1 ? $orderInvoiceForPay->total_amount : $orderInvoiceForPay->amount;
 
         $orderInvoiceAllForPaid = $model->orderInvoiceAllForPaid;
-        $prepayment = array_sum(array_map(function($item) {
+        $prepayment = array_sum(array_map(function ($item) {
             return $item->status === OrderInvoices::STATUS_CONFIRMED ? $item->amount : 0;
-        }, (array)$orderInvoiceAllForPaid));
+        }, (array) $orderInvoiceAllForPaid));
 
         $pricePaid = $prepayment === 0 ? $totalAmount : $totalAmount - $prepayment;
         $pricePaid = $this->amountFormated($pricePaid);
 
         $prepayment = $this->amountFormated($prepayment);
-        $priceCatalog = $this->amountFormated($model->getPriceKgs());
-        $priceAll = $this->amountFormated($model->getPriceWithSaleKgs());
+        $priceCatalog = $this->amountFormated($model->getPriceUzs());
+        $priceAll = $this->amountFormated($model->getPriceWithSaleUzs());
 
-        $discountPercent = (($model->getPriceKgs() - $model->getPriceWithSaleKgs()) / $model->getPriceKgs()) * 100;
+        $discountPercent = (($model->getPriceUzs() - $model->getPriceWithSaleUzs()) / $model->getPriceUzs()) * 100;
 
-        $sale = $model->getPriceKgs() - $model->getPriceWithSaleKgs();
+        $sale = $model->getPriceUzs() - $model->getPriceWithSaleUzs();
         $sale = $this->amountFormated($sale);
 
         return [
@@ -142,15 +142,15 @@ class OrderTransactionsController extends Controller
 
     private function amountFormated($amount): string
     {
-        $result = CurrencyHelper::convertCurrency($amount, 'kgs', 'usd');
-        return $amount . " kgs <br> ($" . $result . ")";
+        $result = CurrencyHelper::convertCurrency($amount, 'uzs', 'usd');
+        return $amount . " uzs <br> ($" . $result . ")";
     }
 
     private function getTransferData($orderId): array
     {
         $model = TransferOrder::findOne($orderId);
 
-        $priceWithSale = $model->fullPrice - (float)$model->getPriceAdditionalService() ;
+        $priceWithSale = $model->fullPrice - (float) $model->getPriceAdditionalService();
         $discount_percent = (($model->price - $priceWithSale) / $model->price) * 100;
         $discount_percent = round($discount_percent, 2);
         $priceSale = $model->price - ($model->fullPrice - $model->getPriceAdditionalService());
@@ -187,9 +187,9 @@ class OrderTransactionsController extends Controller
 
         return [
             'title' => $title,
-            'price_catalog' => $model->price - (float)$model->getPriceAdditionalService() . '$',
-            'price_all' => $model->price - (float)$model->getPriceAdditionalService() . '$',
-            'price_paid' => $model->price - (float)$model->getPriceAdditionalService() . '$',
+            'price_catalog' => $model->price - (float) $model->getPriceAdditionalService() . '$',
+            'price_all' => $model->price - (float) $model->getPriceAdditionalService() . '$',
+            'price_paid' => $model->price - (float) $model->getPriceAdditionalService() . '$',
             'title_discount' => $title,
             'price_discount_percent' => '0%',
             'price_discount_usd' => '0$',
@@ -241,7 +241,7 @@ class OrderTransactionsController extends Controller
             'price_all' => $priceWithSale . '$',
             'price_paid' => $priceWithSale . '$',
             'title_discount' => $title,
-            'price_discount_percent' => $commissionPercentForAgent. '%',
+            'price_discount_percent' => $commissionPercentForAgent . '%',
             'price_discount_usd' => $commissionForAgent . '$',
             'price_discount_total_usd' => $commissionForAgent . '$',
             'status' => $status,

@@ -154,8 +154,8 @@ class Order extends ActiveRecord
                 ],
                 'value' => function ($event) {
                     return (
-                    !Yii::$app->user->isGuest
-                    && (Yii::$app->user->identity->isAgent() || Yii::$app->user->identity->isSubAgent())
+                        !Yii::$app->user->isGuest
+                        && (Yii::$app->user->identity->isAgent() || Yii::$app->user->identity->isSubAgent())
                         ? Yii::$app->user->identity->agentGeneralInformation->agent_percentage
                         : null
                     );
@@ -183,40 +183,47 @@ class Order extends ActiveRecord
             [['note'], 'string'],
             [
                 [
-                    'ticket_number', 'fast_order_disable', 'tour_core_id', 'status_is_changed', 'order_from_widget',
+                    'ticket_number',
+                    'fast_order_disable',
+                    'tour_core_id',
+                    'status_is_changed',
+                    'order_from_widget',
                     'prepayment_percentage',
                 ],
                 'integer'
             ],
-            ['prepayment_percentage', 'required', 'message' => Yii::t('app','Выберите пожалуйста процент оплаты')],
-            ['prepayment_percentage', function ($attribute) {
-                $allowedValues = [100, 70, 30];
+            ['prepayment_percentage', 'required', 'message' => Yii::t('app', 'Выберите пожалуйста процент оплаты')],
+            [
+                'prepayment_percentage',
+                function ($attribute) {
+                    $allowedValues = [100, 70, 30];
 
-                if (
-                    !empty(current(Yii::$app->basket->getFromAny())->data->tourModel->tourAirline)
-                    && current(Yii::$app->basket->getFromAny())->data->tourModel->tourCore->is_flight
-                ) {
-                    $tourAirline = current(Yii::$app->basket->getFromAny())->data->tourModel->tourAirline[0];
-                    $timeDeparture = $tourAirline->time_departure;
-                    $dayUntilDeparture = \common\helpers\DateHelper::getDaysUntil($timeDeparture);
+                    if (
+                        !empty(current(Yii::$app->basket->getFromAny())->data->tourModel->tourAirline)
+                        && current(Yii::$app->basket->getFromAny())->data->tourModel->tourCore->is_flight
+                    ) {
+                        $tourAirline = current(Yii::$app->basket->getFromAny())->data->tourModel->tourAirline[0];
+                        $timeDeparture = $tourAirline->time_departure;
+                        $dayUntilDeparture = \common\helpers\DateHelper::getDaysUntil($timeDeparture);
 
-                    if ($dayUntilDeparture >= 7) {
-                        $allowedValues = [100, 70, 30];
-                    } elseif ($dayUntilDeparture >= 5) {
-                        $allowedValues = [100, 70];
-                    } else {
-                        $allowedValues = [100];
+                        if ($dayUntilDeparture >= 7) {
+                            $allowedValues = [100, 70, 30];
+                        } elseif ($dayUntilDeparture >= 5) {
+                            $allowedValues = [100, 70];
+                        } else {
+                            $allowedValues = [100];
+                        }
+                    }
+
+                    if (!in_array($this->$attribute, $allowedValues)) {
+                        $this->addError($attribute, 'Error prepayment percentage');
                     }
                 }
-
-                if (!in_array($this->$attribute, $allowedValues)) {
-                    $this->addError($attribute, 'Error prepayment percentage');
-                }
-            }],
+            ],
             [['is_show_modal_success_order'], 'safe'],
             [['admin_price_with_sale', 'admin_price', 'admin_price_comment', 'admin_price_date'], 'required', 'on' => self::SCENARIO_ADMIN_CHANGE_PRICE],
             [['admin_price_with_sale', 'admin_price'], 'number'],
-            ['admin_price_comment',  'string', 'max' => 255],
+            ['admin_price_comment', 'string', 'max' => 255],
             ['admin_price_date', 'date', 'format' => 'php:Y-m-d H:i:s'],
         ];
     }
@@ -704,12 +711,14 @@ class Order extends ActiveRecord
      */
     public function cancel()
     {
-        if (in_array($this->status, [
-            Order::STATUS_WAIT_MODERATOR,
-            Order::STATUS_WAIT_PAID,
-            Order::STATUS_WAIT_CONFIRM_EMAIL,
-            Order::STATUS_CONFIRMED,
-        ])) {
+        if (
+            in_array($this->status, [
+                Order::STATUS_WAIT_MODERATOR,
+                Order::STATUS_WAIT_PAID,
+                Order::STATUS_WAIT_CONFIRM_EMAIL,
+                Order::STATUS_CONFIRMED,
+            ])
+        ) {
             $email = $this->user->email;
             $this->status = $this::STATUS_CANCEL;
             if (!$this->save(false)) {
@@ -875,9 +884,9 @@ class Order extends ActiveRecord
      */
     public function getCountUser()
     {
-        $countUser = (int)array_sum(ArrayHelper::getColumn($this->orderPackage, 'number_of_adults'));
-        $countUser += (int)array_sum(ArrayHelper::getColumn($this->orderPackage, 'number_of_children'));
-        $countUser += (int)array_sum(ArrayHelper::getColumn($this->orderPackage, 'number_of_baby'));
+        $countUser = (int) array_sum(ArrayHelper::getColumn($this->orderPackage, 'number_of_adults'));
+        $countUser += (int) array_sum(ArrayHelper::getColumn($this->orderPackage, 'number_of_children'));
+        $countUser += (int) array_sum(ArrayHelper::getColumn($this->orderPackage, 'number_of_baby'));
 
         return $countUser;
     }
@@ -1207,13 +1216,13 @@ class Order extends ActiveRecord
         $invoice->save();
     }
 
-    public function getPriceKgs()
+    public function getPriceUzs()
     {
-        return CurrencyHelper::convertCurrency($this->price, 'usd', 'kgs');
+        return CurrencyHelper::convertCurrency($this->price, 'usd', 'uzs');
     }
 
-    public function getPriceWithSaleKgs()
+    public function getPriceWithSaleUzs()
     {
-        return CurrencyHelper::convertCurrency($this->price_with_sale, 'usd', 'kgs');
+        return CurrencyHelper::convertCurrency($this->price_with_sale, 'usd', 'uzs');
     }
 }

@@ -4,6 +4,7 @@ namespace frontend\controllers\invoices;
 
 use common\models\Order;
 use common\models\OrderInvoices;
+use common\services\invoice\PdfInvoiceService;
 use common\services\telegram\TelegramNotificationService;
 use yii\base\InvalidConfigException;
 use yii\filters\VerbFilter;
@@ -41,6 +42,16 @@ class OrderInvoiceController extends Controller
     public function actionDownloadPaidInvoice(string $id, string $typeOrder)
     {
         $model = $this->getModel($id, $typeOrder, OrderInvoices::TYPE_FOR_PAY);
+
+        if ($model->type === OrderInvoices::TYPE_FOR_PAY && $model->amount_usd !== null) {
+            $pdf = new PdfInvoiceService();
+            $fileName = $pdf->generate($model, (float)$model->amount);
+
+            if ($model->file !== $fileName) {
+                $model->file = $fileName;
+                $model->save(false);
+            }
+        }
 
         $file =  Yii::getAlias('@frontend') . '/web/uploads/invoices/'. $model ->type_order .'/' . $id . '/' . $model->file;
 

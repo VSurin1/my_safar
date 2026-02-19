@@ -57,7 +57,7 @@ class OrderInvoiceController extends Controller
         $this->senQrGenerateTourist($order);
         return $this->redirect('/order/view?id=' . $orderId);
 
-//        $this->sendVoucher($order);
+        //        $this->sendVoucher($order);
     }
 
     /**
@@ -72,7 +72,7 @@ class OrderInvoiceController extends Controller
             return $this->redirect(Yii::$app->request->referrer);
         }
 
-        $paidAmount = (float)$post['OrderInvoices']['amount'];
+        $paidAmount = (float) $post['OrderInvoices']['amount'];
 
         if ($paidAmount <= 0) {
             Yii::$app->session->setFlash('error', 'Сумма оплаты должна быть больше нуля');
@@ -84,9 +84,9 @@ class OrderInvoiceController extends Controller
             $modelOrderInvoicesPaid = $this->getModel($objectId, $typeOrder, OrderInvoices::TYPE_PAID, $number);
 
             $totalAmount = $model->number == 1 ? $model->total_amount_usd : $model->amount_usd;
-            $totalAmount = CurrencyHelper::convertCurrency($totalAmount, 'usd', 'kgs');
+            $totalAmount = CurrencyHelper::convertCurrency($totalAmount, 'usd', 'uzs');
             $remainingAmount = $totalAmount - $paidAmount;
-            $paidAmountUsd = CurrencyHelper::convertCurrency($paidAmount, 'kgs', 'usd');
+            $paidAmountUsd = CurrencyHelper::convertCurrency($paidAmount, 'uzs', 'usd');
 
             if ($paidAmount > $totalAmount) {
                 Yii::$app->session->setFlash('error', 'Сумма оплаты превышает задолженность');
@@ -117,7 +117,7 @@ class OrderInvoiceController extends Controller
                         'type_order' => $model->type_order,
                         'number' => $model->number + 1,
                         'amount' => $remainingAmount,
-                        'amount_usd' => CurrencyHelper::convertCurrency($remainingAmount, 'kgs', 'usd'),
+                        'amount_usd' => CurrencyHelper::convertCurrency($remainingAmount, 'uzs', 'usd'),
                         'type' => OrderInvoices::TYPE_FOR_PAY,
                         'file' => $filePath,
                         'status' => OrderInvoices::STATUS_NOT_CONFIRMED,
@@ -164,12 +164,12 @@ class OrderInvoiceController extends Controller
                     throw new \Exception('Ошибка 3 при создании нового инвойса: ' . implode(', ', $modelUserTransaction->getFirstErrors()));
                 }
 
-                $modelExchangeRate = ExchangeRate::findOne(['slug' => 'kgs']);
+                $modelExchangeRate = ExchangeRate::findOne(['slug' => 'uzs']);
                 $modelUserTransactionCurrency = new UserTransactionCurrency([
                     'transaction_id' => $modelUserTransaction->id,
                     'amount' => $paidAmount,
                     'rate' => $modelExchangeRate->rate,
-                    'currency' => 'kgs'
+                    'currency' => 'uzs'
                 ]);
 
                 if (!$modelUserTransactionCurrency->save()) {
@@ -193,13 +193,13 @@ class OrderInvoiceController extends Controller
 
                 Yii::$app->session->setFlash('success', $message);
 
-            } catch (Exception $e) {
+            } catch (\Exception $e) {
                 $transaction->rollBack();
                 Yii::error("Ошибка при подтверждении оплаты: " . $e->getMessage());
                 Yii::$app->session->setFlash('error', 'Ошибка при обработке оплаты. Попробуйте еще раз.');
             }
 
-        } catch (Exception $e) {
+        } catch (\Exception $e) {
             Yii::error("Ошибка при получении модели инвойса: " . $e->getMessage());
             Yii::$app->session->setFlash('error', 'Инвойс не найден или недоступен');
         }
@@ -256,7 +256,7 @@ class OrderInvoiceController extends Controller
             "type" => "telegram",
             "chatId" => $telegramId,
             "title" => "Оплата за тур принята",
-            "description" => "Мы получили оплату в сумме $paidAmount KGS за тур $orderTitle",
+            "description" => "Мы получили оплату в сумме $paidAmount UZS за тур $orderTitle",
         ]);
     }
 
@@ -382,7 +382,7 @@ class OrderInvoiceController extends Controller
 
         $orderId = $model->id ?? 0;
 
-        $path = Yii::getAlias('@backend/web/uploads/orders/'.$orderId.'/badges');
+        $path = Yii::getAlias('@backend/web/uploads/orders/' . $orderId . '/badges');
         if (!is_dir($path)) {
             mkdir($path, 0777, true);
             sleep(1);
@@ -411,11 +411,11 @@ class OrderInvoiceController extends Controller
                 "fullName" => (($tourist->first_name ?? '') . ' ' . ($tourist->last_name ?? '')) ?? '',
                 "leader" => $guides ?? '',
                 "phone" => $voucherLogo->phone ?? '',
-                "documentImg" => Yii::$app->params['passport_site_url'].'/uploads/passports/'.$tourist->order_id .'/'.$tourist->passport_scan ?? '',
-                "qrLink" => Yii::$app->params['frontSite'] . "/uploads/vouchers/".$tourist->order_id."/voucher.pdf" ?? '',
+                "documentImg" => Yii::$app->params['passport_site_url'] . '/uploads/passports/' . $tourist->order_id . '/' . $tourist->passport_scan ?? '',
+                "qrLink" => Yii::$app->params['frontSite'] . "/uploads/vouchers/" . $tourist->order_id . "/voucher.pdf" ?? '',
                 "companyLogo" => $voucherLogo->getVoucherLogo() ?? '',
                 "companyColor" => $modelColor->first_highlighted_color ?? '',
-                "orderId" =>$tourist->order_id ?? '',
+                "orderId" => $tourist->order_id ?? '',
                 "clientId" => $tourist->id ?? '',
                 "domain" => Yii::$app->params['frontSite'] ?? '',
             ];
@@ -428,7 +428,7 @@ class OrderInvoiceController extends Controller
         curl_setopt($ch, CURLOPT_POST, true);
         curl_setopt($ch, CURLOPT_HTTPHEADER, [
             'Content-Type: application/json',
-            'Authorization: Bearer ' .getenv('SERVICE_TOKEN_GENERATE_QR_BADGE')
+            'Authorization: Bearer ' . getenv('SERVICE_TOKEN_GENERATE_QR_BADGE')
         ]);
         curl_setopt($ch, CURLOPT_POSTFIELDS, $jsonData);
 
@@ -583,7 +583,7 @@ class OrderInvoiceController extends Controller
                 'methods' => [
                     'SetHTMLHeader' => [
                         '<div>
-                            <img src="'. $domain . '/img/voucher/up-bg.png" style="width: 100%;" />
+                            <img src="' . $domain . '/img/voucher/up-bg.png" style="width: 100%;" />
                         </div>'
                     ],
                     'SetHTMLFooter' => [

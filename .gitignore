@@ -85,3 +85,5 @@ phpunit.phar
 /frontend/web/css/common/style.css
 
 /backend/web/uploads/agent
+
+.agent

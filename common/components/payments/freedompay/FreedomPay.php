@@ -50,7 +50,7 @@ class FreedomPay extends Component
     public function buttonPay(array $options = []): string
     {
         $options = ArrayHelper::merge($this->options, $options);
-        
+
         return Yii::$app->view->render('@freedomPay/views/form', [
             'arrReq' => $this->arrReq,
             'action' => 'https://api.freedompay.kg/payment.php',
@@ -63,7 +63,7 @@ class FreedomPay extends Component
         $keysForModuleOnlinePayment = ['merchant_id', 'secret_word'];
 
         $valuesForModuleOnlinePayment = ModuleSettings::getValuesByKeys(6, $keysForModuleOnlinePayment);
-//        $this->merchantId = getenv('FP_MERCHANT_ID');
+        //        $this->merchantId = getenv('FP_MERCHANT_ID');
 //        $this->secretWord = getenv('FP_SECRET_WORD');
         $this->merchantId = $valuesForModuleOnlinePayment['merchant_id'];
         $this->secretWord = $valuesForModuleOnlinePayment['secret_word'];
@@ -76,7 +76,7 @@ class FreedomPay extends Component
         $successUrl = $this->baseUrl . '/?action=success';
         $failureUrl = $this->baseUrl . '/?action=failure';
 
-        $strCurrency = 'kgs';
+        $strCurrency = 'uzs';
         $lifetime = 2;
 
         $keysForModuleOnlinePayment = ['environment'];
@@ -87,23 +87,23 @@ class FreedomPay extends Component
         $isTestingMode = $valuesForModuleOnlinePayment['environment'] ?? 1;
 
         $this->arrReq = array(
-            'pg_amount'             => $this->amount,
-            'pg_check_url'          => $checkUrl,
-            'pg_description'        => $this->description,
-            'pg_encoding'           => 'UTF-8',
-            'pg_currency'           => $strCurrency,
-            'pg_user_ip'            => $_SERVER['REMOTE_ADDR'],
-            'pg_lifetime'           => !empty($lifetime) ? $lifetime * 3600 : 86400,
-            'pg_merchant_id'        => $this->merchantId,
-            'pg_order_id'           => $this->orderId,
-            'pg_result_url'         => $callback,
-            'pg_request_method'     => 'GET',
-            'pg_salt'               => rand(21, 43433),
-            'pg_success_url'        => $successUrl,
-            'pg_failure_url'        => $failureUrl,
-            'pg_user_phone'         => (int)preg_replace('/\D/', '', $this->userPhone),
+            'pg_amount' => $this->amount,
+            'pg_check_url' => $checkUrl,
+            'pg_description' => $this->description,
+            'pg_encoding' => 'UTF-8',
+            'pg_currency' => $strCurrency,
+            'pg_user_ip' => $_SERVER['REMOTE_ADDR'],
+            'pg_lifetime' => !empty($lifetime) ? $lifetime * 3600 : 86400,
+            'pg_merchant_id' => $this->merchantId,
+            'pg_order_id' => $this->orderId,
+            'pg_result_url' => $callback,
+            'pg_request_method' => 'GET',
+            'pg_salt' => rand(21, 43433),
+            'pg_success_url' => $successUrl,
+            'pg_failure_url' => $failureUrl,
+            'pg_user_phone' => (int) preg_replace('/\D/', '', $this->userPhone),
             'pg_user_contact_email' => $this->email,
-            'pg_testing_mode'       => $isTestingMode,
+            'pg_testing_mode' => $isTestingMode,
         );
 
         $this->arrReq['pg_sig'] = $this->make('payment.php', $this->arrReq, $this->secretWord);
@@ -132,14 +132,14 @@ class FreedomPay extends Component
 
         foreach ($data as $key => $val) {
             $i++;
-            $name = $parent_name . ((string)$key) . sprintf('%03d', $i);
+            $name = $parent_name . ((string) $key) . sprintf('%03d', $i);
 
             if (is_array($val)) {
                 $arrFlatParams = array_merge($arrFlatParams, $this->prepare_send($val, $name));
                 continue;
             }
 
-            $arrFlatParams += array($name => (string)$val);
+            $arrFlatParams += array($name => (string) $val);
         }
 
         return $arrFlatParams;
@@ -179,14 +179,14 @@ class FreedomPay extends Component
             $secret_word
         );
 
-//        $merchantId = getenv('FP_MERCHANT_ID');
+        //        $merchantId = getenv('FP_MERCHANT_ID');
 //        $secretKey = getenv('FP_SECRET_WORD');
 
         $merchantId = $valuesForModuleOnlinePayment['merchant_id'];
         $secretKey = $valuesForModuleOnlinePayment['secret_word'];
 
         $request = [
-            'pg_merchant_id'=> $merchantId,
+            'pg_merchant_id' => $merchantId,
             'pg_payment_id' => $data['pg_payment_id'],
             'pg_salt' => $data['pg_salt'],
         ];

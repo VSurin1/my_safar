@@ -40,7 +40,8 @@ class EnvHelper
 
     private static function validateEnv()
     {
-        self::$dotenv->required(['DB_HOST', 'DB_NAME', 'DB_USER', 'DB_PASSWORD'])->notEmpty();
+        self::$dotenv->required(['DB_HOST', 'DB_NAME', 'DB_USER'])->notEmpty();
+        self::$dotenv->required('DB_PASSWORD');
         self::$dotenv->required('APP_ENV')->allowedValues(['prod', 'dev']);
     }
 

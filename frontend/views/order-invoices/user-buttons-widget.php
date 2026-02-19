@@ -38,9 +38,9 @@ use common\models\OrderInvoices;
 
     <?php
         $btnDownload =  '
-            <button class="btn btn-primary btn-lg example-popover" style="display: flex;align-items: center;margin: 1px 0px;margin-bottom: 8px;width: auto;padding-top: 8px;padding-bottom: 8px;font-size: 12px;padding: 12px 12px;padding: 3px 8px !important;font-size: 11px!important;background-color: #2c9f30 !important;border-color: #2c9f30 !important;font-weight: 500;white-space: nowrap;" data-bs-trigger="hover" data-offset="-20px -20px" >
+                <button class="btn btn-primary btn-lg example-popover" style="display: flex;align-items: center;margin: 1px 0px;margin-bottom: 8px;width: auto;padding-top: 8px;padding-bottom: 8px;font-size: 12px;padding: 12px 12px;padding: 3px 8px !important;font-size: 11px!important;background-color: #2c9f30 !important;border-color: #2c9f30 !important;font-weight: 500;white-space: nowrap;" data-bs-trigger="hover" data-offset="-20px -20px" >
                 <span class="icon-import" style="color: #ffffff;margin-right: 5px;"></span>
-                ' . Yii::t('app', 'Скачать счет №1 на оплату') . '       
+                ' . Yii::t('app', 'Скачать счет №' . $model->orderInvoiceLastForPay->number . ' на оплату') . '       
             </button>
         ';
     ?>

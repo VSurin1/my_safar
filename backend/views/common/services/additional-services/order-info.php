@@ -28,16 +28,16 @@ use yii\widgets\DetailView;
                             'label' => 'Название',
                             'format' => 'raw',
                             'value' => function (OrdersAddServiceStandard $model) {
-                                return "<strong>".$model->additionalService->name."</strong>";
+                                return "<strong>" . $model->additionalService->name . "</strong>";
                             }
                         ],
                         [
                             'label' => 'Цена',
                             'value' => function (OrdersAddServiceStandard $model) use ($modelOrder) {
                                 $price = ($model->additionalService->price * count($modelOrder->orderTourist));
-                                $priceKgs = CurrencyHelper::convertCurrency($price, 'usd', 'kgs');
+                                $priceUzs = CurrencyHelper::convertCurrency($price, 'usd', 'uzs');
 
-                                return  $priceKgs . ' KGS / (' . $price . '$)';
+                                return $priceUzs . ' UZS / (' . $price . '$)';
                             }
                         ],
                     ],
@@ -59,16 +59,16 @@ use yii\widgets\DetailView;
                             'label' => 'Название',
                             'format' => 'raw',
                             'value' => function (OrdersAddServiceTransfer $model) {
-                                return "<strong>".$model->additionalService->name."</strong>";
+                                return "<strong>" . $model->additionalService->name . "</strong>";
                             }
                         ],
                         [
                             'label' => 'Цена',
                             'value' => function (OrdersAddServiceTransfer $model) use ($modelOrder) {
                                 $price = ($model->additionalService->price * count($modelOrder->orderTourist));
-                                $priceKgs = CurrencyHelper::convertCurrency($price, 'usd', 'kgs');
+                                $priceUzs = CurrencyHelper::convertCurrency($price, 'usd', 'uzs');
 
-                                return  $priceKgs . ' KGS / (' . $price . '$)';
+                                return $priceUzs . ' UZS / (' . $price . '$)';
                             }
                         ],
                         [
@@ -120,7 +120,7 @@ use yii\widgets\DetailView;
                             'label' => 'Название',
                             'format' => 'raw',
                             'value' => function (OrdersAddServiceTrain $model) {
-                                return "<strong>".$model->additionalService->name."</strong>";
+                                return "<strong>" . $model->additionalService->name . "</strong>";
                             }
                         ],
                         [
@@ -128,9 +128,9 @@ use yii\widgets\DetailView;
                             'value' => function (OrdersAddServiceTrain $model) use ($modelOrder) {
                                 $price = $model->additionalService->getOrderTrainPrice($model);
                                 $price = ($price * count($modelOrder->orderTourist));
-                                $priceKgs = CurrencyHelper::convertCurrency($price, 'usd', 'kgs');
+                                $priceUzs = CurrencyHelper::convertCurrency($price, 'usd', 'uzs');
 
-                                return  $priceKgs . ' KGS / (' . $price . '$)';
+                                return $priceUzs . ' UZS / (' . $price . '$)';
                             }
                         ],
                         [

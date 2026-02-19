@@ -34,16 +34,16 @@ use yii\db\ActiveRecord;
 class OrderInvoices extends ActiveRecord
 {
     const TYPE_ORDER_TOUR = 'tour',
-          TYPE_ORDER_VISA = 'visa',
-          TYPE_ORDER_TRANSFER = 'transfer',
-          TYPE_ORDER_HOTEL = 'hotel',
-          TYPE_ORDER_AVIA = 'avia';
+        TYPE_ORDER_VISA = 'visa',
+        TYPE_ORDER_TRANSFER = 'transfer',
+        TYPE_ORDER_HOTEL = 'hotel',
+        TYPE_ORDER_AVIA = 'avia';
 
     const STATUS_CONFIRMED = 'confirmed',
-          STATUS_NOT_CONFIRMED = 'not_confirmed';
+        STATUS_NOT_CONFIRMED = 'not_confirmed';
 
     const TYPE_FOR_PAY = 'for_pay',
-          TYPE_PAID = 'paid';
+        TYPE_PAID = 'paid';
 
     const FILE_PATH = '@frontend/web/uploads/invoices';
     const FILE_LINK = 'uploads/invoices';
@@ -170,12 +170,12 @@ class OrderInvoices extends ActiveRecord
 
     public function getCurrentAmount()
     {
-        return CurrencyHelper::convertCurrency($this->amount_usd, 'usd', 'kgs');
+        return CurrencyHelper::convertCurrency($this->amount_usd, 'usd', 'uzs');
     }
 
     public function getFormatAmount()
     {
-        $amount = CurrencyHelper::convertCurrency($this->amount_usd, 'usd', 'kgs', true);
-            return "$amount KGS  / ($this->amount_usd)";
+        $amount = CurrencyHelper::convertCurrency($this->amount_usd, 'usd', 'uzs', true);
+        return "$amount UZS  / ($this->amount_usd)";
     }
 }

@@ -16,7 +16,7 @@ $curencySymbol = Yii::$app->session->get('currency');
 
 $freedomPay = new FreedomPay([
     'baseUrl' => \Yii::$app->params['frontSite'] . '/user/transfer-pay',
-    'amount' => CurrencyHelper::convertCurrency($model->fullPrice, 'usd', 'kgs'),
+    'amount' => CurrencyHelper::convertCurrency($model->fullPrice, 'usd', 'uzs'),
     'userPhone' => !empty(Yii::$app->user->identity->userDetail->phone) ? Yii::$app->user->identity->userDetail->phone : '',
     'email' => !empty(Yii::$app->user->identity->email) ? Yii::$app->user->identity->email : '',
     'orderId' => $model->id,
@@ -52,24 +52,27 @@ $countAdminMessages = \common\models\order_conversation\OrderConversation::count
             <!--            --><?php //} ?>
             <!--        --><?php //} ?>
 
-        <?php } else if(in_array($model->status, [TransferOrder::STATUS_WAIT_MODERATOR])) { ?>
-            <span class="example-popover" data-bs-trigger="hover" data-bs-title="<?= Yii::t('app', 'Полезно знать') ?>"
-                  data-offset="-20px -20px" data-bs-content="<?= Yii::t('app', 'Обычно проверка занимает до 1 часа') ?>"><?= Yii::t('app', 'На проверке...') ?></span>
-            <div class="project-status mt-4 example-popover" data-bs-trigger="hover"
-                 data-bs-title="<?= Yii::t('app', 'Полезно знать') ?>" data-offset="-20px -20px"
-                 data-bs-content="<?= Yii::t('app', 'Обычно проверка занимает до 1 часа') ?>">
-                <div class="media mb-0">
-                </div>
-                <div class="progress" style="height: 5px">
-                    <div class="progress-bar-animated bg-primary progress-bar-striped bg-user" role="progressbar"
-                         style="width: 70%" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
-                </div>
-            </div><br>
+        <?php } else if (in_array($model->status, [TransferOrder::STATUS_WAIT_MODERATOR])) { ?>
+                <span class="example-popover" data-bs-trigger="hover" data-bs-title="<?= Yii::t('app', 'Полезно знать') ?>"
+                    data-offset="-20px -20px"
+                    data-bs-content="<?= Yii::t('app', 'Обычно проверка занимает до 1 часа') ?>"><?= Yii::t('app', 'На проверке...') ?></span>
+                <div class="project-status mt-4 example-popover" data-bs-trigger="hover"
+                    data-bs-title="<?= Yii::t('app', 'Полезно знать') ?>" data-offset="-20px -20px"
+                    data-bs-content="<?= Yii::t('app', 'Обычно проверка занимает до 1 часа') ?>">
+                    <div class="media mb-0">
+                    </div>
+                    <div class="progress" style="height: 5px">
+                        <div class="progress-bar-animated bg-primary progress-bar-striped bg-user" role="progressbar"
+                            style="width: 70%" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div><br>
         <?php } else if (in_array($model->status, [$model::STATUS_WAIT_PAID])) { ?>
-            <div class="buttons__pay" style="padding-top: 15px; padding-bottom: 8px; margin-bottom: 15px; border-bottom: 1px solid #e1e6e8;">
-                <div class="buttons__pay_title" style="font-size: 12px; text-align: left; margin-top: -15px; margin-bottom: 5px; font-weight: 600;">
+                    <div class="buttons__pay"
+                        style="padding-top: 15px; padding-bottom: 8px; margin-bottom: 15px; border-bottom: 1px solid #e1e6e8;">
+                        <div class="buttons__pay_title"
+                            style="font-size: 12px; text-align: left; margin-top: -15px; margin-bottom: 5px; font-weight: 600;">
                     <?= Yii::t('app', 'Возможности оплаты') ?>
-                </div>
+                        </div>
 
                 <?php if (Yii::$app->user->identity && !Yii::$app->user->identity->isSubAgent() && $moduleStateOnlinePayment == 1 && !empty($valuesForModule)) { ?>
                     <?= $freedomPay->buttonPay([
@@ -77,10 +80,11 @@ $countAdminMessages = \common\models\order_conversation\OrderConversation::count
                         'class' => 'btn btn-primary btn-lg btnPay',
                     ]) ?>
                 <?php } ?>
-            </div>
+                    </div>
         <?php } ?>
 
-        <div class="buttons__pay_title" style="font-size: 12px; text-align: left; margin-top: 15px; margin-bottom: 5px; font-weight: 600;">
+        <div class="buttons__pay_title"
+            style="font-size: 12px; text-align: left; margin-top: 15px; margin-bottom: 5px; font-weight: 600;">
             <?= Yii::t('app', 'Управление заявкой') ?>
         </div>
 
@@ -94,7 +98,8 @@ $countAdminMessages = \common\models\order_conversation\OrderConversation::count
             <?= Yii::t('app', 'Показать сообщения') ?>
 
             <?php if ($countAdminMessages) { ?>
-                <span class="count-order-message-<?= $model->id ?>" style="position: relative; background: #d53b48 !important;width: 18px; border-radius: 50%; height: 18px; display: flex; justify-content: center; align-items: center; color: white; right: -15px; top: -10px; ">
+                <span class="count-order-message-<?= $model->id ?>"
+                    style="position: relative; background: #d53b48 !important;width: 18px; border-radius: 50%; height: 18px; display: flex; justify-content: center; align-items: center; color: white; right: -15px; top: -10px; ">
                     <?= $countAdminMessages ?>
                 </span>
             <?php } ?>
@@ -108,11 +113,10 @@ $countAdminMessages = \common\models\order_conversation\OrderConversation::count
             <span class="icon-import" style="color: #ffffff;margin-right: 5px;"></span>
             <?= Yii::t('app', 'Стоимость и сроки оплаты') ?>
         </button>
-        <button class="btn-open-documents btn btn-primary btn-lg example-popover"
-            data-order_id="<?= $model->id ?>" data-order_type="transfer"
+        <button class="btn-open-documents btn btn-primary btn-lg example-popover" data-order_id="<?= $model->id ?>"
+            data-order_type="transfer"
             style="display: flex;align-items: center;margin: 1px 0px;margin-bottom: 8px;width: auto;padding-top: 8px;padding-bottom: 8px;font-size: 12px;padding: 12px 12px;padding: 3px 8px !important;font-size: 11px!important;font-weight: 400;background-color: #358099 !important; border-color: #358099!important; white-space: nowrap;"
-            data-bs-trigger="hover"
-            data-offset="-20px -20px"
+            data-bs-trigger="hover" data-offset="-20px -20px"
             data-bs-content="<?= Yii::t('app', 'Здесь собраны все документы по данному заказу') ?>"
             data-bs-title="<?= Yii::t('app', 'Полезно знать') ?>">
             <span class="icon-import" style="color: #ffffff;margin-right: 5px;"></span>
@@ -120,40 +124,40 @@ $countAdminMessages = \common\models\order_conversation\OrderConversation::count
         </button>
     </td>
     <td>
-    <span>
-        <h6 style="font-size: 0.9rem;">
-            <?= Yii::t('app', 'Трансфер') ?> <br>
-            <span style="font-size: 11px; margin-left: 3px;"><?= $model->fromCity->title ?></span><br>
-            <span style="font-size: 11px; margin-left: 3px;"><?= $model->transferRoute->place_departure . ' - ' . $model->transferRoute->place_arrival ?></span><br>
-        </h6>
-    </span>
+        <span>
+            <h6 style="font-size: 0.9rem;">
+                    <?= Yii::t('app', 'Трансфер') ?> <br>
+                <span style="font-size: 11px; margin-left: 3px;"><?= $model->fromCity->title ?></span><br>
+                <span
+                    style="font-size: 11px; margin-left: 3px;"><?= $model->transferRoute->place_departure . ' - ' . $model->transferRoute->place_arrival ?></span><br>
+            </h6>
+        </span>
     </td>
     <td>
         <?= $model->transfer->title ?>
     </td>
     <td>
         <?php
-            $timestampDateDepartureOrderTransfer = strtotime($model->date);
-            echo date('d.m.y H:i', $timestampDateDepartureOrderTransfer);
+        $timestampDateDepartureOrderTransfer = strtotime($model->date);
+        echo date('d.m.y H:i', $timestampDateDepartureOrderTransfer);
         ?> (<?= Yii::t('app', 'заказ') ?>) <br><br>
         <?php
-            $timestampDateArrivalOrderTransfer = strtotime($model->date_arrival);
-            echo date('d.m.y H:i', $timestampDateArrivalOrderTransfer);
+        $timestampDateArrivalOrderTransfer = strtotime($model->date_arrival);
+        echo date('d.m.y H:i', $timestampDateArrivalOrderTransfer);
         ?> (<?= Yii::t('app', 'прилет') ?>)
     </td>
-    <td><?= CurrencyHelper::convertCurrency($model->fullPrice, 'usd', 'kgs') ?> KGS / ($<?= $model->fullPrice ?>)</td>
+    <td><?= CurrencyHelper::convertCurrency($model->fullPrice, 'usd', 'uzs') ?> UZS / ($<?= $model->fullPrice ?>)</td>
     <td>
         <?php if (in_array($model->status, [TransferOrder::STATUS_PAID, TransferOrder::STATUS_DONE])) { ?>
-            <div class="btn-success"
-                style=" display: inline-block; padding: 3px 10px; border-radius: 3px; "> <?= Yii::t('app', 'Оплачен') ?>
+            <div class="btn-success" style=" display: inline-block; padding: 3px 10px; border-radius: 3px; ">
+                <?= Yii::t('app', 'Оплачен') ?>
             </div>
-        <?php } else if(in_array($model->status, [TransferOrder::STATUS_WAIT_MODERATOR])) { ?>
-            <div class="btn-secondary"
-                style=" display: inline-block; padding: 3px 10px; border-radius: 3px; "> <?= Yii::t('app', 'В работе') ?>
-            </div>
-        <?php } else if(in_array($model->status, [TransferOrder::STATUS_WAIT_PAID])) { ?>
-            <div class="btn-warning"
-                 style=" display: inline-block; padding: 3px 10px; border-radius: 3px; ">
+        <?php } else if (in_array($model->status, [TransferOrder::STATUS_WAIT_MODERATOR])) { ?>
+                <div class="btn-secondary" style=" display: inline-block; padding: 3px 10px; border-radius: 3px; ">
+                <?= Yii::t('app', 'В работе') ?>
+                </div>
+        <?php } else if (in_array($model->status, [TransferOrder::STATUS_WAIT_PAID])) { ?>
+                    <div class="btn-warning" style=" display: inline-block; padding: 3px 10px; border-radius: 3px; ">
                 <?php if (
                     in_array($model->status, [$model::STATUS_WAIT_PAID])
                     && $model->orderInvoiceForPay->status !== OrderInvoices::STATUS_CONFIRMED
@@ -163,10 +167,10 @@ $countAdminMessages = \common\models\order_conversation\OrderConversation::count
                 <?php } else { ?>
                     <?= Yii::t('app', 'Ожидает оплату') ?>
                 <?php } ?>
-            </div>
+                    </div>
         <?php } ?>
 
-       <!-- Тут будет прикрепление инвойса об оплате -->
+        <!-- Тут будет прикрепление инвойса об оплате -->
     </td>
     <td>
         <span>
@@ -180,13 +184,16 @@ $countAdminMessages = \common\models\order_conversation\OrderConversation::count
         text-decoration: none !important;
         color: #000 !important;
     }
+
     .btn_message:hover {
         color: #000 !important;
         text-decoration: underline !important;
     }
+
     .order-row--files a {
         color: #000;
     }
+
     .btnPay {
         margin-right: 20px;
         color: #fff;

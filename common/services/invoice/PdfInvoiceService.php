@@ -2,6 +2,7 @@
 
 namespace common\services\invoice;
 
+use common\helpers\CurrencyHelper;
 use common\models\OrderInvoices;
 use frontend\helpers\SitePartnerHelper;
 use Mpdf\MpdfException;
@@ -68,6 +69,9 @@ class PdfInvoiceService
     private function getData(OrderInvoices $model, float $amount): array
     {
         $order = $model->order;
+        $amountUzs = $model->amount_usd !== null
+            ? CurrencyHelper::convertCurrency((float)$model->amount_usd, 'usd', 'uzs')
+            : $amount;
 
         switch ($model->type_order) {
             case OrderInvoices::TYPE_ORDER_TOUR:
@@ -112,9 +116,9 @@ class PdfInvoiceService
             'invoiceCreationDate' => date('d.m.Y H:i'),
             'services' => [
                 'title' => $serviceTitle,
-                'amount' => Yii::$app->formatter->asCurrency($amount, 'KGS'),
+                'amount' => Yii::$app->formatter->asCurrency($amountUzs, 'UZS'),
             ],
-            'convertAmount' => $this->invoicePriceToWords($amount),
+            'convertAmount' => $this->invoicePriceToWords($amountUzs),
             'numbersTourist' => $numbersTourist,
             'date' => $date,
             'tourists' => $tourists ?? '',
@@ -139,7 +143,7 @@ class PdfInvoiceService
         $somText = self::invoiceConvertNumToWords((int)$som) . ' ' . self::invoiceCurrencyWord($som, 'сом', 'сома', 'сомов');
         $tyiynText = (int)$tyiyn === 0 ? '00 тыйын' : self::invoiceConvertNumToWords((int)$tyiyn) . ' ' . self::invoiceCurrencyWord($tyiyn, 'тыйын', 'тыйына', 'тыйынов');
 
-        return ucfirst($somText . ' ' . $tyiynText . '. СОМ');
+        return ucfirst($somText . ' ' . $tyiynText . '. СУМ');
     }
 
     /**
